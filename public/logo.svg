@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none">
+  <!-- White circle background -->
+  <circle cx="100" cy="100" r="97" fill="#f2f2f2" stroke="#ddd" stroke-width="1"/>
+
+  <!-- Outer outlined triangle (largest) -->
+  <polygon points="100,28 168,148 32,148" fill="none" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Middle outlined triangle -->
+  <polygon points="100,48 152,138 48,138" fill="none" stroke="#111" stroke-width="3.5" stroke-linejoin="round"/>
+
+  <!-- Solid black filled triangle (main) -->
+  <polygon points="100,65 158,155 42,155" fill="#111111"/>
+
+  <!-- Green accent chevron / bottom bar -->
+  <rect x="40" y="148" width="120" height="22" fill="#22c55e"/>
+  <!-- Green chevron cutout shape — white triangle cut into green bar -->
+  <polygon points="40,148 100,128 160,148 160,170 40,170" fill="#22c55e"/>
+  <polygon points="55,170 100,140 145,170" fill="white"/>
+</svg>
