@@ -67,10 +67,10 @@ export default function IndustriesGrid() {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
 
   return (
-    <section id="industries" className="bg-slate-50 scroll-mt-24" style={{ paddingTop: '100px', paddingBottom: '100px' }}>
+    <section id="industries" className="bg-slate-50 scroll-mt-24 px-mobile" style={{ paddingTop: 'clamp(64px, 10vh, 120px)', paddingBottom: 'clamp(64px, 10vh, 120px)' }}>
       
-      {/* Explicitly Centered Header Container with Inline Styles */}
-      <div style={{ maxWidth: '1280px', margin: '0 auto', paddingLeft: '24px', paddingRight: '24px', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', marginBottom: '64px' }}>
+      {/* Explicitly Centered Header Container with Original Styles */}
+      <div style={{ maxWidth: '1280px', margin: '0 auto', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', marginBottom: 'clamp(40px, 8vh, 64px)' }}>
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -85,12 +85,12 @@ export default function IndustriesGrid() {
         </motion.div>
       </div>
 
-      {/* Explicitly Centered Grid Container with Inline Styles */}
+      {/* Grid Container */}
       <div style={{ maxWidth: '1280px', margin: '0 auto', paddingLeft: '24px', paddingRight: '24px' }}>
         <div style={{ 
           display: 'grid', 
           gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', 
-          gap: '32px',
+          gap: '24px',
           width: '100%'
         }}>
           {industries.map((item, i) => {
@@ -107,78 +107,62 @@ export default function IndustriesGrid() {
                 onMouseLeave={() => setHoveredIndex(null)}
                 className="card-base group"
                 style={{ 
-                  padding: '40px', 
                   width: '100%', 
                   boxSizing: 'border-box',
+                  padding: '32px',
                   display: 'flex',
                   flexDirection: 'column',
-                  alignItems: 'center',
-                  textAlign: 'center',
+                  alignItems: 'flex-start',
+                  textAlign: 'left',
                   backgroundColor: 'white',
-                  borderRadius: '24px',
-                  border: isHovered ? `1px solid ${item.color}` : '1px solid #e2e8f0',
+                  borderRadius: '20px',
+                  border: isHovered ? `1px solid ${item.color}` : '1px solid #f1f5f9',
                   boxShadow: isHovered 
                     ? `0 20px 25px -5px rgba(0,0,0,0.1), 0 0 0 1px ${item.color}33` 
-                    : '0 4px 6px -1px rgba(0, 0, 0, 0.1)',
-                  transform: isHovered ? 'translateY(-10px)' : 'translateY(0)',
-                  transition: 'all 0.4s cubic-bezier(0.4, 0, 0.2, 1)',
-                  cursor: 'default'
+                    : '0 4px 6px -1px rgba(0, 0, 0, 0.05)',
+                  transform: isHovered ? 'translateY(-6px)' : 'translateY(0)',
+                  transition: 'all 0.3s cubic-bezier(0.4, 0, 0.2, 1)',
+                  cursor: 'pointer'
                 }}
+                onClick={() => window.location.href = item.link}
               >
                 <div 
                   style={{ 
-                    width: '64px', 
-                    height: '64px', 
-                    marginBottom: '32px',
-                    borderRadius: '20px',
+                    width: '48px', 
+                    height: '48px', 
+                    marginBottom: '20px',
+                    borderRadius: '12px',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
                     backgroundColor: isHovered ? item.color : '#f8fafc',
                     color: isHovered ? 'white' : item.color,
-                    border: isHovered ? 'none' : `2px solid ${item.color}11`,
-                    transition: 'all 0.4s ease',
-                    boxShadow: isHovered ? `0 10px 20px -5px ${item.color}66` : 'none'
+                    border: isHovered ? 'none' : `1px solid ${item.color}22`,
+                    transition: 'all 0.3s ease',
+                    boxShadow: isHovered ? `0 8px 16px -4px ${item.color}66` : 'none'
                   }}
                 >
-                  <item.icon size={32} />
+                  <item.icon size={24} />
                 </div>
                 
                 <h3 
                   className="sub-heading" 
                   style={{ 
-                    fontSize: '22px', 
-                    marginBottom: '16px',
+                    fontSize: '20px', 
+                    marginBottom: '12px',
                     color: isHovered ? item.color : '#0f172a',
                     transition: 'color 0.3s ease',
-                    fontWeight: 700
+                    fontWeight: 700,
+                    lineHeight: 1.2
                   }}
                 >
                   {item.title}
                 </h3>
                 
-                <p className="text-slate-500 leading-relaxed mb-8" style={{ fontSize: '15px' }}>
+                <p style={{ fontSize: '14px', color: '#64748b', lineHeight: 1.6, margin: 0 }}>
                   {item.description}
                 </p>
                 
-                <Link
-                  href={item.link}
-                  style={{
-                    marginTop: 'auto',
-                    padding: '10px 24px',
-                    borderRadius: '100px',
-                    fontSize: '13px',
-                    fontWeight: 700,
-                    textTransform: 'uppercase',
-                    letterSpacing: '0.05em',
-                    backgroundColor: isHovered ? item.color : `${item.color}11`,
-                    color: isHovered ? 'white' : item.color,
-                    transition: 'all 0.3s ease',
-                    textDecoration: 'none'
-                  }}
-                >
-                  Learn More
-                </Link>
               </motion.div>
             );
           })}

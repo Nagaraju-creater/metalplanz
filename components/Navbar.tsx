@@ -2,16 +2,17 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useState, useEffect } from "react";
-import { Menu, X, ChevronDown, ArrowRight } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
+import { Menu, X, ChevronDown, ArrowRight, Home, Info, Cpu, Layers, Image as ImageIcon, Phone, FlaskConical, Linkedin, Instagram } from "lucide-react";
+import { motion, AnimatePresence, stagger } from "framer-motion";
 import { usePathname } from "next/navigation";
 
 const navLinks = [
-  { label: "Home", href: "/" },
-  { label: "About Us", href: "/about" },
+  { label: "Home", href: "/", icon: Home },
+  { label: "About Us", href: "/about", icon: Info },
   {
     label: "What We Serve",
     href: "/solutions",
+    icon: Cpu,
     dropdown: [
       { label: "Capabilities", href: "/solutions#capabilities" },
       { label: "Investment Casting", href: "/solutions#investment-casting" },
@@ -22,10 +23,10 @@ const navLinks = [
       { label: "Hardware Components", href: "/solutions#hardware" },
     ],
   },
-  { label: "Our Process", href: "/process" },
-  { label: "R&D", href: "/rd" },
-  { label: "Product Gallery", href: "/product-gallery" },
-  { label: "Contact Us", href: "/contact" },
+  { label: "Our Process", href: "/process", icon: Layers },
+  { label: "R&D", href: "/rd", icon: FlaskConical },
+  { label: "Product Gallery", href: "/product-gallery", icon: ImageIcon },
+  { label: "Contact Us", href: "/contact", icon: Phone },
 ];
 
 export default function Navbar() {
@@ -105,8 +106,8 @@ export default function Navbar() {
                       transition={{ duration: 0.18, ease: 'easeOut' }}
                       className="absolute top-[calc(100%+8px)] left-1/2 -translate-x-1/2 w-[280px] rounded-2xl z-50 overflow-hidden"
                       style={{
-                        background: 'linear-gradient(160deg, #0f172a 0%, #1e293b 100%)',
-                        boxShadow: '0 20px 50px -10px rgba(0,0,0,0.4), 0 0 0 1px rgba(232,114,10,0.2)',
+                        background: '#ffffff',
+                        boxShadow: '0 20px 50px -12px rgba(0,0,0,0.15), 0 0 0 1px rgba(0,0,0,0.05)',
                         borderTop: '2px solid #e8720a',
                       }}
                     >
@@ -115,7 +116,7 @@ export default function Navbar() {
                           <Link
                             key={sub.label}
                             href={sub.href}
-                            className="block px-4 py-2.5 mx-1 mb-1 last:mb-0 text-[14px] text-center font-semibold text-slate-300 rounded-xl hover:text-white hover:bg-white/10 transition-all duration-200"
+                            className="block px-4 py-2.5 mx-1 mb-1 last:mb-0 text-[14px] text-center font-bold text-slate-700 rounded-xl hover:text-accent hover:bg-accent/[0.05] transition-all duration-300"
                           >
                             {sub.label}
                           </Link>
@@ -153,10 +154,10 @@ export default function Navbar() {
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
-            initial={{ opacity: 0, x: "100%" }}
-            animate={{ opacity: 1, x: 0 }}
-            exit={{ opacity: 0, x: "100%" }}
-            transition={{ type: "spring", damping: 30, stiffness: 300 }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.2 }}
             className="fixed inset-0 z-[60] lg:hidden"
           >
             {/* Backdrop */}
@@ -165,88 +166,257 @@ export default function Navbar() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               onClick={() => setMobileOpen(false)}
-              className="absolute inset-0 bg-slate-900/60 backdrop-blur-sm" 
+              className="absolute inset-0 bg-slate-900/70 backdrop-blur-md" 
             />
             
-            <div className="absolute right-0 top-0 bottom-0 w-[300px] bg-white shadow-2xl flex flex-col">
-                <div className="flex items-center justify-between px-6 pt-6 mb-8">
-                  <Link href="/" className="flex items-center gap-3 flex-shrink-0" onClick={() => setMobileOpen(false)}>
-                    <div style={{ position: 'relative', width: '48px', height: '48px', flexShrink: 0, borderRadius: '50%', overflow: 'hidden', border: '2px solid #e2e8f0' }}>
-                      <Image 
-                        src="/logo-v2.png" 
-                        alt="Company Logo" 
-                        fill
-                        sizes="(max-width: 768px) 48px, 48px"
-                        style={{ objectFit: 'cover' }}
-                      />
-                    </div>
-                    <div className="flex flex-col">
-                      <span className="text-xl font-display font-black text-slate-900 leading-none tracking-tight whitespace-nowrap">Metalplanz</span>
-                      <span className="text-[9px] font-bold text-slate-500 tracking-[0.15em] uppercase mt-0.5">Engineering</span>
-                    </div>
-                  </Link>
-                  <button
-                    type="button"
-                    className="p-2 -mr-2 text-slate-500 hover:text-slate-900"
-                    onClick={() => setMobileOpen(false)}
-                  >
-                  <X size={24} />
+            {/* Sidebar Panel */}
+            <motion.div
+              initial={{ x: "100%" }}
+              animate={{ x: 0 }}
+              exit={{ x: "100%" }}
+              transition={{ type: "spring", damping: 28, stiffness: 280 }}
+              className="absolute right-0 top-0 bottom-0 w-[320px] flex flex-col"
+              style={{
+                background: "linear-gradient(160deg, #0d1829 0%, #0f172a 40%, #111827 100%)",
+                borderLeft: "1px solid rgba(255,255,255,0.06)",
+                boxShadow: "-20px 0 60px rgba(0,0,0,0.5)",
+              }}
+            >
+              {/* Decorative accent glow */}
+              <div style={{
+                position: "absolute",
+                top: "-60px",
+                right: "-40px",
+                width: "220px",
+                height: "220px",
+                borderRadius: "50%",
+                background: "radial-gradient(circle, rgba(232,114,10,0.12) 0%, transparent 70%)",
+                pointerEvents: "none",
+              }} />
+
+              {/* Header */}
+              <div className="flex items-center justify-between px-6 pt-8 pb-6" style={{ borderBottom: "1px solid rgba(255,255,255,0.05)" }}>
+                <Link href="/" className="flex items-center gap-3 flex-shrink-0" onClick={() => setMobileOpen(false)}>
+                  <div style={{ position: 'relative', width: '44px', height: '44px', flexShrink: 0, borderRadius: '50%', overflow: 'hidden', border: '2px solid rgba(232,114,10,0.3)', boxShadow: '0 0 12px rgba(232,114,10,0.15)' }}>
+                    <Image 
+                      src="/logo-v2.png" 
+                      alt="Company Logo" 
+                      fill
+                      sizes="44px"
+                      style={{ objectFit: 'cover' }}
+                    />
+                  </div>
+                  <div className="flex flex-col">
+                    <span className="text-[18px] font-display font-black text-white leading-none tracking-tight">Metalplanz</span>
+                    <span className="text-[8px] font-bold tracking-[0.25em] uppercase mt-1" style={{ color: '#e8720a' }}>Engineering</span>
+                  </div>
+                </Link>
+                <button
+                  type="button"
+                  onClick={() => setMobileOpen(false)}
+                  className="w-9 h-9 rounded-xl flex items-center justify-center text-slate-400 hover:text-white transition-colors"
+                  style={{ background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)" }}
+                >
+                  <X size={18} />
                 </button>
               </div>
 
-              <div className="flex-1 overflow-y-auto px-6 py-8">
-                <div className="flex flex-col gap-4">
-                  {navLinks.map((link, idx) => (
-                    <motion.div 
-                      key={link.label}
-                      initial={{ opacity: 0, x: 20 }}
-                      animate={{ opacity: 1, x: 0 }}
-                      transition={{ delay: 0.1 + idx * 0.05 }}
-                    >
-                      {link.dropdown ? (
-                        <div className="flex flex-col gap-2">
-                          <div className="text-xs font-black uppercase tracking-widest text-slate-400 mb-1">
-                            {link.label}
-                          </div>
-                          <div className="flex flex-col gap-1">
-                            {link.dropdown.map((sub) => (
-                              <Link
-                                key={sub.label}
-                                href={sub.href}
-                                onClick={() => setMobileOpen(false)}
-                                className="group flex items-center justify-between py-2 text-lg font-bold text-slate-800 hover:text-accent transition-all"
+              {/* Nav Links */}
+              <div className="flex-1 overflow-y-auto custom-scrollbar" style={{ padding: "16px 16px 8px" }}>
+                <div className="flex flex-col gap-1">
+                  {navLinks.map((link, idx) => {
+                    const isActive = pathname === link.href || (link.href !== "/" && pathname.startsWith(link.href));
+                    const isDropdownOpen = activeDropdown === link.label;
+
+                    return (
+                      <motion.div
+                        key={link.label}
+                        initial={{ opacity: 0, x: 24 }}
+                        animate={{ opacity: 1, x: 0 }}
+                        transition={{
+                          duration: 0.45,
+                          delay: 0.05 + idx * 0.07,
+                          ease: [0.16, 1, 0.3, 1],
+                        }}
+                      >
+                        {link.dropdown ? (
+                          <div>
+                            {/* Accordion Toggle */}
+                            <button
+                              type="button"
+                              onClick={() => setActiveDropdown(isDropdownOpen ? null : link.label)}
+                              className="w-full flex items-center gap-3 px-3 py-3 rounded-xl transition-all group"
+                              style={{
+                                background: isDropdownOpen ? "rgba(232,114,10,0.08)" : "transparent",
+                                border: isDropdownOpen ? "1px solid rgba(232,114,10,0.15)" : "1px solid transparent",
+                              }}
+                            >
+                              <div
+                                className="flex items-center justify-center w-9 h-9 rounded-lg flex-shrink-0 transition-all"
+                                style={{
+                                  background: isDropdownOpen ? "rgba(232,114,10,0.15)" : "rgba(255,255,255,0.05)",
+                                  border: isDropdownOpen ? "1px solid rgba(232,114,10,0.3)" : "1px solid rgba(255,255,255,0.06)",
+                                }}
                               >
-                                {sub.label}
-                                <ArrowRight size={18} className="opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
-                              </Link>
-                            ))}
+                                {link.icon && <link.icon size={16} style={{ color: isDropdownOpen ? "#e8720a" : "#64748b" }} />}
+                              </div>
+                              <span
+                                className="flex-1 text-left text-[15px] font-bold tracking-tight"
+                                style={{ color: isDropdownOpen ? "#ffffff" : "#94a3b8" }}
+                              >
+                                {link.label}
+                              </span>
+                              <ChevronDown
+                                size={15}
+                                style={{
+                                  color: isDropdownOpen ? "#e8720a" : "#475569",
+                                  transform: isDropdownOpen ? "rotate(180deg)" : "rotate(0deg)",
+                                  transition: "transform 0.3s ease",
+                                }}
+                              />
+                            </button>
+
+                            {/* Accordion Body */}
+                            <AnimatePresence>
+                              {isDropdownOpen && (
+                                <motion.div
+                                  initial={{ opacity: 0, height: 0 }}
+                                  animate={{ opacity: 1, height: "auto" }}
+                                  exit={{ opacity: 0, height: 0 }}
+                                  transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
+                                  style={{ overflow: "hidden" }}
+                                >
+                                  <div className="mt-1 ml-3 pl-4 flex flex-col gap-0.5 pb-2" style={{ borderLeft: "2px solid rgba(232,114,10,0.2)" }}>
+                                    {link.dropdown.map((sub, sidx) => (
+                                      <motion.div
+                                        key={sub.label}
+                                        initial={{ opacity: 0, x: 8 }}
+                                        animate={{ opacity: 1, x: 0 }}
+                                        transition={{ delay: sidx * 0.04 }}
+                                      >
+                                        <Link
+                                          href={sub.href}
+                                          onClick={() => setMobileOpen(false)}
+                                          className="group flex items-center justify-between px-3 py-2.5 rounded-lg transition-all"
+                                          style={{ color: "#64748b" }}
+                                          onMouseEnter={e => {
+                                            (e.currentTarget as HTMLElement).style.color = "#ffffff";
+                                            (e.currentTarget as HTMLElement).style.background = "rgba(255,255,255,0.04)";
+                                          }}
+                                          onMouseLeave={e => {
+                                            (e.currentTarget as HTMLElement).style.color = "#64748b";
+                                            (e.currentTarget as HTMLElement).style.background = "transparent";
+                                          }}
+                                        >
+                                          <span className="text-[13px] font-semibold">{sub.label}</span>
+                                          <ArrowRight size={12} className="opacity-0 group-hover:opacity-100 transition-opacity" style={{ color: "#e8720a" }} />
+                                        </Link>
+                                      </motion.div>
+                                    ))}
+                                  </div>
+                                </motion.div>
+                              )}
+                            </AnimatePresence>
                           </div>
-                        </div>
-                      ) : (
-                        <Link
-                          href={link.href}
-                          onClick={() => setMobileOpen(false)}
-                          className="group flex items-center justify-between py-2 text-xl font-black text-slate-900 hover:text-accent transition-all"
-                        >
-                          {link.label}
-                          <ArrowRight size={20} className="opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all" />
-                        </Link>
-                      )}
-                    </motion.div>
-                  ))}
+                        ) : (
+                          <Link
+                            href={link.href}
+                            onClick={() => setMobileOpen(false)}
+                            className="group flex items-center gap-3 px-3 py-3 rounded-xl transition-all"
+                            style={{
+                              background: isActive ? "rgba(232,114,10,0.1)" : "transparent",
+                              border: isActive ? "1px solid rgba(232,114,10,0.2)" : "1px solid transparent",
+                            }}
+                          >
+                            <div
+                              className="flex items-center justify-center w-9 h-9 rounded-lg flex-shrink-0 transition-all"
+                              style={{
+                                background: isActive ? "rgba(232,114,10,0.15)" : "rgba(255,255,255,0.05)",
+                                border: isActive ? "1px solid rgba(232,114,10,0.3)" : "1px solid rgba(255,255,255,0.06)",
+                              }}
+                            >
+                              {link.icon && <link.icon size={16} style={{ color: isActive ? "#e8720a" : "#64748b" }} />}
+                            </div>
+                            <span
+                              className="flex-1 text-[15px] font-bold tracking-tight transition-colors"
+                              style={{ color: isActive ? "#ffffff" : "#94a3b8" }}
+                            >
+                              {link.label}
+                            </span>
+                            {isActive ? (
+                              <div style={{ width: 6, height: 6, borderRadius: "50%", background: "#e8720a", flexShrink: 0 }} />
+                            ) : (
+                              <ArrowRight size={15} className="opacity-0 group-hover:opacity-100 transition-all -translate-x-1 group-hover:translate-x-0" style={{ color: "#e8720a" }} />
+                            )}
+                          </Link>
+                        )}
+                      </motion.div>
+                    );
+                  })}
                 </div>
               </div>
 
-              <div className="p-6 border-t border-slate-100 bg-slate-50">
+              {/* Footer */}
+              <div style={{ padding: "16px 20px 24px", borderTop: "1px solid rgba(255,255,255,0.05)", background: "rgba(0,0,0,0.2)" }}>
+                {/* Social row */}
+                <div className="flex items-center justify-center gap-3 mb-4">
+                  <span className="text-[10px] font-bold tracking-[0.15em] uppercase text-slate-600">Follow us</span>
+                  <div className="flex gap-2">
+                    <a
+                      href="#"
+                      className="w-9 h-9 rounded-xl flex items-center justify-center transition-all duration-300"
+                      style={{ background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)", color: "#64748b" }}
+                      onMouseEnter={e => {
+                        (e.currentTarget as HTMLElement).style.background = "rgba(232,114,10,0.15)";
+                        (e.currentTarget as HTMLElement).style.borderColor = "rgba(232,114,10,0.4)";
+                        (e.currentTarget as HTMLElement).style.color = "#e8720a";
+                      }}
+                      onMouseLeave={e => {
+                        (e.currentTarget as HTMLElement).style.background = "rgba(255,255,255,0.05)";
+                        (e.currentTarget as HTMLElement).style.borderColor = "rgba(255,255,255,0.08)";
+                        (e.currentTarget as HTMLElement).style.color = "#64748b";
+                      }}
+                    >
+                      <Linkedin size={15} />
+                    </a>
+                    <a
+                      href="#"
+                      className="w-9 h-9 rounded-xl flex items-center justify-center transition-all duration-300"
+                      style={{ background: "rgba(255,255,255,0.05)", border: "1px solid rgba(255,255,255,0.08)", color: "#64748b" }}
+                      onMouseEnter={e => {
+                        (e.currentTarget as HTMLElement).style.background = "rgba(232,114,10,0.15)";
+                        (e.currentTarget as HTMLElement).style.borderColor = "rgba(232,114,10,0.4)";
+                        (e.currentTarget as HTMLElement).style.color = "#e8720a";
+                      }}
+                      onMouseLeave={e => {
+                        (e.currentTarget as HTMLElement).style.background = "rgba(255,255,255,0.05)";
+                        (e.currentTarget as HTMLElement).style.borderColor = "rgba(255,255,255,0.08)";
+                        (e.currentTarget as HTMLElement).style.color = "#64748b";
+                      }}
+                    >
+                      <Instagram size={15} />
+                    </a>
+                  </div>
+                </div>
+
+                {/* CTA Button */}
                 <Link
                   href="/contact"
                   onClick={() => setMobileOpen(false)}
-                  className="btn-primary w-full justify-center py-4 rounded-xl text-base shadow-lg shadow-accent/20"
+                  className="w-full flex items-center justify-center gap-2 font-black text-white rounded-2xl transition-all active:scale-[0.97]"
+                  style={{
+                    padding: "14px 24px",
+                    background: "linear-gradient(135deg, #e8720a 0%, #ff8c2a 100%)",
+                    boxShadow: "0 4px 20px rgba(232,114,10,0.35), inset 0 1px 0 rgba(255,255,255,0.1)",
+                    fontSize: "15px",
+                    letterSpacing: "-0.01em",
+                  }}
                 >
                   Get a Quote
+                  <ArrowRight size={17} />
                 </Link>
               </div>
-            </div>
+            </motion.div>
           </motion.div>
         )}
       </AnimatePresence>

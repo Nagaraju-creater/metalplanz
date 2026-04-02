@@ -10,7 +10,9 @@ import {
   Phone, 
   Mail,
   ArrowRight,
-  ShieldCheck
+  ShieldCheck,
+  Sparkles,
+  MessageSquare
 } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -23,23 +25,24 @@ const footerLinks = {
     { label: "Product Gallery", href: "/products" },
     { label: "Contact Us", href: "/contact" },
   ],
-  "Our Solutions": [
-    { label: "Structural Steel", href: "/solutions#structural" },
-    { label: "Precision Machining", href: "/solutions#machining" },
-    { label: "Custom Fabrication", href: "/solutions#fabrication" },
-    { label: "Surface Treatment", href: "/solutions#surface" },
+  "Solutions": [
+    { label: "Investment Casting", href: "/solutions#investment" },
+    { label: "Sand Casting", href: "/solutions#sand" },
+    { label: "Forging", href: "/solutions#forging" },
+    { label: "HPDC", href: "/solutions#hpdc" },
+    { label: "Pipes & Fittings", href: "/solutions#pipes" },
   ],
   "Company": [
-    { label: "Privacy Policy", href: "/privacy" },
-    { label: "Terms of Service", href: "/terms" },
-    { label: "Global Presence", href: "/contact" },
+    { label: "Our Story", href: "/about#story" },
+    { label: "Quality Standards", href: "/about#values" },
+    { label: "Global Reach", href: "/contact" },
   ],
 };
 
 const socialLinks = [
-  { Icon: Twitter, href: "#" },
-  { Icon: Linkedin, href: "#" },
-  { Icon: Instagram, href: "#" },
+  { Icon: Twitter, href: "#", name: "Twitter" },
+  { Icon: Linkedin, href: "#", name: "LinkedIn" },
+  { Icon: Instagram, href: "#", name: "Instagram" },
 ];
 
 export default function Footer() {
@@ -47,135 +50,105 @@ export default function Footer() {
 
   return (
     <footer style={{ 
-      backgroundColor: '#0f172a', 
+      backgroundColor: '#0a0d17', 
       color: '#ffffff', 
-      padding: '60px 24px 40px', 
+      paddingTop: '0',
+      paddingBottom: '40px',
       position: 'relative', 
       overflow: 'hidden',
-      borderTop: '1px solid rgba(255, 255, 255, 0.05)'
+      borderTop: '1px solid rgba(255, 255, 255, 0.03)'
     }}>
-      {/* Background Decor */}
-      <div style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', pointerEvents: 'none', opacity: 0.4 }}>
-        <div style={{ position: 'absolute', top: '-10%', right: '-5%', width: '500px', height: '500px', background: 'radial-gradient(circle, rgba(232, 114, 10, 0.08) 0%, transparent 70%)', filter: 'blur(60px)' }} />
-        <div style={{ position: 'absolute', bottom: '-10%', left: '-5%', width: '400px', height: '400px', background: 'radial-gradient(circle, rgba(232, 114, 10, 0.05) 0%, transparent 70%)', filter: 'blur(60px)' }} />
+      
+      {/* Cinematic Background Elements */}
+      <div style={{ position: 'absolute', inset: 0, pointerEvents: 'none', zIndex: 0 }}>
+        {/* Subtle Grid Pattern Overlay */}
+        <div style={{ 
+          position: 'absolute', 
+          inset: 0, 
+          backgroundImage: 'radial-gradient(circle at 2px 2px, rgba(232, 114, 10, 0.05) 1px, transparent 0)', 
+          backgroundSize: '40px 40px',
+          opacity: 0.5
+        }} />
+        
+        {/* Large Atmospheric Gradients */}
+        <div style={{ position: 'absolute', top: '20%', right: '-10%', width: '800px', height: '800px', background: 'radial-gradient(circle, rgba(232, 114, 10, 0.08) 0%, transparent 70%)', filter: 'blur(100px)' }} />
+        <div style={{ position: 'absolute', bottom: '-20%', left: '-10%', width: '600px', height: '600px', background: 'radial-gradient(circle, rgba(232, 114, 10, 0.05) 0%, transparent 70%)', filter: 'blur(80px)' }} />
       </div>
 
-      <div style={{ maxWidth: '1280px', margin: '0 auto', position: 'relative', zIndex: 10 }}>
+      <div style={{ maxWidth: '1280px', margin: '80px auto 0', position: 'relative', zIndex: 10, padding: '0 24px' }}>
         
-        {/* Top Section: Brand & High-Level Info */}
+        {/* Middle Section: Top Row Navigation Grid */}
         <div style={{ 
           display: 'grid', 
-          gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', 
+          gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', 
           gap: '60px', 
-          marginBottom: '50px',
-          paddingBottom: '50px',
-          borderBottom: '1px solid rgba(255, 255, 255, 0.1)'
+          marginBottom: '80px'
         }}>
-          {/* Brand Column */}
-          <div style={{ maxWidth: '440px' }}>
+          {/* Brand Identity Column */}
+          <div style={{ gridColumn: 'span 1 / span 2', minWidth: '320px' }}>
             <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '16px', textDecoration: 'none', marginBottom: '32px' }}>
-              <div style={{ position: 'relative', width: '60px', height: '60px', backgroundColor: '#ffffff', borderRadius: '50%', overflow: 'hidden', padding: '8px', display: 'flex', alignItems: 'center', justifyContent: 'center', border: '1px solid rgba(255, 255, 255, 0.1)' }}>
-                <Image src="/logo-v2.png" alt="Metalplanz" width={44} height={44} style={{ objectFit: 'contain' }} />
+              <div style={{ position: 'relative', width: '64px', height: '64px', backgroundColor: '#ffffff', borderRadius: '50%', overflow: 'hidden', padding: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', border: '1px solid rgba(255, 255, 255, 0.2)', boxShadow: '0 10px 20px -5px rgba(0,0,0,0.3)' }}>
+                <Image src="/logo-v2.png" alt="Metalplanz" width={48} height={48} style={{ objectFit: 'contain' }} />
               </div>
               <div>
-                <span style={{ fontSize: '28px', fontWeight: 900, color: '#ffffff', letterSpacing: '-0.02em', display: 'block', lineHeight: 1 }}>Metalplanz</span>
-                <span style={{ fontSize: '10px', color: 'rgba(255, 255, 255, 0.5)', textTransform: 'uppercase', letterSpacing: '0.3em', fontWeight: 800 }}>Engineering</span>
+                <span style={{ fontSize: '32px', fontWeight: 900, color: '#ffffff', letterSpacing: '-0.02em', display: 'block', lineHeight: 1 }}>Metalplanz</span>
+                <span style={{ fontSize: '11px', color: 'rgba(255, 255, 255, 0.5)', textTransform: 'uppercase', letterSpacing: '0.4em', fontWeight: 800 }}>Engineering</span>
               </div>
             </Link>
-            <p style={{ fontSize: '17px', lineHeight: 1.6, color: 'rgba(255, 255, 255, 0.7)', marginBottom: '32px' }}>
-              Precision engineering solutions delivered with five years of manufacturing excellence and global supply chain expertise.
+            <p style={{ fontSize: '17px', lineHeight: 1.7, color: 'rgba(255, 255, 255, 0.65)', marginBottom: '40px', maxWidth: '380px' }}>
+              Delivering precision engineering and high-fidelity fabrication solutions since 2020. Our facility is the hub where complex industrial challenges meet elegant manufacturing solutions.
             </p>
-            <div style={{ display: 'flex', gap: '12px' }}>
-              {socialLinks.map(({ Icon, href }, i) => (
+            <div style={{ display: 'flex', gap: '16px' }}>
+              {socialLinks.map(({ Icon, href, name }, i) => (
                 <motion.a
                   key={i}
                   href={href}
-                  whileHover={{ scale: 1.1, backgroundColor: 'rgba(255, 255, 255, 0.15)' }}
+                  aria-label={name}
+                  whileHover={{ scale: 1.1, backgroundColor: 'rgba(232, 114, 10, 0.2)', borderColor: 'rgba(232, 114, 10, 0.3)' }}
                   style={{ 
-                    width: '44px', 
-                    height: '44px', 
-                    borderRadius: '12px', 
-                    backgroundColor: 'rgba(255, 255, 255, 0.08)', 
+                    width: '48px', 
+                    height: '48px', 
+                    borderRadius: '16px', 
+                    backgroundColor: 'rgba(255, 255, 255, 0.05)', 
                     display: 'flex', 
                     alignItems: 'center', 
                     justifyContent: 'center', 
                     color: '#ffffff', 
                     textDecoration: 'none',
-                    border: '1px solid rgba(255, 255, 255, 0.1)',
-                    transition: 'border-color 0.2s'
+                    border: '1px solid rgba(255, 255, 255, 0.08)',
+                    transition: 'all 0.3s ease'
                   }}
                 >
-                  <Icon size={18} />
+                  <Icon size={20} />
                 </motion.a>
               ))}
             </div>
           </div>
 
-          {/* Contact Summary Column */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
-            <h4 style={{ fontSize: '13px', fontWeight: 800, color: '#e8720a', textTransform: 'uppercase', letterSpacing: '0.15em', marginBottom: '8px' }}>Global Presence</h4>
-            
-            <div style={{ display: 'flex', alignItems: 'start', gap: '20px' }}>
-              <div style={{ width: '48px', height: '48px', backgroundColor: 'rgba(232, 114, 10, 0.1)', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-                <MapPin size={20} color="#e8720a" />
-              </div>
-              <div>
-                <span style={{ fontSize: '11px', fontWeight: 800, color: 'rgba(255, 255, 255, 0.4)', textTransform: 'uppercase', display: 'block', marginBottom: '4px' }}>Headquarters</span>
-                <p style={{ fontSize: '15px', fontWeight: 700, color: '#ffffff', lineHeight: 1.4 }}>
-                  1st Floor, 2/357, Thiruvalluvar Nagar,<br />
-                  Zuzuvadi, Hosur, TN - 635126
-                </p>
-              </div>
-            </div>
-
-            <div style={{ display: 'flex', alignItems: 'start', gap: '20px' }}>
-              <div style={{ width: '48px', height: '48px', backgroundColor: 'rgba(59, 130, 246, 0.1)', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-                <Mail size={20} color="#3b82f6" />
-              </div>
-              <div>
-                <span style={{ fontSize: '11px', fontWeight: 800, color: 'rgba(255, 255, 255, 0.4)', textTransform: 'uppercase', display: 'block', marginBottom: '4px' }}>Inquiries</span>
-                <a href="mailto:metalplanz@gmail.com" style={{ fontSize: '16px', fontWeight: 700, color: '#ffffff', textDecoration: 'none', borderBottom: '1px solid rgba(255, 255, 255, 0.1)' }}>metalplanz@gmail.com</a>
-              </div>
-            </div>
-
-            <div style={{ display: 'flex', alignItems: 'start', gap: '20px' }}>
-              <div style={{ width: '48px', height: '48px', backgroundColor: 'rgba(16, 185, 129, 0.1)', borderRadius: '12px', display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-                <Phone size={20} color="#10b981" />
-              </div>
-              <div>
-                <span style={{ fontSize: '11px', fontWeight: 800, color: 'rgba(255, 255, 255, 0.4)', textTransform: 'uppercase', display: 'block', marginBottom: '4px' }}>Call Us</span>
-                <p style={{ fontSize: '16px', fontWeight: 700, color: '#ffffff' }}>+91 74489 82275</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        {/* Middle Section: Navigation Layout */}
-        <div style={{ 
-          display: 'grid', 
-          gridTemplateColumns: 'repeat(auto-fit, minmax(180px, 1fr))', 
-          gap: '40px',
-          marginBottom: '40px'
-        }}>
+          {/* Dynamic Link Groups */}
           {Object.entries(footerLinks).map(([category, links]) => (
             <div key={category}>
-              <h5 style={{ fontSize: '12px', fontWeight: 800, color: 'rgba(255, 255, 255, 0.5)', textTransform: 'uppercase', letterSpacing: '0.15em', marginBottom: '24px' }}>{category}</h5>
-              <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '14px' }}>
+              <h5 style={{ fontSize: '13px', fontWeight: 800, color: '#ffffff', textTransform: 'uppercase', letterSpacing: '0.2em', marginBottom: '32px', position: 'relative' }}>
+                {category}
+                <div style={{ position: 'absolute', bottom: '-12px', left: 0, width: '24px', height: '2px', backgroundColor: '#e8720a' }} />
+              </h5>
+              <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '16px' }}>
                 {links.map((link) => (
                   <li key={link.label}>
                     <Link 
                       href={link.href} 
                       style={{ 
                         fontSize: '15px', 
-                        color: 'rgba(255, 255, 255, 0.7)', 
+                        color: 'rgba(255, 255, 255, 0.55)', 
                         textDecoration: 'none', 
-                        transition: 'all 0.2s ease',
+                        transition: 'all 0.3s ease',
                         display: 'inline-flex',
                         alignItems: 'center',
-                        gap: '6px'
+                        gap: '8px'
                       }}
-                      className="footer-link-hover"
+                      className="footer-link-premium"
                     >
+                      <ArrowRight size={14} className="link-arrow" style={{ opacity: 0, marginLeft: '-18px', transition: 'all 0.3s ease' }} />
                       {link.label}
                     </Link>
                   </li>
@@ -183,49 +156,93 @@ export default function Footer() {
               </ul>
             </div>
           ))}
+        </div>
 
-          {/* Quality Column */}
-          <div style={{ backgroundColor: 'rgba(255, 255, 255, 0.03)', borderRadius: '24px', padding: '32px', border: '1px solid rgba(255, 255, 255, 0.05)' }}>
-            <div style={{ display: 'flex', gap: '12px', marginBottom: '20px' }}>
-              <ShieldCheck size={20} color="#e8720a" />
-              <span style={{ fontSize: '13px', fontWeight: 800, color: '#ffffff' }}>ISO 9001:2015</span>
+        {/* Info Blocks Bottom Row */}
+        <div style={{ 
+          display: 'grid', 
+          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', 
+          gap: '32px',
+          paddingBottom: '80px',
+          borderBottom: '1px solid rgba(255, 255, 255, 0.08)'
+        }}>
+          {/* Location Block */}
+          <div style={{ display: 'flex', gap: '20px', alignItems: 'center', backgroundColor: 'rgba(255, 255, 255, 0.02)', padding: '24px', borderRadius: '24px', border: '1px solid rgba(255, 255, 255, 0.05)' }}>
+            <div style={{ width: '56px', height: '56px', backgroundColor: 'rgba(232, 114, 10, 0.1)', borderRadius: '16px', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#e8720a' }}>
+              <MapPin size={24} />
             </div>
-            <p style={{ fontSize: '13px', lineHeight: 1.5, color: 'rgba(255, 255, 255, 0.5)', marginBottom: '20px' }}>
-              Committed to delivering world-class engineering standards with zero-defect quality assurance.
-            </p>
-            <Link href="/about" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', fontSize: '12px', fontWeight: 800, color: '#e8720a', textDecoration: 'none' }}>
-              Quality Policy <ArrowRight size={14} />
-            </Link>
+            <div>
+              <span style={{ fontSize: '11px', fontWeight: 800, color: 'rgba(255, 255, 255, 0.4)', textTransform: 'uppercase', letterSpacing: '0.1em', display: 'block', marginBottom: '4px' }}>Manufacturing Hub</span>
+              <p style={{ fontSize: '14px', fontWeight: 700, color: '#ffffff', lineHeight: 1.4 }}>Zuzuvadi, Hosur, TN - 635126</p>
+            </div>
+          </div>
+
+          {/* Contact Block */}
+          <div style={{ display: 'flex', gap: '20px', alignItems: 'center', backgroundColor: 'rgba(255, 255, 255, 0.02)', padding: '24px', borderRadius: '24px', border: '1px solid rgba(255, 255, 255, 0.05)' }}>
+            <div style={{ width: '56px', height: '56px', backgroundColor: 'rgba(59, 130, 246, 0.1)', borderRadius: '16px', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#3b82f6' }}>
+              <Mail size={24} />
+            </div>
+            <div>
+              <span style={{ fontSize: '11px', fontWeight: 800, color: 'rgba(255, 255, 255, 0.4)', textTransform: 'uppercase', letterSpacing: '0.1em', display: 'block', marginBottom: '4px' }}>Technical Inquiries</span>
+              <a href="mailto:metalplanz@gmail.com" style={{ fontSize: '14px', fontWeight: 700, color: '#ffffff', textDecoration: 'none' }}>metalplanz@gmail.com</a>
+            </div>
+          </div>
+
+          {/* Trust Block */}
+          <div style={{ display: 'flex', gap: '20px', alignItems: 'center', backgroundColor: 'linear-gradient(135deg, rgba(232, 114, 10, 0.15) 0%, transparent 100%)', padding: '24px', borderRadius: '24px', border: '1px solid rgba(232, 114, 10, 0.2)' }}>
+            <div style={{ width: '56px', height: '56px', backgroundColor: 'rgba(232, 114, 10, 0.2)', borderRadius: '16px', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#e8720a' }}>
+              <ShieldCheck size={24} />
+            </div>
+            <div>
+              <span style={{ fontSize: '11px', fontWeight: 800, color: 'rgba(255, 255, 255, 0.4)', textTransform: 'uppercase', letterSpacing: '0.1em', display: 'block', marginBottom: '4px' }}>ISO Certified</span>
+              <p style={{ fontSize: '14px', fontWeight: 700, color: '#ffffff', lineHeight: 1.4 }}>ISO 9001:2015 Excellence</p>
+            </div>
           </div>
         </div>
 
-        {/* Bottom Section: Copyright & Legal */}
+        {/* Final Copyright Row */}
         <div style={{ 
-          borderTop: '1px solid rgba(255, 255, 255, 0.1)', 
-          paddingTop: '32px', 
+          paddingTop: '40px', 
           display: 'flex', 
           flexDirection: 'column', 
           justifyContent: 'space-between', 
           alignItems: 'center', 
           gap: '24px' 
-        }} className="footer-bottom">
-          <p style={{ fontSize: '13px', color: 'rgba(255, 255, 255, 0.4)', fontWeight: 500 }}>
-            © {currentYear} Metalplanz Engineering. All rights reserved. Precision manufactured in India.
+        }} className="footer-copyright-container">
+          <p style={{ fontSize: '13px', color: 'rgba(255, 255, 255, 0.35)', fontWeight: 500 }}>
+            © {currentYear} Metalplanz. Precision Engineered in India.
           </p>
           <div style={{ display: 'flex', gap: '32px' }}>
-            <Link href="/privacy" style={{ fontSize: '13px', color: 'rgba(255, 255, 255, 0.4)', textDecoration: 'none' }}>Privacy Policy</Link>
-            <Link href="/terms" style={{ fontSize: '13px', color: 'rgba(255, 255, 255, 0.4)', textDecoration: 'none' }}>Terms of Service</Link>
+            <Link href="/privacy" className="legal-link">Privacy Policy</Link>
+            <Link href="/terms" className="legal-link">Terms of Service</Link>
           </div>
         </div>
       </div>
 
       <style jsx>{`
-        .footer-link-hover:hover {
+        .footer-link-premium:hover {
           color: #e8720a !important;
-          transform: translateX(4px);
+          transform: translateX(18px);
+        }
+        .footer-link-premium:hover .link-arrow {
+          opacity: 1 !important;
+          margin-left: -24px !important;
+        }
+        .cta-button-hover:hover {
+          transform: scale(1.05) translateY(-4px) !important;
+          box-shadow: 0 30px 60px -15px rgba(232, 114, 10, 0.5) !important;
+        }
+        .legal-link {
+          font-size: 13px;
+          color: rgba(255, 255, 255, 0.35);
+          text-decoration: none;
+          transition: color 0.2s;
+        }
+        .legal-link:hover {
+          color: #ffffff;
         }
         @media (min-width: 768px) {
-          .footer-bottom {
+          .footer-copyright-container {
             flex-direction: row !important;
           }
         }

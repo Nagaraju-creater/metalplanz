@@ -185,13 +185,14 @@ export default function HeroSlider() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.72, duration: 0.6, ease: "easeOut" }}
-                style={{ display: 'flex', alignItems: 'center', gap: '16px', flexWrap: 'wrap' }}
+                style={{ display: 'flex', flexWrap: 'wrap', gap: '16px' }}
               >
                 <Link
                   href={slide.cta.href}
                   style={{
                     display: 'inline-flex',
                     alignItems: 'center',
+                    justifyContent: 'center',
                     gap: '10px',
                     background: 'linear-gradient(135deg, #e8720a, #f59332)',
                     color: '#ffffff',
@@ -221,6 +222,7 @@ export default function HeroSlider() {
                   style={{
                     display: 'inline-flex',
                     alignItems: 'center',
+                    justifyContent: 'center',
                     gap: '8px',
                     color: 'rgba(255,255,255,0.8)',
                     fontWeight: 600,
@@ -251,7 +253,7 @@ export default function HeroSlider() {
       </div>
 
       {/* Bottom bar: indicators + controls */}
-      <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, zIndex: 20, display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', padding: '0 64px 36px' }}>
+      <div style={{ position: 'absolute', bottom: '36px', left: '64px', right: '64px', zIndex: 20, display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between' }}>
 
         {/* Slide indicators with progress */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
@@ -283,16 +285,15 @@ export default function HeroSlider() {
                 />
               )}
               {current === i && (
-                <div
+                <motion.div
                   style={{
                     position: 'absolute',
                     top: 0,
                     left: 0,
                     height: '100%',
-                    width: `${progress}%`,
                     background: '#e8720a',
                     borderRadius: '2px',
-                    transition: 'width 0.05s linear',
+                    width: `${progress}%`
                   }}
                 />
               )}
@@ -300,8 +301,8 @@ export default function HeroSlider() {
           ))}
         </div>
 
-        {/* Navigation arrows + counter */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+        {/* Navigation arrows + counter - Hidden on small mobile */}
+        <div className="hidden sm:flex items-center gap-4">
 
           <button
             onClick={prev}

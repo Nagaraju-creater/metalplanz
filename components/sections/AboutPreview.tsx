@@ -5,6 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 
 const capabilities = [
+  { name: "R&D and Design Support", color: "#6366f1" },
   { name: "Investment Casting", color: "#3b82f6" },
   { name: "Sand Casting", color: "#8b5cf6" },
   { name: "Forging", color: "#e8720a" },
@@ -49,6 +50,14 @@ function CountingStat({ value, suffix, label, color }: { value: number; suffix: 
 
 export default function AboutPreview() {
   const [hoveredTech, setHoveredTech] = useState<number | null>(null);
+  const [activeGlow, setActiveGlow] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setActiveGlow((prev) => (prev + 1) % capabilities.length);
+    }, 2000);
+    return () => clearInterval(timer);
+  }, []);
 
   return (
     <section className="bg-white overflow-hidden" style={{ paddingTop: '100px', paddingBottom: '120px' }}>
@@ -113,13 +122,15 @@ export default function AboutPreview() {
 
             {/* Orbiting Interactive Hexagons with Intense 3D Effect */}
             <div style={{ position: 'absolute', inset: 0, transformStyle: 'preserve-3d' }}>
-              {capabilities.map((tech, index) => {
-                const angle = (index * 60 - 90) * (Math.PI / 180);
+              {capabilities.map((tech: any, index) => {
+                const angleStep = 360 / capabilities.length;
+                const angle = (index * angleStep - 90) * (Math.PI / 180);
                 const radiusX = 42; 
                 const radiusY = 38;
                 const left = 50 + radiusX * Math.cos(angle);
                 const top = 50 + radiusY * Math.sin(angle);
                 const isHovered = hoveredTech === index;
+                const isGlowing = index === activeGlow || isHovered;
 
                 return (
                   <motion.div
@@ -139,39 +150,41 @@ export default function AboutPreview() {
                     onMouseEnter={() => setHoveredTech(index)}
                     onMouseLeave={() => setHoveredTech(null)}
                   >
-                    {/* 3D Depth Layer (Shadow/Side) */}
                     <div 
                       style={{
                         position: 'absolute',
                         inset: 4,
                         backgroundColor: '#0f172a',
                         filter: 'blur(8px)',
-                        opacity: 0.3,
-                        transform: 'translateZ(-10px)',
-                        clipPath: 'polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%)'
+                        opacity: 0.4,
+                        transform: 'translateZ(-15px)',
+                        clipPath: 'polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%)',
                       }}
                     />
 
-                    {/* Main Hexagon Face */}
                     <div 
                       style={{ 
                         width: '100%',
                         height: '100%',
-                        backgroundColor: isHovered ? tech.color : '#0f172a',
+                        backgroundColor: isGlowing ? tech.color : '#0f172a',
                         clipPath: 'polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%)',
                         display: 'flex',
                         alignItems: 'center',
                         justifyContent: 'center',
                         padding: '12px',
                         textAlign: 'center',
-                        transition: 'all 0.5s cubic-bezier(0.19, 1, 0.22, 1)',
-                        boxShadow: isHovered 
-                          ? `0 30px 60px ${tech.color}55, inset 0 0 20px rgba(255,255,255,0.3)` 
-                          : '0 15px 35px rgba(0,0,0,0.4)',
+                        transition: 'all 0.6s cubic-bezier(0.19, 1, 0.22, 1)',
+                        boxShadow: isGlowing 
+                          ? `0 35px 70px ${tech.color}66, inset 0 0 20px rgba(255,255,255,0.3)` 
+                          : '0 20px 40px rgba(0,0,0,0.35)',
                         transform: isHovered 
-                          ? 'translateZ(50px) rotateX(10deg) rotateY(10deg)' 
-                          : 'translateZ(0) rotateX(0) rotateY(0)',
-                        border: isHovered ? '2px solid rgba(255,255,255,0.4)' : '1px solid rgba(255,255,255,0.1)'
+                          ? 'translateZ(70px) rotateX(15deg) rotateY(15deg)' 
+                          : isGlowing 
+                            ? 'translateZ(40px) rotateX(12deg) rotateY(8deg)'
+                            : 'translateZ(20px) rotateX(10deg) rotateY(-5deg)',
+                        border: isGlowing 
+                          ? '2px solid rgba(255,255,255,0.5)' 
+                          : '1px solid rgba(255,255,255,0.15)'
                       }}
                     >
                       <span style={{ 
@@ -179,7 +192,12 @@ export default function AboutPreview() {
                         fontWeight: 900, 
                         fontSize: '10px', 
                         lineHeight: '1.1',
-                        textShadow: isHovered ? '0 2px 4px rgba(0,0,0,0.3)' : 'none'
+                        transition: 'all 0.5s ease',
+                        textShadow: isGlowing 
+                          ? `0 0 10px #fff, 0 0 20px ${tech.color}` 
+                          : 'none',
+                        transform: isGlowing ? 'scale(1.15)' : 'scale(1)',
+                        display: 'block'
                       }}>
                         {tech.name}
                       </span>
