@@ -219,36 +219,13 @@ export default function ProductGalleryPage() {
                     </motion.div>
                   </div>
 
-                  {/* Category label */}
-                  <p style={{
-                    marginTop: "clamp(6px, 1.5vw, 10px)",
-                    fontSize: "clamp(7px, 1.8vw, 10px)",
-                    fontWeight: 700,
-                    textTransform: "uppercase",
-                    letterSpacing: "0.07em",
-                    color: "#94a3b8",
-                    fontFamily: "JetBrains Mono, monospace",
-                    textAlign: "center",
-                    lineHeight: 1.3,
-                  }}>
-                    {item.category}
-                  </p>
+
                 </motion.div>
               ))}
             </AnimatePresence>
           </motion.div>
 
-          {/* Item count */}
-          <p style={{
-            textAlign: "center",
-            marginTop: "clamp(24px, 4vw, 48px)",
-            fontSize: "12px",
-            color: "#94a3b8",
-            fontFamily: "JetBrains Mono, monospace",
-            letterSpacing: "0.05em",
-          }}>
-            {filteredItems.length} item{filteredItems.length !== 1 ? "s" : ""} — {activeCategory}
-          </p>
+
         </div>
       </section>
     </main>
