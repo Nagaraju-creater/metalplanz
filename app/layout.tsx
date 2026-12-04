@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+<<<<<<< HEAD
 import { MobileNavProvider } from "@/components/MobileNavContext";
 import StickyActionBar from "@/components/StickyActionBar";
 import { offices, PRIMARY_OFFICE } from "@/data/offices";
@@ -35,6 +36,8 @@ const organizationJsonLd = {
     },
   })),
 };
+=======
+>>>>>>> 55b88f9cefbd3ed98e149e20217300e6b30bd0a3
 
 export const metadata: Metadata = {
   title: {
@@ -81,6 +84,7 @@ export default function RootLayout({
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+<<<<<<< HEAD
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
@@ -93,6 +97,13 @@ export default function RootLayout({
           <Footer />
           <StickyActionBar />
         </MobileNavProvider>
+=======
+      </head>
+      <body className="antialiased">
+        <Navbar />
+        <main>{children}</main>
+        <Footer />
+>>>>>>> 55b88f9cefbd3ed98e149e20217300e6b30bd0a3
       </body>
     </html>
   );
