@@ -6,6 +6,7 @@ import {
   useLayoutEffect,
   useRef,
   useCallback,
+  useSyncExternalStore,
 } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -129,8 +130,44 @@ function renderHeadlineLineWithAccent(
   );
 }
 
+const emptySubscribe = () => () => {};
+
+function subscribeReducedMotion(cb: () => void) {
+  if (typeof window === "undefined") return () => {};
+  const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+  mq.addEventListener("change", cb);
+  return () => mq.removeEventListener("change", cb);
+}
+
+function getReducedMotionSnapshot(): boolean {
+  if (typeof window === "undefined") return false;
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+function getSlowConnectionSnapshot(): boolean {
+  if (typeof navigator === "undefined") return false;
+  const nav = navigator as Navigator & { connection?: NetworkInformationLike };
+  const saveData = Boolean(nav.connection?.saveData);
+  const effectiveType = nav.connection?.effectiveType;
+  return saveData || effectiveType === "slow-2g" || effectiveType === "2g";
+}
+
 export default function HeroVideoCarousel() {
-  const [hasHydrated, setHasHydrated] = useState(false);
+  const hasHydrated = useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false
+  );
+  const prefersReducedMotion = useSyncExternalStore(
+    subscribeReducedMotion,
+    getReducedMotionSnapshot,
+    () => false
+  );
+  const isSlowConnection = useSyncExternalStore(
+    emptySubscribe,
+    getSlowConnectionSnapshot,
+    () => false
+  );
   const [current, setCurrent] = useState(0);
   const [transitionCount, setTransitionCount] = useState(0);
   const [fadingOutIdx, setFadingOutIdx] = useState<number | null>(null);
@@ -143,8 +180,6 @@ export default function HeroVideoCarousel() {
   const [userPaused, setUserPaused] = useState(false);
   const [isInView, setIsInView] = useState(true);
   const [isTabVisible, setIsTabVisible] = useState(true);
-  const [prefersReducedMotion, setPrefersReducedMotion] = useState(false);
-  const [isSlowConnection, setIsSlowConnection] = useState(false);
 
   const sectionRef = useRef<HTMLElement>(null);
   const videoRefs = useRef<Record<number, HTMLVideoElement | null>>({});
@@ -171,26 +206,6 @@ export default function HeroVideoCarousel() {
   const isTimerPaused =
     !shouldPlay || !isCurrentVideoActive || isCurrentBuffering || isCurrentPlayRejected;
   const isActivePosterVisible = staticPosterOnly || !isCurrentVideoActive;
-
-  // Evaluate prefers-reduced-motion & Save-Data / slow connection on mount BEFORE mounting <video>
-  useEffect(() => {
-    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-    const nav = navigator as Navigator & { connection?: NetworkInformationLike };
-
-    const evaluate = () => {
-      setPrefersReducedMotion(mq.matches);
-      const saveData = Boolean(nav.connection?.saveData);
-      const effectiveType = nav.connection?.effectiveType;
-      setIsSlowConnection(
-        saveData || effectiveType === "slow-2g" || effectiveType === "2g"
-      );
-    };
-
-    evaluate();
-    setHasHydrated(true);
-    mq.addEventListener("change", evaluate);
-    return () => mq.removeEventListener("change", evaluate);
-  }, []);
 
   // Pause video playback when hero scrolls offscreen
   useEffect(() => {
@@ -303,12 +318,14 @@ export default function HeroVideoCarousel() {
   );
 
   useEffect(() => {
+    const stallTimers = stallTimersRef.current;
+    const posterHideTimers = posterHideTimersRef.current;
     return () => {
       if (crossfadeTimerRef.current) clearTimeout(crossfadeTimerRef.current);
-      Object.values(stallTimersRef.current).forEach((t) => {
+      Object.values(stallTimers).forEach((t) => {
         if (t) clearTimeout(t);
       });
-      Object.values(posterHideTimersRef.current).forEach((t) => {
+      Object.values(posterHideTimers).forEach((t) => {
         if (t) clearTimeout(t);
       });
     };

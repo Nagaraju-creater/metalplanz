@@ -2,9 +2,33 @@ import * as fs from "node:fs";
 import * as path from "node:path";
 import * as zlib from "node:zlib";
 
+interface PwContextLike {
+  tracing: {
+    start: (opts: Record<string, unknown>) => Promise<void>;
+    stop: (opts: { path: string }) => Promise<void>;
+  };
+  newPage: () => Promise<PwPageLike>;
+  newCDPSession: (page: PwPageLike) => Promise<PwCdpLike>;
+  close: () => Promise<void>;
+}
+
+interface PwPageLike {
+  on: (event: string, cb: (...args: never[]) => void) => void;
+  addInitScript: (fn: () => void) => Promise<void>;
+  goto: (url: string, opts: Record<string, unknown>) => Promise<void>;
+  waitForSelector: (sel: string, opts: Record<string, unknown>) => Promise<void>;
+  locator: (sel: string) => { boundingBox: () => Promise<{ x: number; y: number; width: number; height: number } | null> };
+  evaluate: <T>(fn: () => T) => Promise<T>;
+}
+
+interface PwCdpLike {
+  send: (method: string, params?: Record<string, unknown>) => Promise<{ data?: string }>;
+  on: (event: string, cb: (...args: never[]) => void) => void;
+}
+
 interface PwTestApi {
   describe: { configure: (opts: { mode: string }) => void };
-  (title: string, fn: (args: { browser: { newContext: (opts: Record<string, unknown>) => Promise<any> } }) => Promise<void>): void;
+  (title: string, fn: (args: { browser: { newContext: (opts: Record<string, unknown>) => Promise<PwContextLike> } }) => Promise<void>): void;
 }
 // eslint-disable-next-line @typescript-eslint/no-require-imports
 const pw = require(process.env.PW_MODULE_PATH || "playwright/test") as {

@@ -93,22 +93,12 @@ const industries = [
 
 export default function IndustriesPage() {
   return (
-<<<<<<< HEAD
     <div className="pt-24">
       {/* Hero */}
       <section className="relative py-24 bg-[#0a0a0b] overflow-hidden">
         <div className="absolute inset-0 grid-pattern opacity-40" />
         <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-[#e8720a]/7 rounded-full blur-[120px]" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-=======
-    <main className="min-h-screen bg-[#0a0a0b] pt-[140px]">
-      <div className="h-20" /> {/* Navbar Spacer */}
-      {/* Hero */}
-      <section className="relative py-28 overflow-hidden border-b border-white/5">
-        <div className="absolute inset-0 grid-pattern opacity-40" />
-        <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-[#e8720a]/7 rounded-full blur-[120px]" />
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pt-12 lg:pt-16">
->>>>>>> 55b88f9cefbd3ed98e149e20217300e6b30bd0a3
           <div className="max-w-3xl">
             <div className="section-tag mb-6">Industries We Serve</div>
             <h1 className="font-display text-5xl lg:text-7xl font-bold text-white mb-8 leading-tight">
@@ -143,12 +133,7 @@ export default function IndustriesPage() {
             {industries.map((ind) => (
               <div
                 key={ind.name}
-<<<<<<< HEAD
                 className={`rounded-2xl bg-gradient-to-br ${ind.color} border ${ind.border} p-8 card-hover group`}
-=======
-                id={ind.name.split(" ")[0].toLowerCase()}
-                className={`rounded-2xl bg-gradient-to-br ${ind.color} border ${ind.border} p-8 card-hover group scroll-mt-24`}
->>>>>>> 55b88f9cefbd3ed98e149e20217300e6b30bd0a3
               >
                 <div className="flex items-start justify-between mb-6">
                   <span className="text-5xl group-hover:scale-110 transition-transform block">{ind.icon}</span>
@@ -192,10 +177,6 @@ export default function IndustriesPage() {
           </Link>
         </div>
       </section>
-<<<<<<< HEAD
     </div>
-=======
-    </main>
->>>>>>> 55b88f9cefbd3ed98e149e20217300e6b30bd0a3
   );
 }
