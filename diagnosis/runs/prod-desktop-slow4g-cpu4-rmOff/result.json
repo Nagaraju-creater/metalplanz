@@ -1,0 +1,5877 @@
+{
+  "scenario": {
+    "id": "prod-desktop-slow4g-cpu4-rmOff",
+    "serverKind": "prod",
+    "baseUrl": "http://127.0.0.1:3101",
+    "device": "desktop",
+    "network": "slow-4g",
+    "cpuRate": 4,
+    "reducedMotion": "no-preference"
+  },
+  "freezeWindows": [
+    {
+      "slideLabel": "End-to-End Manufacturing",
+      "startMs": 807,
+      "endMs": 4666,
+      "durationMs": 3859,
+      "videoCurrentTimeStart": 0,
+      "videoCurrentTimeEnd": 0
+    },
+    {
+      "slideLabel": "End-to-End Manufacturing",
+      "startMs": 10449,
+      "endMs": 11826,
+      "durationMs": 1377,
+      "videoCurrentTimeStart": 1.595,
+      "videoCurrentTimeEnd": 1.626
+    },
+    {
+      "slideLabel": "End-to-End Manufacturing",
+      "startMs": 13080,
+      "endMs": 14333,
+      "durationMs": 1253,
+      "videoCurrentTimeStart": 2.024,
+      "videoCurrentTimeEnd": 2.024
+    }
+  ],
+  "stackProbe": {
+    "stacks": [
+      {
+        "point": [
+          720,
+          450
+        ],
+        "elements": [
+          {
+            "tag": "SPAN",
+            "cls": "relative inline-block",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SPAN",
+            "cls": "block hero-ssr-mask-1",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SPAN",
+            "cls": "block overflow-hidden",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "H1",
+            "cls": "text-white",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "w-full max-w-[720px] lg:pt-8",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24",
+            "z": "20",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SECTION",
+            "cls": "relative w-full overflow-hidden bg-[#0a0e1a] min-h-[560px] h-[min(100svh,760px)]",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(10, 14, 26)",
+            "hasBgImg": false
+          }
+        ]
+      },
+      {
+        "point": [
+          360,
+          225
+        ],
+        "elements": [
+          {
+            "tag": "DIV",
+            "cls": "relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24",
+            "z": "20",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SECTION",
+            "cls": "relative w-full overflow-hidden bg-[#0a0e1a] min-h-[560px] h-[min(100svh,760px)]",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(10, 14, 26)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "scroll-mt-24",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "min-h-screen overflow-x-hidden w-full relative",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "BODY",
+            "cls": "antialiased",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(255, 255, 255)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "HTML",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          }
+        ]
+      },
+      {
+        "point": [
+          1080,
+          225
+        ],
+        "elements": [
+          {
+            "tag": "DIV",
+            "cls": "relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24",
+            "z": "20",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SECTION",
+            "cls": "relative w-full overflow-hidden bg-[#0a0e1a] min-h-[560px] h-[min(100svh,760px)]",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(10, 14, 26)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "scroll-mt-24",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "min-h-screen overflow-x-hidden w-full relative",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "BODY",
+            "cls": "antialiased",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(255, 255, 255)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "HTML",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          }
+        ]
+      },
+      {
+        "point": [
+          360,
+          675
+        ],
+        "elements": [
+          {
+            "tag": "DIV",
+            "cls": "relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24",
+            "z": "20",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SECTION",
+            "cls": "relative w-full overflow-hidden bg-[#0a0e1a] min-h-[560px] h-[min(100svh,760px)]",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(10, 14, 26)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "scroll-mt-24",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "min-h-screen overflow-x-hidden w-full relative",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "BODY",
+            "cls": "antialiased",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(255, 255, 255)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "HTML",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          }
+        ]
+      },
+      {
+        "point": [
+          1080,
+          675
+        ],
+        "elements": [
+          {
+            "tag": "DIV",
+            "cls": "relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24",
+            "z": "20",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SECTION",
+            "cls": "relative w-full overflow-hidden bg-[#0a0e1a] min-h-[560px] h-[min(100svh,760px)]",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(10, 14, 26)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "scroll-mt-24",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "min-h-screen overflow-x-hidden w-full relative",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "BODY",
+            "cls": "antialiased",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(255, 255, 255)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "HTML",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          }
+        ]
+      }
+    ],
+    "hiddenCount": 5
+  },
+  "probeDump": {
+    "events": [
+      {
+        "tsMs": 18998,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0,
+        "duration": null,
+        "readyState": 0,
+        "networkState": 2,
+        "buffered": [],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 20886,
+        "videoIdx": 0,
+        "event": "loadedmetadata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 1,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.304
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 20948,
+        "videoIdx": 1,
+        "event": "loadedmetadata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.345
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 20952,
+        "videoIdx": 1,
+        "event": "loadeddata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.345
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 20952,
+        "videoIdx": 1,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.345
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 24383,
+        "videoIdx": 0,
+        "event": "loadeddata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0.002,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.833
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 24384,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0.003,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.833
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 24386,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0.005,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.833
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 24431,
+        "videoIdx": 1,
+        "event": "seeking",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 1,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.729
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 24480,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.759
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 24481,
+        "videoIdx": 1,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.759
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 24622,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0.241,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.833
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0.759554"
+      },
+      {
+        "tsMs": 25084,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0.678,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.833
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 25974,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0.68,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.333
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 25975,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0.681,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.333
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 26325,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 1.032,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.333
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 26574,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 1.27,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.333
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 27348,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 1.273,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.667
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 27354,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 1.279,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.667
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 27430,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 1.355,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.667
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 27675,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 1.595,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.667
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 29934,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 1.597,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            2
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 29934,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 1.597,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            2
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 29965,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 1.628,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            2.167
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 30366,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 2.024,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            2.167
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 32563,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 2.032,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            2.583
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 32563,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 2.033,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            2.583
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 32606,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 2.075,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            2.583
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 32931,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 2.389,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            2.583
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 33884,
+        "videoIdx": 1,
+        "event": "suspend",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            3.032
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 33884,
+        "videoIdx": 1,
+        "event": "canplaythrough",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            3.032
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 34552,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 2.418,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            2.968
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 34554,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 2.42,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            2.968
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 34571,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 2.436,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            2.968
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 34872,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 2.727,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.103
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 35190,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 2.728,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.252
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 35192,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 2.73,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.252
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 35439,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 2.978,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.36
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 35587,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 3.102,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.441
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 36477,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 3.102,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.847
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 36477,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 3.103,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.847
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 36690,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 3.316,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.928
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 37063,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 3.68,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.104
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 37446,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 3.703,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.28
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 37446,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 3.703,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.28
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 37631,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 3.888,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.374
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 37961,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 4.011,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.483
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 38147,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 4.155,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.591
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 38148,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 4.156,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.591
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 38184,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 4.191,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.618
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 38387,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 4.346,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.713
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 38433,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 4.347,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.75
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 38433,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 4.347,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.75
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 38778,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 4.688,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.875
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 38778,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 4.688,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.875
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 39855,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 4.73,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            5.375
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 39855,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 4.73,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            5.375
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 40273,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 5.053,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            5.416
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 40273,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 5.053,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            5.416
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 41107,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 5.072,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            5.93
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 41108,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 5.072,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            5.93
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 41126,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 5.09,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            5.943
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 41648,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 5.598,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            6.173
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 41648,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 5.598,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            6.173
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 42348,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 5.599,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            6.511
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 42349,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 5.6,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            6.511
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 42513,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 5.764,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            6.565
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 42957,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 6.192,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            6.755
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 43722,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 6.202,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            7.106
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 43723,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 6.202,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            7.106
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 43755,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 6.234,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            7.133
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 44323,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 6.803,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            7.336
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 44335,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 6.808,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            7.336
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 44390,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 6.809,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            7.417
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 44390,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 6.81,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            7.417
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 44734,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 7.147,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            7.58
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 45659,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 7.154,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            7.985
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 45659,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 7.155,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            7.985
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 45813,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 7.308,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            8.067
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 45989,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 7.484,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            8.148
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 46999,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 7.484,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            8.594
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 46999,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 7.485,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            8.594
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 47075,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 7.56,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            8.635
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 47554,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 8.023,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            8.851
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 47577,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 8.023,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            8.864
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 47578,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 8.024,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            8.864
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 47813,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 8.258,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            8.973
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 47967,
+        "videoIdx": 0,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 8.387,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            9.04
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      }
+    ],
+    "cls": 0.008416730699159809,
+    "lcp": 15944,
+    "t0": 213.89999997615814,
+    "playRejections": [],
+    "navTiming": {
+      "domContentLoadedMs": 16576,
+      "loadEventMs": 24388,
+      "domInteractiveMs": 16572
+    }
+  },
+  "network": [
+    {
+      "requestId": "16556.28",
+      "url": "http://127.0.0.1:3101/hero/hero-1-process-poster.jpg",
+      "startTs": 276561.908417,
+      "status": 200,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"b702-1a23b56694c\"",
+        "connection": "keep-alive",
+        "accept-ranges": "bytes",
+        "content-length": "46850",
+        "keep-alive": "timeout=5",
+        "date": "Fri, 04 Dec 2026 08:25:56 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "image/jpeg"
+      },
+      "endTs": 276565.914024,
+      "encodedDataLength": 47150
+    },
+    {
+      "requestId": "16556.29",
+      "url": "http://127.0.0.1:3101/hero/hero-2-forging-poster.jpg",
+      "startTs": 276561.979093,
+      "status": 200,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"73bb-1a23b56696a\"",
+        "connection": "keep-alive",
+        "accept-ranges": "bytes",
+        "content-length": "29627",
+        "keep-alive": "timeout=5",
+        "date": "Fri, 04 Dec 2026 08:25:58 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "image/jpeg"
+      },
+      "endTs": 276566.52768,
+      "encodedDataLength": 29927
+    },
+    {
+      "requestId": "16556.133",
+      "url": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+      "startTs": 276577.001861,
+      "status": 206,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"10ec86-1a23b566887\"",
+        "connection": "keep-alive",
+        "content-range": "bytes 0-1109125/1109126",
+        "accept-ranges": "bytes",
+        "keep-alive": "timeout=5",
+        "content-length": "1109126",
+        "date": "Fri, 04 Dec 2026 08:26:11 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "video/mp4"
+      }
+    },
+    {
+      "requestId": "16556.134",
+      "url": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+      "startTs": 276577.002997,
+      "status": 206,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"ee80a-1a23b5668c3\"",
+        "connection": "keep-alive",
+        "content-range": "bytes 0-976905/976906",
+        "accept-ranges": "bytes",
+        "keep-alive": "timeout=5",
+        "content-length": "976906",
+        "date": "Fri, 04 Dec 2026 08:26:11 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "video/mp4"
+      },
+      "endTs": 276595.028537,
+      "canceled": true,
+      "errorText": "net::ERR_ABORTED"
+    }
+  ],
+  "consoleErrors": [],
+  "samples": [
+    {
+      "tMs": 0,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "32813317a786c68e",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 531,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317a786c696",
+      "hammingVsPrev": 3,
+      "madVsPrev": 1.181,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 807,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317a786c696",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.802,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 1106,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317b786c696",
+      "hammingVsPrev": 1,
+      "madVsPrev": 0.273,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 1360,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317b786c696",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.421,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 1627,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317b786c696",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.324,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 1881,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317b786c496",
+      "hammingVsPrev": 1,
+      "madVsPrev": 0.263,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 2136,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317b786c496",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.201,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 2388,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317b786c496",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.158,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 2642,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317b786c496",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.116,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 2898,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317b786c496",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.105,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 1,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 3150,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317b786c496",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.069,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 1,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 3408,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317b786c496",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.049,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 1,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 3662,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317b786c496",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.041,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 1,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 3911,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317b786c496",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.059,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 1,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 4161,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317b786c496",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.029,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 1,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 4414,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317b786c496",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.024,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 1,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 4666,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "36813317b786c496",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.025,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 1,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 7128,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "135322168e8ae636",
+      "hammingVsPrev": 20,
+      "madVsPrev": 26.088,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0.678,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 7384,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "135322168e8ae636",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0.678,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 7634,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "135322168e8ae636",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0.678,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 7887,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "35c322168e88e61e",
+      "hammingVsPrev": 8,
+      "madVsPrev": 5.329,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0.728,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 8138,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "2fe56716ce8dda0e",
+      "hammingVsPrev": 17,
+      "madVsPrev": 18.942,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.016,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 8391,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "1bc7671ece8d8a0e",
+      "hammingVsPrev": 8,
+      "madVsPrev": 10.478,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.235,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 8641,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "1bc7671ece8d8a0e",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.27,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 8891,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "1bc7671ece8d8a0e",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.27,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 9143,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "1bc7671ece8dce0e",
+      "hammingVsPrev": 2,
+      "madVsPrev": 4.295,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.27,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 9399,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "2ee66e0eae8d8a96",
+      "hammingVsPrev": 16,
+      "madVsPrev": 20.476,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.482,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 9651,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "2ee22e0eac8d9b96",
+      "hammingVsPrev": 5,
+      "madVsPrev": 5.843,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.595,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 9912,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "2ee22e0eac8d9b96",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.595,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 10166,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "2ee22e0eac8d9b96",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.595,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 10449,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "2aa22e0ccd8d9b16",
+      "hammingVsPrev": 7,
+      "madVsPrev": 5.324,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.595,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 10722,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "2aa22e0ccd8d9b16",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.005,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.595,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 10982,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "2aa22e0ccd8d9b16",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.005,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.595,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 11232,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "2aa22e0ccd8d9b16",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.595,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 11570,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "2aa22e0ccd8d9b16",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.595,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 11826,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "2aa22e0ccd8d9b16",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.626,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 12076,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "2e6c661435191b0e",
+      "hammingVsPrev": 21,
+      "madVsPrev": 24.275,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.867,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 12328,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "376e76367599358f",
+      "hammingVsPrev": 15,
+      "madVsPrev": 22.192,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.024,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 12577,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "376e76367599358f",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.024,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 12829,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "376e76367599358f",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.024,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 13080,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "33fe763656993607",
+      "hammingVsPrev": 10,
+      "madVsPrev": 13.203,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.024,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 13331,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "33fe763656993607",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.024,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 13580,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "33fe763656993607",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.024,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 13829,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "33fe763656993607",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.024,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 14084,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "33fe763656993607",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.024,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 14333,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "33fe763656993607",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.024,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 14590,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "3baf7b2fba530646",
+      "hammingVsPrev": 23,
+      "madVsPrev": 28.342,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.186,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 14841,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "356f663eae954373",
+      "hammingVsPrev": 24,
+      "madVsPrev": 26.633,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.389,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 15094,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "356f663eae954373",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.389,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 15343,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "356f663eae954373",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.389,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 15604,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "356f663eae954373",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.389,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 15855,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "3667653aae9543f3",
+      "hammingVsPrev": 7,
+      "madVsPrev": 12.082,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.389,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 16106,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "3667653aae9543f3",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.389,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 16357,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "3667653aae9543f3",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.389,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 16611,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "697163238d514181",
+      "hammingVsPrev": 25,
+      "madVsPrev": 39.592,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.628,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 16875,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "6b6143238d51a785",
+      "hammingVsPrev": 9,
+      "madVsPrev": 13.347,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.727,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 17126,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "ae6b51239d51cbc9",
+      "hammingVsPrev": 16,
+      "madVsPrev": 23.478,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.792,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 17378,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "778e54238553ab43",
+      "hammingVsPrev": 20,
+      "madVsPrev": 33.789,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 3.08,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 17631,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "778e54238553ab43",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 3.102,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 17883,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "f997a6238553ab43",
+      "hammingVsPrev": 12,
+      "madVsPrev": 13.881,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 3.102,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 18141,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "f997a6238553ab43",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 3.102,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 18393,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "f35bcec49753af43",
+      "hammingVsPrev": 18,
+      "madVsPrev": 21.074,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 3.167,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 18646,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "9b5757ac6061ae43",
+      "hammingVsPrev": 23,
+      "madVsPrev": 36.052,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 3.398,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 18898,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "977777dc56338486",
+      "hammingVsPrev": 21,
+      "madVsPrev": 19.58,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 3.653,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 19156,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "977777dc56338486",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.006,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 3.68,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 19413,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "66667e3c986e9687",
+      "hammingVsPrev": 25,
+      "madVsPrev": 17.843,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 3.804,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 19664,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "b66a6e5c6a26ae86",
+      "hammingVsPrev": 19,
+      "madVsPrev": 23.805,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 4.011,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 19915,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "967a71acca269587",
+      "hammingVsPrev": 19,
+      "madVsPrev": 19.584,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 4.134,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 20165,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "f6b914a642270ca7",
+      "hammingVsPrev": 20,
+      "madVsPrev": 17.729,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 4.346,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 20416,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "ecb3124687af6c8b",
+      "hammingVsPrev": 21,
+      "madVsPrev": 15.684,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 4.463,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 20670,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "ccdd2286270f5c8d",
+      "hammingVsPrev": 18,
+      "madVsPrev": 13.706,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 4.688,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 20922,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "cdf532a6674f4c8d",
+      "hammingVsPrev": 8,
+      "madVsPrev": 4.961,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 4.688,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 21172,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "cdf532a6674f4c8d",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 4.688,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 21432,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "cdf532a6674f4c8d",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 4.688,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 21686,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "7df132a6374d288e",
+      "hammingVsPrev": 12,
+      "madVsPrev": 8.846,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 4.722,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 21941,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "9d593b11134e1d76",
+      "hammingVsPrev": 27,
+      "madVsPrev": 22.795,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 5.053,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 22224,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "9d593b11134e1d76",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 5.053,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 22488,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "99513b11134f1d56",
+      "hammingVsPrev": 4,
+      "madVsPrev": 4.468,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 5.053,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 22739,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "99513b11134f1d56",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 5.053,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 23005,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "99513b1113171d5e",
+      "hammingVsPrev": 4,
+      "madVsPrev": 8.972,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 5.134,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 23266,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "91111913272e1e56",
+      "hammingVsPrev": 15,
+      "madVsPrev": 25.543,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 5.476,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 23524,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "9115111307163ebe",
+      "hammingVsPrev": 11,
+      "madVsPrev": 7.721,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 5.598,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 23777,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "9515111307161ebe",
+      "hammingVsPrev": 2,
+      "madVsPrev": 4.603,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 5.598,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 24027,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "9515111307161ebe",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 5.598,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 24278,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "9515111345921ede",
+      "hammingVsPrev": 6,
+      "madVsPrev": 9.382,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 5.713,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 24574,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "3131311307331cde",
+      "hammingVsPrev": 12,
+      "madVsPrev": 12.719,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 5.964,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 24827,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "33b3111317153e5e",
+      "hammingVsPrev": 11,
+      "madVsPrev": 12.988,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 6.192,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 25088,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "31b21313173d1e7c",
+      "hammingVsPrev": 8,
+      "madVsPrev": 4.694,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 6.192,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 25341,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "31b21313173d1e7c",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 6.192,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 25590,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "31b21313173d1e7c",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 6.201,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 25851,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "71b21332175e3aec",
+      "hammingVsPrev": 11,
+      "madVsPrev": 15.993,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 6.467,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 26119,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "69b2133317553968",
+      "hammingVsPrev": 10,
+      "madVsPrev": 14.975,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 6.788,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 26370,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "65b213321655326b",
+      "hammingVsPrev": 9,
+      "madVsPrev": 12.813,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 6.952,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 26673,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "65b213331693336a",
+      "hammingVsPrev": 7,
+      "madVsPrev": 9.353,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 7.147,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 26939,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "65b21333179373d3",
+      "hammingVsPrev": 7,
+      "madVsPrev": 4.817,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 7.147,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 27192,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "65b21333179373d3",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 7.147,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 27456,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "65b21333179373d3",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 7.147,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 27710,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "632222274ad32353",
+      "hammingVsPrev": 18,
+      "madVsPrev": 27.515,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 7.37,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 27973,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "672226274ad72753",
+      "hammingVsPrev": 4,
+      "madVsPrev": 10.295,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 7.484,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 28225,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "646e662f6bd74333",
+      "hammingVsPrev": 14,
+      "madVsPrev": 15.799,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 7.484,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 28477,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "646e662f6bd74333",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 7.484,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 28728,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "646e662f6bd74333",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.004,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 7.484,
+          "duration": 10,
+          "readyState": 2,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 28980,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "644c4d0f5a955302",
+      "hammingVsPrev": 16,
+      "madVsPrev": 22.734,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 7.646,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 29233,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74040d4f88a4b759",
+      "hammingVsPrev": 21,
+      "madVsPrev": 20.133,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 7.847,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 29483,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "3114081b1ee16ef2",
+      "hammingVsPrev": 26,
+      "madVsPrev": 22.047,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 8.082,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 29754,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "29181b0c10cd6cc6",
+      "hammingVsPrev": 21,
+      "madVsPrev": 22.609,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 8.358,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    }
+  ]
+}

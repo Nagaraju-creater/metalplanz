@@ -1,0 +1,1895 @@
+{
+  "scenario": {
+    "id": "prod-desktop-none-cpu1-rmOn",
+    "serverKind": "prod",
+    "baseUrl": "http://127.0.0.1:3101",
+    "device": "desktop",
+    "network": "no-throttle",
+    "cpuRate": 1,
+    "reducedMotion": "reduce"
+  },
+  "freezeWindows": [
+    {
+      "slideLabel": "End-to-End Manufacturing",
+      "startMs": 0,
+      "endMs": 29819,
+      "durationMs": 29819,
+      "videoCurrentTimeStart": null,
+      "videoCurrentTimeEnd": null
+    }
+  ],
+  "stackProbe": {
+    "stacks": [
+      {
+        "point": [
+          720,
+          450
+        ],
+        "elements": [
+          {
+            "tag": "SPAN",
+            "cls": "relative inline-block",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SPAN",
+            "cls": "block hero-ssr-mask-1",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SPAN",
+            "cls": "block overflow-hidden",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "H1",
+            "cls": "text-white",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "w-full max-w-[720px] lg:pt-8",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24",
+            "z": "20",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SECTION",
+            "cls": "relative w-full overflow-hidden bg-[#0a0e1a] min-h-[560px] h-[min(100svh,760px)]",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(10, 14, 26)",
+            "hasBgImg": false
+          }
+        ]
+      },
+      {
+        "point": [
+          360,
+          225
+        ],
+        "elements": [
+          {
+            "tag": "DIV",
+            "cls": "relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24",
+            "z": "20",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SECTION",
+            "cls": "relative w-full overflow-hidden bg-[#0a0e1a] min-h-[560px] h-[min(100svh,760px)]",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(10, 14, 26)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "scroll-mt-24",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "min-h-screen overflow-x-hidden w-full relative",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "BODY",
+            "cls": "antialiased",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(255, 255, 255)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "HTML",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          }
+        ]
+      },
+      {
+        "point": [
+          1080,
+          225
+        ],
+        "elements": [
+          {
+            "tag": "DIV",
+            "cls": "relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24",
+            "z": "20",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SECTION",
+            "cls": "relative w-full overflow-hidden bg-[#0a0e1a] min-h-[560px] h-[min(100svh,760px)]",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(10, 14, 26)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "scroll-mt-24",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "min-h-screen overflow-x-hidden w-full relative",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "BODY",
+            "cls": "antialiased",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(255, 255, 255)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "HTML",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          }
+        ]
+      },
+      {
+        "point": [
+          360,
+          675
+        ],
+        "elements": [
+          {
+            "tag": "DIV",
+            "cls": "relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24",
+            "z": "20",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SECTION",
+            "cls": "relative w-full overflow-hidden bg-[#0a0e1a] min-h-[560px] h-[min(100svh,760px)]",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(10, 14, 26)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "scroll-mt-24",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "min-h-screen overflow-x-hidden w-full relative",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "BODY",
+            "cls": "antialiased",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(255, 255, 255)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "HTML",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          }
+        ]
+      },
+      {
+        "point": [
+          1080,
+          675
+        ],
+        "elements": [
+          {
+            "tag": "DIV",
+            "cls": "relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24",
+            "z": "20",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SECTION",
+            "cls": "relative w-full overflow-hidden bg-[#0a0e1a] min-h-[560px] h-[min(100svh,760px)]",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(10, 14, 26)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "scroll-mt-24",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "min-h-screen overflow-x-hidden w-full relative",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "BODY",
+            "cls": "antialiased",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(255, 255, 255)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "HTML",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          }
+        ]
+      }
+    ],
+    "hiddenCount": 2
+  },
+  "probeDump": {
+    "events": [
+      {
+        "tsMs": 1388,
+        "videoIdx": 0,
+        "event": "loadedmetadata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 1,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 1392,
+        "videoIdx": 1,
+        "event": "loadedmetadata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            4.025
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 1394,
+        "videoIdx": 1,
+        "event": "loadeddata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            4.025
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 1394,
+        "videoIdx": 1,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            4.025
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 1394,
+        "videoIdx": 1,
+        "event": "canplaythrough",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            4.025
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 1405,
+        "videoIdx": 0,
+        "event": "suspend",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 1,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 1637,
+        "videoIdx": 0,
+        "event": "loadeddata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 1642,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 1642,
+        "videoIdx": 0,
+        "event": "canplaythrough",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 1700,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0.021,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 1962,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0.283,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 2095,
+        "videoIdx": 1,
+        "event": "seeking",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 1,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            4.025
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 2206,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            4.025
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": ""
+      },
+      {
+        "tsMs": 2206,
+        "videoIdx": 1,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            4.025
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": ""
+      },
+      {
+        "tsMs": 2206,
+        "videoIdx": 1,
+        "event": "canplaythrough",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            4.025
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": ""
+      },
+      {
+        "tsMs": 2207,
+        "videoIdx": 0,
+        "event": "pause",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0.519,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": ""
+      }
+    ],
+    "cls": 0.007141462663564173,
+    "lcp": 872,
+    "t0": 95.19999998807907,
+    "playRejections": [],
+    "navTiming": {
+      "domContentLoadedMs": 1351,
+      "loadEventMs": 1688,
+      "domInteractiveMs": 1349
+    }
+  },
+  "network": [
+    {
+      "requestId": "5080.22",
+      "url": "http://127.0.0.1:3101/hero/hero-1-process-poster.jpg",
+      "startTs": 276712.6156,
+      "status": 200,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"b702-1a23b56694c\"",
+        "connection": "keep-alive",
+        "accept-ranges": "bytes",
+        "content-length": "46850",
+        "keep-alive": "timeout=5",
+        "date": "Fri, 04 Dec 2026 08:28:26 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "image/jpeg"
+      },
+      "endTs": 276712.683903,
+      "encodedDataLength": 47150
+    },
+    {
+      "requestId": "5080.23",
+      "url": "http://127.0.0.1:3101/hero/hero-2-forging-poster.jpg",
+      "startTs": 276712.615958,
+      "status": 200,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"73bb-1a23b56696a\"",
+        "connection": "keep-alive",
+        "accept-ranges": "bytes",
+        "content-length": "29627",
+        "keep-alive": "timeout=5",
+        "date": "Fri, 04 Dec 2026 08:28:26 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "image/jpeg"
+      },
+      "endTs": 276712.711111,
+      "encodedDataLength": 29927
+    },
+    {
+      "requestId": "5080.134",
+      "url": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+      "startTs": 276713.208513,
+      "status": 206,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"10ec86-1a23b566887\"",
+        "connection": "keep-alive",
+        "content-range": "bytes 0-1109125/1109126",
+        "accept-ranges": "bytes",
+        "keep-alive": "timeout=5",
+        "content-length": "1109126",
+        "date": "Fri, 04 Dec 2026 08:28:27 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "video/mp4"
+      },
+      "endTs": 276713.788605,
+      "encodedDataLength": 1109482
+    },
+    {
+      "requestId": "5080.135",
+      "url": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+      "startTs": 276713.210971,
+      "status": 206,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"ee80a-1a23b5668c3\"",
+        "connection": "keep-alive",
+        "content-range": "bytes 0-976905/976906",
+        "accept-ranges": "bytes",
+        "keep-alive": "timeout=5",
+        "content-length": "976906",
+        "date": "Fri, 04 Dec 2026 08:28:27 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "video/mp4"
+      },
+      "endTs": 276713.920519,
+      "canceled": true,
+      "errorText": "net::ERR_ABORTED"
+    }
+  ],
+  "consoleErrors": [],
+  "samples": [
+    {
+      "tMs": 0,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 255,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 514,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 778,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 1042,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 1298,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 1551,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 1805,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 2067,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 2332,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 2585,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 2852,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 3114,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 3376,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 3639,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 3904,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 4155,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 4418,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 4687,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 5781,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 6041,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 6308,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 6560,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 6813,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 7075,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 7326,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 7592,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 7843,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 8108,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 8374,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 8639,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 8895,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 9162,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 9425,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 9676,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 9927,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 10178,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 10429,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 10679,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 10930,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 11181,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 11433,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 11684,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 11935,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 12201,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 12453,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.008,
+      "videos": []
+    },
+    {
+      "tMs": 12708,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.008,
+      "videos": []
+    },
+    {
+      "tMs": 12959,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 13212,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 13462,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 13717,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 13982,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 14238,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 14494,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 14747,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 15002,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 15267,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 15524,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 15779,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 16030,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 16280,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 16533,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 16784,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 17039,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 17296,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 17550,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 17804,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 18057,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 18308,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 18560,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 18811,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 19064,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 19331,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 19583,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 19841,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 20104,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 20359,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 20610,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 20864,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 21116,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 21367,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 21619,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 21871,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 22125,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 22376,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 22629,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 22880,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 23133,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 23397,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 23648,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 23917,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 24177,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 24429,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 24695,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 24959,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 25225,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 25489,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 25740,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 25990,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 26255,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 26520,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 26769,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 27021,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 27286,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 27537,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 27788,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 28037,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 28288,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 28555,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 28815,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 29066,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 29317,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 29568,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    },
+    {
+      "tMs": 29819,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "17a34316868ae6aa",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": []
+    }
+  ]
+}

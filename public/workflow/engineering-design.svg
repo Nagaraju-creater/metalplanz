@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <filter id="g1" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" />
+    </filter>
+    <linearGradient id="bgBlue" x1="16" y1="12" x2="108" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93c5fd" />
+      <stop offset="55%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+    <linearGradient id="metalLight" x1="30" y1="20" x2="96" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="50%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+    <linearGradient id="accentOrange" x1="20" y1="20" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffad5c" />
+      <stop offset="100%" stop-color="#c2410c" />
+    </linearGradient>
+  </defs>
+  <ellipse cx="64" cy="112" rx="34" ry="8" fill="#60a5fa" opacity="0.45" filter="url(#g1)" />
+  <rect x="20" y="18" width="88" height="84" rx="22" fill="url(#bgBlue)" />
+  <rect x="21.5" y="19.5" width="85" height="81" rx="20.5" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2" />
+  <path d="M22 36C22 26 28 20 38 20H90C99 20 106 26 106 36V44C82 54 46 54 22 44V36Z" fill="#ffffff" opacity="0.18" />
+  <path d="M64 33L42 88H50L57 70H71L78 88H86L64 33Z" fill="url(#metalLight)" />
+  <path d="M58.5 64L64 48L69.5 64H58.5Z" fill="#1e40af" opacity="0.7" />
+  <circle cx="64" cy="34" r="9" fill="url(#accentOrange)" />
+  <circle cx="61.5" cy="31.5" r="3" fill="#ffffff" opacity="0.65" />
+  <rect x="44" y="64" width="40" height="5" rx="2.5" fill="url(#accentOrange)" />
+</svg>

@@ -1,0 +1,6315 @@
+{
+  "scenario": {
+    "id": "prod-mobile-fast3g-cpu4-rmOff",
+    "serverKind": "prod",
+    "baseUrl": "http://127.0.0.1:3101",
+    "device": "mobile",
+    "network": "fast-3g",
+    "cpuRate": 4,
+    "reducedMotion": "no-preference"
+  },
+  "freezeWindows": [
+    {
+      "slideLabel": "End-to-End Manufacturing",
+      "startMs": 0,
+      "endMs": 4666,
+      "durationMs": 4666,
+      "videoCurrentTimeStart": 0.727,
+      "videoCurrentTimeEnd": 4.995
+    },
+    {
+      "slideLabel": "End-to-End Manufacturing",
+      "startMs": 6271,
+      "endMs": 9672,
+      "durationMs": 3401,
+      "videoCurrentTimeStart": 6.61,
+      "videoCurrentTimeEnd": 10
+    }
+  ],
+  "stackProbe": {
+    "stacks": [
+      {
+        "point": [
+          206,
+          380
+        ],
+        "elements": [
+          {
+            "tag": "DIV",
+            "cls": "relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24",
+            "z": "20",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SECTION",
+            "cls": "relative w-full overflow-hidden bg-[#0a0e1a] min-h-[560px] h-[min(100svh,760px)]",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(10, 14, 26)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "scroll-mt-24",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "min-h-screen overflow-x-hidden w-full relative",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "BODY",
+            "cls": "antialiased",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(255, 255, 255)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "HTML",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          }
+        ]
+      },
+      {
+        "point": [
+          103,
+          190
+        ],
+        "elements": [
+          {
+            "tag": "DIV",
+            "cls": "relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24",
+            "z": "20",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SECTION",
+            "cls": "relative w-full overflow-hidden bg-[#0a0e1a] min-h-[560px] h-[min(100svh,760px)]",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(10, 14, 26)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "scroll-mt-24",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "min-h-screen overflow-x-hidden w-full relative",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "BODY",
+            "cls": "antialiased",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(255, 255, 255)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "HTML",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          }
+        ]
+      },
+      {
+        "point": [
+          309,
+          190
+        ],
+        "elements": [
+          {
+            "tag": "DIV",
+            "cls": "relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24",
+            "z": "20",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SECTION",
+            "cls": "relative w-full overflow-hidden bg-[#0a0e1a] min-h-[560px] h-[min(100svh,760px)]",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(10, 14, 26)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "scroll-mt-24",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "min-h-screen overflow-x-hidden w-full relative",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "BODY",
+            "cls": "antialiased",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(255, 255, 255)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "HTML",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          }
+        ]
+      },
+      {
+        "point": [
+          103,
+          570
+        ],
+        "elements": [
+          {
+            "tag": "P",
+            "cls": "hero-ssr-subtext text-slate-100/90 font-normal",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "w-full max-w-[720px] lg:pt-8",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24",
+            "z": "20",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SECTION",
+            "cls": "relative w-full overflow-hidden bg-[#0a0e1a] min-h-[560px] h-[min(100svh,760px)]",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(10, 14, 26)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "scroll-mt-24",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "min-h-screen overflow-x-hidden w-full relative",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          }
+        ]
+      },
+      {
+        "point": [
+          309,
+          570
+        ],
+        "elements": [
+          {
+            "tag": "P",
+            "cls": "hero-ssr-subtext text-slate-100/90 font-normal",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "w-full max-w-[720px] lg:pt-8",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24",
+            "z": "20",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "SECTION",
+            "cls": "relative w-full overflow-hidden bg-[#0a0e1a] min-h-[560px] h-[min(100svh,760px)]",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgb(10, 14, 26)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "DIV",
+            "cls": "scroll-mt-24",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "min-h-screen overflow-x-hidden w-full relative",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          },
+          {
+            "tag": "MAIN",
+            "cls": "",
+            "z": "auto",
+            "op": "1",
+            "bg": "rgba(0, 0, 0, 0)",
+            "hasBgImg": false
+          }
+        ]
+      }
+    ],
+    "hiddenCount": 5
+  },
+  "probeDump": {
+    "events": [
+      {
+        "tsMs": 6670,
+        "videoIdx": 0,
+        "event": "loadedmetadata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 1,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.452
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 6681,
+        "videoIdx": 1,
+        "event": "loadedmetadata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.498
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 6684,
+        "videoIdx": 1,
+        "event": "loadeddata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.514
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 6685,
+        "videoIdx": 1,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.514
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 6724,
+        "videoIdx": 1,
+        "event": "canplaythrough",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.591
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 6860,
+        "videoIdx": 0,
+        "event": "loadeddata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.833
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 6870,
+        "videoIdx": 0,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.833
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 7084,
+        "videoIdx": 0,
+        "event": "canplaythrough",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.885
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 7127,
+        "videoIdx": 1,
+        "event": "suspend",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            1.021
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 7128,
+        "videoIdx": 0,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0.011,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.333
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 7531,
+        "videoIdx": 1,
+        "event": "seeking",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 1,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            1.021
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 7920,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 0.802,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            2.167
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 7968,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.021
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 7969,
+        "videoIdx": 1,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.021
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 8488,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 1.37,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.144
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 9037,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 1.919,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.09
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 9564,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 2.445,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.618
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 10096,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 2.977,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            5.037
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 10641,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 3.522,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            5.497
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 11182,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 4.064,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            5.97
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 11185,
+        "videoIdx": 1,
+        "event": "suspend",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            3.024
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 11186,
+        "videoIdx": 1,
+        "event": "canplaythrough",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            3.024
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 11710,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 4.592,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            6.863
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 12234,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 5.115,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            7.837
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 12770,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 5.652,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            8.797
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 13298,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 6.18,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            9.771
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 13475,
+        "videoIdx": 0,
+        "event": "suspend",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 6.357,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 13833,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 6.715,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 14385,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 7.267,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 14910,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 7.792,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 15442,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 8.324,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 15982,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 8.864,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 16514,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 9.396,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 17032,
+        "videoIdx": 0,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 9.914,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 17355,
+        "videoIdx": 0,
+        "event": "pause",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 10,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": true,
+        "ended": true,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 17355,
+        "videoIdx": 0,
+        "event": "ended",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+        "currentTime": 10,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": true,
+        "ended": true,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 17356,
+        "videoIdx": 1,
+        "event": "seeking",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 1,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            3.024
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 17408,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0.019,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            3.024
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 17413,
+        "videoIdx": 1,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0.025,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            3.024
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 17413,
+        "videoIdx": 1,
+        "event": "canplaythrough",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0.025,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            3.024
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 17417,
+        "videoIdx": 1,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0.028,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            3.024
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 17457,
+        "videoIdx": 2,
+        "event": "loadstart",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0,
+        "duration": null,
+        "readyState": 0,
+        "networkState": 2,
+        "buffered": [],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 17555,
+        "videoIdx": 1,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0.143,
+        "duration": 10,
+        "readyState": 2,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.024
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0.137832"
+      },
+      {
+        "tsMs": 17567,
+        "videoIdx": 1,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0.17,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.024
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0.22252"
+      },
+      {
+        "tsMs": 17568,
+        "videoIdx": 1,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0.171,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.024
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0.22252"
+      },
+      {
+        "tsMs": 18122,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 0.725,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.024
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 18557,
+        "videoIdx": 2,
+        "event": "loadedmetadata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.463
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 18557,
+        "videoIdx": 2,
+        "event": "loadeddata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.463
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 18557,
+        "videoIdx": 2,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.463
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 18602,
+        "videoIdx": 2,
+        "event": "canplaythrough",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.512
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 18662,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 1.264,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.083
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 18926,
+        "videoIdx": 2,
+        "event": "suspend",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            1.081
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 19192,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 1.795,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.833
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 19738,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 2.341,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            4.89
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 20274,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 2.877,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            6.011
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 20803,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 3.406,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            7.116
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 20829,
+        "videoIdx": 1,
+        "event": "canplaythrough",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 3.432,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            7.177
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 21328,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 3.931,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            8.222
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 21896,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 4.499,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            9.358
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 22203,
+        "videoIdx": 1,
+        "event": "suspend",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 4.806,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 22416,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 5.019,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 23031,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 5.634,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 23571,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 6.173,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 24120,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 6.723,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 24670,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 7.273,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 25199,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 7.801,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 25735,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 8.338,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 26268,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 8.871,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 26828,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 9.431,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 27407,
+        "videoIdx": 1,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 10,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": true,
+        "ended": true,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 27407,
+        "videoIdx": 1,
+        "event": "pause",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 10,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": true,
+        "ended": true,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 27407,
+        "videoIdx": 1,
+        "event": "ended",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+        "currentTime": 10,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": true,
+        "ended": true,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 27416,
+        "videoIdx": 2,
+        "event": "seeking",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 1,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            1.081
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 27471,
+        "videoIdx": 2,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 1,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            1.081
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 27472,
+        "videoIdx": 3,
+        "event": "loadstart",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+        "currentTime": 0,
+        "duration": null,
+        "readyState": 0,
+        "networkState": 2,
+        "buffered": [],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 28278,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0.039,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.081
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 28278,
+        "videoIdx": 2,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0.04,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.081
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 28286,
+        "videoIdx": 2,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0.047,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.081
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 28427,
+        "videoIdx": 2,
+        "event": "waiting",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0.186,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.081
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0.0719197"
+      },
+      {
+        "tsMs": 28427,
+        "videoIdx": 2,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0.186,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.081
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0.0719197"
+      },
+      {
+        "tsMs": 28427,
+        "videoIdx": 2,
+        "event": "playing",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0.186,
+        "duration": 10,
+        "readyState": 3,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.081
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "0.0719197"
+      },
+      {
+        "tsMs": 28562,
+        "videoIdx": 3,
+        "event": "loadedmetadata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.496
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 28562,
+        "videoIdx": 3,
+        "event": "loadeddata",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.528
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 28563,
+        "videoIdx": 3,
+        "event": "canplay",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.528
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 28563,
+        "videoIdx": 3,
+        "event": "canplaythrough",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            0.528
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 28875,
+        "videoIdx": 3,
+        "event": "suspend",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+        "currentTime": 0,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            1.048
+          ]
+        ],
+        "paused": true,
+        "ended": false,
+        "opacity": "0"
+      },
+      {
+        "tsMs": 28929,
+        "videoIdx": 2,
+        "event": "canplaythrough",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0.688,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.349
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 28996,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 0.755,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            1.528
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 29528,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 1.287,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            2.715
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 30084,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 1.843,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            3.918
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 30679,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 2.438,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            5.251
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 31202,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 2.961,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            6.422
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 31742,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 3.501,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            7.576
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 32267,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 4.026,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 2,
+        "buffered": [
+          [
+            0,
+            8.796
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 32842,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 4.601,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 32842,
+        "videoIdx": 2,
+        "event": "suspend",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 4.601,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 33437,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 5.196,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 33958,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 5.716,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 34584,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 6.343,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 35112,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 6.87,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 35646,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 7.405,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 36198,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 7.957,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 36783,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 8.541,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      },
+      {
+        "tsMs": 37375,
+        "videoIdx": 2,
+        "event": "timeupdate",
+        "currentSrc": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+        "currentTime": 9.134,
+        "duration": 10,
+        "readyState": 4,
+        "networkState": 1,
+        "buffered": [
+          [
+            0,
+            10
+          ]
+        ],
+        "paused": false,
+        "ended": false,
+        "opacity": "1"
+      }
+    ],
+    "cls": 0.00006270154060150746,
+    "lcp": 4048,
+    "t0": 628.9000000357628,
+    "playRejections": [],
+    "navTiming": {
+      "domContentLoadedMs": 5077,
+      "loadEventMs": 6892,
+      "domInteractiveMs": 5062
+    }
+  },
+  "network": [
+    {
+      "requestId": "14960.28",
+      "url": "http://127.0.0.1:3101/hero/hero-1-process-poster.jpg",
+      "startTs": 276148.222712,
+      "status": 200,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"b702-1a23b56694c\"",
+        "connection": "keep-alive",
+        "accept-ranges": "bytes",
+        "content-length": "46850",
+        "keep-alive": "timeout=5",
+        "date": "Fri, 04 Dec 2026 08:19:02 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "image/jpeg"
+      },
+      "endTs": 276149.775149,
+      "encodedDataLength": 47150
+    },
+    {
+      "requestId": "14960.29",
+      "url": "http://127.0.0.1:3101/hero/hero-2-forging-poster.jpg",
+      "startTs": 276148.223532,
+      "status": 200,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"73bb-1a23b56696a\"",
+        "connection": "keep-alive",
+        "accept-ranges": "bytes",
+        "content-length": "29627",
+        "keep-alive": "timeout=5",
+        "date": "Fri, 04 Dec 2026 08:19:04 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "image/jpeg"
+      },
+      "endTs": 276150.761496,
+      "encodedDataLength": 29927
+    },
+    {
+      "requestId": "14960.133",
+      "url": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+      "startTs": 276151.606168,
+      "status": 206,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"10ec86-1a23b566887\"",
+        "connection": "keep-alive",
+        "content-range": "bytes 0-1109125/1109126",
+        "accept-ranges": "bytes",
+        "keep-alive": "timeout=5",
+        "content-length": "1109126",
+        "date": "Fri, 04 Dec 2026 08:19:07 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "video/mp4"
+      },
+      "endTs": 276160.98588,
+      "encodedDataLength": 1109482
+    },
+    {
+      "requestId": "14960.134",
+      "url": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+      "startTs": 276151.607822,
+      "status": 206,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"ee80a-1a23b5668c3\"",
+        "connection": "keep-alive",
+        "content-range": "bytes 0-976905/976906",
+        "accept-ranges": "bytes",
+        "keep-alive": "timeout=5",
+        "content-length": "976906",
+        "date": "Fri, 04 Dec 2026 08:19:07 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "video/mp4"
+      },
+      "endTs": 276154.674299,
+      "canceled": true,
+      "errorText": "net::ERR_ABORTED"
+    },
+    {
+      "requestId": "14960.181",
+      "url": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+      "startTs": 276155.47068,
+      "status": 206,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"ee80a-1a23b5668c3\"",
+        "content-range": "bytes 98304-976905/976906",
+        "accept-ranges": "bytes",
+        "content-length": "878602",
+        "date": "Fri, 04 Dec 2026 08:19:10 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "video/mp4"
+      },
+      "endTs": 276158.733064,
+      "canceled": true,
+      "errorText": "net::ERR_ABORTED"
+    },
+    {
+      "requestId": "14960.211",
+      "url": "http://127.0.0.1:3101/hero/hero-3-machining-poster.jpg",
+      "startTs": 276164.937317,
+      "status": 200,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"8b68-1a23b566989\"",
+        "connection": "keep-alive",
+        "accept-ranges": "bytes",
+        "content-length": "35688",
+        "keep-alive": "timeout=5",
+        "date": "Fri, 04 Dec 2026 08:19:19 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "image/jpeg"
+      },
+      "endTs": 276165.997449,
+      "encodedDataLength": 35988
+    },
+    {
+      "requestId": "14960.214",
+      "url": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+      "startTs": 276164.963131,
+      "status": 206,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"e13ae-1a23b5668f6\"",
+        "connection": "keep-alive",
+        "content-range": "bytes 0-922541/922542",
+        "accept-ranges": "bytes",
+        "keep-alive": "timeout=5",
+        "content-length": "922542",
+        "date": "Fri, 04 Dec 2026 08:19:19 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "video/mp4"
+      },
+      "endTs": 276166.474231,
+      "canceled": true,
+      "errorText": "net::ERR_ABORTED"
+    },
+    {
+      "requestId": "14960.215",
+      "url": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+      "startTs": 276165.085305,
+      "status": 206,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"ee80a-1a23b5668c3\"",
+        "content-range": "bytes 229376-976905/976906",
+        "accept-ranges": "bytes",
+        "content-length": "747530",
+        "date": "Fri, 04 Dec 2026 08:19:19 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "video/mp4"
+      },
+      "endTs": 276169.737815,
+      "encodedDataLength": 682042
+    },
+    {
+      "requestId": "14960.221",
+      "url": "http://127.0.0.1:3101/hero/hero-4-analysis-poster.jpg",
+      "startTs": 276174.979266,
+      "status": 200,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"6a33-1a23b5669a6\"",
+        "connection": "keep-alive",
+        "accept-ranges": "bytes",
+        "content-length": "27187",
+        "keep-alive": "timeout=5",
+        "date": "Fri, 04 Dec 2026 08:19:29 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "image/jpeg"
+      },
+      "endTs": 276175.918527,
+      "encodedDataLength": 27487
+    },
+    {
+      "requestId": "14960.223",
+      "url": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+      "startTs": 276174.987102,
+      "status": 206,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"e8358-1a23b56692d\"",
+        "connection": "keep-alive",
+        "content-range": "bytes 0-951127/951128",
+        "accept-ranges": "bytes",
+        "keep-alive": "timeout=5",
+        "content-length": "951128",
+        "date": "Fri, 04 Dec 2026 08:19:29 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "video/mp4"
+      },
+      "endTs": 276176.412817,
+      "canceled": true,
+      "errorText": "net::ERR_ABORTED"
+    },
+    {
+      "requestId": "14960.225",
+      "url": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+      "startTs": 276175.021721,
+      "status": 206,
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable",
+        "etag": "W/\"e13ae-1a23b5668f6\"",
+        "content-range": "bytes 32768-922541/922542",
+        "accept-ranges": "bytes",
+        "content-length": "889774",
+        "date": "Fri, 04 Dec 2026 08:19:29 GMT",
+        "last-modified": "Thu, 03 Dec 2026 09:57:28 GMT",
+        "content-type": "video/mp4"
+      },
+      "endTs": 276180.346494,
+      "encodedDataLength": 823416
+    }
+  ],
+  "consoleErrors": [],
+  "samples": [
+    {
+      "tMs": 0,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 0.727,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 1,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 758,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.091,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.208,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 1027,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.076,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.753,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 1594,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.023,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 1.992,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 1881,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.015,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.302,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 2132,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.004,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.511,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 2382,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.011,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.74,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 2632,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.009,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 2.998,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 3018,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.01,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 3.616,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 3887,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.01,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 4.367,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 4165,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 4.499,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 4415,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 4.761,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 4666,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 4.995,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 5213,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "747072383939195b",
+      "hammingVsPrev": 6,
+      "madVsPrev": 4.504,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 5.622,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 5489,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "747072383939195b",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.633,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 5.831,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 5739,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74707238393919db",
+      "hammingVsPrev": 1,
+      "madVsPrev": 0.56,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 6.073,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 5994,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03239393919db",
+      "hammingVsPrev": 3,
+      "madVsPrev": 0.737,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 6.391,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 6271,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74703238393919db",
+      "hammingVsPrev": 2,
+      "madVsPrev": 0.405,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 6.61,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 6536,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03238393919db",
+      "hammingVsPrev": 1,
+      "madVsPrev": 0.441,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 6.876,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 6789,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03239393919db",
+      "hammingVsPrev": 1,
+      "madVsPrev": 0.358,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 7.133,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 7042,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03238393919db",
+      "hammingVsPrev": 1,
+      "madVsPrev": 0.25,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 7.364,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 7306,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03238393919db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.283,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 7.643,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 7562,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03239393919db",
+      "hammingVsPrev": 1,
+      "madVsPrev": 0.227,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 7.92,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 7813,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03239393819db",
+      "hammingVsPrev": 1,
+      "madVsPrev": 0.142,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 8.144,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 8063,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03238393819db",
+      "hammingVsPrev": 1,
+      "madVsPrev": 0.165,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 8.396,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 8313,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338393819db",
+      "hammingVsPrev": 1,
+      "madVsPrev": 0.121,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 8.695,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 8577,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338393819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.09,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 8.978,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 8870,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 1,
+      "madVsPrev": 0.085,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 9.257,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 9133,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.05,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 9.509,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 9400,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.04,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 9.748,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 9672,
+      "slideLabel": "End-to-End Manufacturing",
+      "headline": "From Molten Metal to Finished Precision.",
+      "visibilityState": "visible",
+      "dHash": "74f03338383819db",
+      "hammingVsPrev": 0,
+      "madVsPrev": 0.043,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 10,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 9922,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "0002123038380819",
+      "hammingVsPrev": 17,
+      "madVsPrev": 104.154,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 10,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": true,
+          "opacity": "0",
+          "parentOpacity": "0.64648"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0.093,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0.35352"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 10187,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "0012010044c04800",
+      "hammingVsPrev": 20,
+      "madVsPrev": 3.826,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 10,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": true,
+          "opacity": "0",
+          "parentOpacity": "0.0729307"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0.283,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0.757861",
+          "parentOpacity": "0.927069"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 10459,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "0901008040414021",
+      "hammingVsPrev": 13,
+      "madVsPrev": 16.151,
+      "videos": [
+        {
+          "probeId": "0",
+          "src": "http://127.0.0.1:3101/hero/hero-1-process.mp4",
+          "currentTime": 10,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": true,
+          "opacity": "0",
+          "parentOpacity": "0.000200234"
+        },
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 0.573,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "0.9998"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 10776,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "4b0b040400800192",
+      "hammingVsPrev": 18,
+      "madVsPrev": 31.441,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 1.081,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 11165,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "1a920d0d05072724",
+      "hammingVsPrev": 25,
+      "madVsPrev": 21.931,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 1.365,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 11446,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "2a2c1f2f022e6a62",
+      "hammingVsPrev": 25,
+      "madVsPrev": 30.224,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 1.625,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 11760,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "74742a6e1d2cc461",
+      "hammingVsPrev": 27,
+      "madVsPrev": 29.705,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 1.921,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 12011,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "d1721f5d7d4dc94b",
+      "hammingVsPrev": 25,
+      "madVsPrev": 32.212,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 2.273,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 12312,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "d5781d5d7b49a952",
+      "hammingVsPrev": 12,
+      "madVsPrev": 17.043,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 2.386,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 12563,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "e6e43f7a36528652",
+      "hammingVsPrev": 27,
+      "madVsPrev": 29.979,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 2.645,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 12813,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "eb783b5a565ab864",
+      "hammingVsPrev": 21,
+      "madVsPrev": 38.565,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 2.901,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 13065,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "a9e85ea214968a76",
+      "hammingVsPrev": 24,
+      "madVsPrev": 36.799,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 3.135,
+          "duration": 10,
+          "readyState": 3,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 13318,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "86f034552804acce",
+      "hammingVsPrev": 32,
+      "madVsPrev": 36.408,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 3.475,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 13618,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "92d17cb149185494",
+      "hammingVsPrev": 25,
+      "madVsPrev": 38.056,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 3.841,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 13982,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "8be1687949683858",
+      "hammingVsPrev": 21,
+      "madVsPrev": 25.147,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 4.107,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 14256,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "8ae26c7b32d03045",
+      "hammingVsPrev": 20,
+      "madVsPrev": 37.934,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 4.419,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 14562,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "81e6282020746464",
+      "hammingVsPrev": 21,
+      "madVsPrev": 32.803,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 4.626,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 14815,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "95f53c302050a1b5",
+      "hammingVsPrev": 18,
+      "madVsPrev": 32.513,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 4.878,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 15070,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "935dbcb72939adb5",
+      "hammingVsPrev": 18,
+      "madVsPrev": 18.053,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 5.109,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 15321,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "d75abdb37179bd35",
+      "hammingVsPrev": 13,
+      "madVsPrev": 19.453,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 5.362,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 15577,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "cb7a1d13535b3b31",
+      "hammingVsPrev": 16,
+      "madVsPrev": 20.167,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 5.637,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 15827,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "d6345511157d3f12",
+      "hammingVsPrev": 21,
+      "madVsPrev": 18.431,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 5.875,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 16079,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "fc387d77767e3636",
+      "hammingVsPrev": 21,
+      "madVsPrev": 24.837,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 6.113,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 16331,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "d1494d4c69657566",
+      "hammingVsPrev": 29,
+      "madVsPrev": 44.749,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 6.379,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 16593,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "aed3cec092c2a880",
+      "hammingVsPrev": 40,
+      "madVsPrev": 35.939,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 6.693,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 16861,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "00008000a1845040",
+      "hammingVsPrev": 30,
+      "madVsPrev": 14.811,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 7.03,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 17121,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "002060004109a104",
+      "hammingVsPrev": 18,
+      "madVsPrev": 5.928,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 7.165,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 17374,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "0100400182104088",
+      "hammingVsPrev": 18,
+      "madVsPrev": 9.192,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 7.475,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 17685,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "0001810205258509",
+      "hammingVsPrev": 21,
+      "madVsPrev": 12.809,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 7.752,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 17945,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "1c1c1c1d0a030703",
+      "hammingVsPrev": 28,
+      "madVsPrev": 16.073,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 8.016,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 18211,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "3838181a16a62b86",
+      "hammingVsPrev": 21,
+      "madVsPrev": 11.717,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 8.281,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 18463,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "080222252c455f0e",
+      "hammingVsPrev": 31,
+      "madVsPrev": 16.871,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 8.519,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 18714,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "0c060607488a2b8c",
+      "hammingVsPrev": 21,
+      "madVsPrev": 13.961,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 8.767,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 18967,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "1470b28ad91d361b",
+      "hammingVsPrev": 32,
+      "madVsPrev": 14.501,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 9.033,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 19220,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "28746656732b7d3d",
+      "hammingVsPrev": 29,
+      "madVsPrev": 10.404,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 9.288,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 19470,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "4044ad0c973e2e76",
+      "hammingVsPrev": 29,
+      "madVsPrev": 11.668,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 9.542,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 19729,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "185819090754dca8",
+      "hammingVsPrev": 29,
+      "madVsPrev": 9.471,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 9.782,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 19991,
+      "slideLabel": "Forging",
+      "headline": "Strength Forged Into Every Part.",
+      "visibilityState": "visible",
+      "dHash": "500081014050d0e0",
+      "hammingVsPrev": 18,
+      "madVsPrev": 25.804,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 10,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": true,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 1,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 20290,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "0000010020000000",
+      "hammingVsPrev": 14,
+      "madVsPrev": 40.832,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 10,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": true,
+          "opacity": "1",
+          "parentOpacity": "0.0371075"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 1,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0.962892"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 20544,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "0000010020200000",
+      "hammingVsPrev": 1,
+      "madVsPrev": 1.83,
+      "videos": [
+        {
+          "probeId": "1",
+          "src": "http://127.0.0.1:3101/hero/hero-2-forging.mp4",
+          "currentTime": 10,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": true,
+          "opacity": "1",
+          "parentOpacity": "0.000204618"
+        },
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 1,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0.999795"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": null,
+          "readyState": 0,
+          "networkState": 2,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 20909,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "0002000004000000",
+      "hammingVsPrev": 5,
+      "madVsPrev": 16.274,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0.779,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 21709,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "0000000004000200",
+      "hammingVsPrev": 2,
+      "madVsPrev": 3.399,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 0.977,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 21963,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "4040404040404040",
+      "hammingVsPrev": 10,
+      "madVsPrev": 4.559,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 1.186,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 22222,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "4040404040404143",
+      "hammingVsPrev": 3,
+      "madVsPrev": 4.329,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 1.466,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 22480,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "4040404040402041",
+      "hammingVsPrev": 4,
+      "madVsPrev": 2.832,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 1.725,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 22764,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "4040414040404040",
+      "hammingVsPrev": 4,
+      "madVsPrev": 1.955,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 1.978,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 23016,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "0000010000000020",
+      "hammingVsPrev": 9,
+      "madVsPrev": 2.859,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 2.276,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 23267,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "0000008000808080",
+      "hammingVsPrev": 6,
+      "madVsPrev": 2.118,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 2.51,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 23517,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "8080808080808080",
+      "hammingVsPrev": 4,
+      "madVsPrev": 1.381,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 2.753,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 23835,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "8080808280808280",
+      "hammingVsPrev": 2,
+      "madVsPrev": 2.989,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 3.059,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 24090,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "8181818080808280",
+      "hammingVsPrev": 4,
+      "madVsPrev": 2.881,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 3.28,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 24340,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "8085858081808088",
+      "hammingVsPrev": 6,
+      "madVsPrev": 5.048,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 3.551,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 24591,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "8084808081808180",
+      "hammingVsPrev": 5,
+      "madVsPrev": 4.639,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 3.818,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 24841,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "8282848088808082",
+      "hammingVsPrev": 8,
+      "madVsPrev": 4.601,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 4.05,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 25093,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "0b01090104000000",
+      "hammingVsPrev": 19,
+      "madVsPrev": 7.938,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 4.302,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 25344,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "0f07030101000001",
+      "hammingVsPrev": 8,
+      "madVsPrev": 7.683,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 4.552,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 2,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 25596,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "0b0b070901010101",
+      "hammingVsPrev": 7,
+      "madVsPrev": 9.163,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 4.899,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 25861,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "0f07070301010101",
+      "hammingVsPrev": 5,
+      "madVsPrev": 9.311,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 5.065,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 26122,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "17160e0303030303",
+      "hammingVsPrev": 10,
+      "madVsPrev": 16.026,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 5.317,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 26373,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "0d0c060604040606",
+      "hammingVsPrev": 19,
+      "madVsPrev": 19.065,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 5.574,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 26624,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "2c280e0d0c0c0c0c",
+      "hammingVsPrev": 14,
+      "madVsPrev": 21.826,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 5.823,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 26879,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "3b3a223b3a303030",
+      "hammingVsPrev": 29,
+      "madVsPrev": 30.428,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 6.1,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 27129,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "dadbdb9adadbdad2",
+      "hammingVsPrev": 35,
+      "madVsPrev": 31.491,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 6.324,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 27380,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "d2d2129212521292",
+      "hammingVsPrev": 18,
+      "madVsPrev": 14.853,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 6.573,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 27633,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "1616161696161696",
+      "hammingVsPrev": 15,
+      "madVsPrev": 5.622,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 6.851,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 27887,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "36b63636363636b4",
+      "hammingVsPrev": 11,
+      "madVsPrev": 3.586,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 7.088,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 28137,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "b6b63436363634a4",
+      "hammingVsPrev": 4,
+      "madVsPrev": 3.511,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 7.358,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 28388,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "a4a4a42424242424",
+      "hammingVsPrev": 14,
+      "madVsPrev": 3.909,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 7.646,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 28639,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "2c2424242424242c",
+      "hammingVsPrev": 5,
+      "madVsPrev": 2.608,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 7.843,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 28903,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "2c2c2c2c2c2c2c28",
+      "hammingVsPrev": 7,
+      "madVsPrev": 3.441,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 8.13,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 29155,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "6c6c6c6c6c6c6c68",
+      "hammingVsPrev": 8,
+      "madVsPrev": 2.053,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 8.364,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 29406,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "6c686c686c686849",
+      "hammingVsPrev": 6,
+      "madVsPrev": 2.953,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 8.614,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 29657,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "684848686c484948",
+      "hammingVsPrev": 8,
+      "madVsPrev": 2.747,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 8.877,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    },
+    {
+      "tMs": 29908,
+      "slideLabel": "CNC Machining & Automation",
+      "headline": "Tolerances You Can Trust.",
+      "visibilityState": "visible",
+      "dHash": "484848484c484849",
+      "hammingVsPrev": 5,
+      "madVsPrev": 3.283,
+      "videos": [
+        {
+          "probeId": "2",
+          "src": "http://127.0.0.1:3101/hero/hero-3-machining.mp4",
+          "currentTime": 9.13,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": false,
+          "ended": false,
+          "opacity": "1",
+          "parentOpacity": "1"
+        },
+        {
+          "probeId": "3",
+          "src": "http://127.0.0.1:3101/hero/hero-4-analysis.mp4",
+          "currentTime": 0,
+          "duration": 10,
+          "readyState": 4,
+          "networkState": 1,
+          "paused": true,
+          "ended": false,
+          "opacity": "0",
+          "parentOpacity": "0"
+        }
+      ]
+    }
+  ]
+}
