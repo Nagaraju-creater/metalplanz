@@ -436,11 +436,13 @@ export default function HeroVideoCarousel() {
           <Image
             src={heroSlides[0].poster}
             alt={heroSlides[0].headline}
-            fill
+            width={1280}
+            height={720}
             priority
+            fetchPriority="high"
             sizes="100vw"
+            className="w-full h-full object-cover"
             style={{
-              objectFit: "cover",
               objectPosition: heroSlides[0].objectPosition,
               filter: "brightness(1.1) contrast(1.05) saturate(1.05)",
             }}
@@ -563,11 +565,13 @@ export default function HeroVideoCarousel() {
                     <Image
                       src={slide.poster}
                       alt=""
-                      fill
+                      width={1280}
+                      height={720}
                       priority={idx === 0}
+                      fetchPriority={idx === 0 ? "high" : undefined}
                       sizes="100vw"
+                      className="w-full h-full object-cover"
                       style={{
-                        objectFit: "cover",
                         objectPosition: slide.objectPosition,
                         filter: "brightness(1.1) contrast(1.05) saturate(1.05)",
                       }}
@@ -632,10 +636,10 @@ export default function HeroVideoCarousel() {
                   }}
                 />
                 <span
-                  className="uppercase font-mono font-bold text-[#ffb36b] max-md:text-[#ffc68a]"
+                  data-hero-eyebrow
+                  className="md:uppercase max-md:normal-case font-mono font-bold text-[#ffb36b] max-md:text-[#ffc68a] max-md:tracking-[0.01em] md:tracking-[0.14em]"
                   style={{
                     fontSize: "13px",
-                    letterSpacing: "0.14em",
                     lineHeight: 1.2,
                   }}
                 >
@@ -646,7 +650,7 @@ export default function HeroVideoCarousel() {
               {/* SSR-visible Selectable Headline (always opacity 1, transform only) */}
               <h1
                 aria-label={activeSlide.headline}
-                className="hero-headline-h1 text-white leading-[1.05] md:leading-[1.08]"
+                className="hero-headline-h1 text-white max-md:!text-[36px] max-md:leading-[1.1] md:leading-[1.08]"
                 style={{
                   fontSize: "clamp(1.95rem, 4.8vw, 4.1rem)",
                   fontWeight: 900,
@@ -750,16 +754,16 @@ export default function HeroVideoCarousel() {
                   }}
                 />
                 <motion.span
+                  data-hero-eyebrow
                   initial={prefersReducedMotion ? false : { y: 6 }}
                   animate={{ y: 0 }}
                   transition={{
                     duration: prefersReducedMotion ? 0 : 0.35,
                     ease: EASE_CURVE,
                   }}
-                  className="uppercase font-mono font-bold text-[#ffb36b] max-md:text-[#ffc68a]"
+                  className="md:uppercase max-md:normal-case font-mono font-bold text-[#ffb36b] max-md:text-[#ffc68a] max-md:tracking-[0.01em] md:tracking-[0.14em]"
                   style={{
                     fontSize: "13px",
-                    letterSpacing: "0.14em",
                     lineHeight: 1.2,
                   }}
                 >
@@ -770,7 +774,7 @@ export default function HeroVideoCarousel() {
               {/* Headline Lines: transform-only glide, never opacity: 0, never clipped */}
               <h1
                 aria-label={activeSlide.headline}
-                className="hero-headline-h1 text-white leading-[1.05] md:leading-[1.08]"
+                className="hero-headline-h1 text-white max-md:!text-[36px] max-md:leading-[1.1] md:leading-[1.08]"
                 style={{
                   fontSize: "clamp(1.95rem, 4.8vw, 4.1rem)",
                   fontWeight: 900,

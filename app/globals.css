@@ -675,7 +675,7 @@ body {
 }
 @media (max-width: 767px) {
   .hero-content-shell {
-    min-height: 396px;
+    min-height: 418px;
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
