@@ -291,6 +291,10 @@ export default function ProductGallery() {
                         sizes="85vw"
                         style={{ objectFit: "cover" }}
                       />
+                      <div
+                        aria-hidden="true"
+                        className="md:hidden pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-slate-900/20 to-transparent"
+                      />
                     </div>
 
                     <div
@@ -322,7 +326,7 @@ export default function ProductGallery() {
 
                       {/* Mobile (<768px): Stacked Key Features so nothing is truncated or cut off */}
                       <div className="mob-work-features md:hidden border-t border-slate-200/80 flex flex-col gap-1.5">
-                        <span className="text-[12px] uppercase tracking-[0.06em] font-semibold text-slate-500">
+                        <span className="text-[13px] font-medium text-slate-500">
                           Key features
                         </span>
                         <ul className="list-none m-0 p-0 flex flex-col gap-1.5">
@@ -418,7 +422,7 @@ export default function ProductGallery() {
                           variant="ghost"
                           href={`/contact?work=${work.id}`}
                           fullWidth
-                          className="!px-0 justify-between text-slate-900"
+                          className="max-md:border max-md:border-slate-200 max-md:bg-slate-50/70 max-md:justify-center max-md:!px-4 md:!px-0 md:justify-between text-slate-900"
                         >
                           Request a quote
                         </Button>
