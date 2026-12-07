@@ -17,12 +17,12 @@ const MOBILE_ADVANTAGE_STATS = [
 ];
 
 const MOBILE_FEATURE_SUMMARIES: Record<string, string> = {
-  "Quality Assurance": "ISO 9001 batch traceability.",
-  "Advanced Tech": "5-axis CNC & predictive foundries.",
-  "Expert Engineering": "In-house metallurgical DFM review.",
-  "Global Logistics": "Export-packed air & sea freight.",
-  Sustainability: "Closed-loop scrap alloy recycling.",
-  "24/7 Support": "Dedicated engineering desk.",
+  "Quality Assurance": "ISO 9001 batch control.",
+  "Advanced Tech": "5-axis CNC & foundries.",
+  "Expert Engineering": "In-house DFM engineering.",
+  "Global Logistics": "Air & sea global freight.",
+  Sustainability: "Closed-loop alloy reuse.",
+  "24/7 Support": "Dedicated support desk.",
 };
 
 const advantageMetrics = [
@@ -124,7 +124,7 @@ export default function FeaturesGrid() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section className="bg-slate-50">
+    <section id="advantage" className="bg-slate-50">
       {/* Mobile-only Compact 2-Col Advantage Grid + Hairline Stat Strip (<1024px) */}
       <div
         className="lg:hidden"
@@ -139,6 +139,7 @@ export default function FeaturesGrid() {
       >
         <SectionHeader
           eyebrow="Why Partner With Us"
+          hideEyebrowMobile
           title="The Metalplanz Advantage"
           lead="Engineering excellence and reliability tailored to your enterprise."
         />
@@ -175,17 +176,19 @@ export default function FeaturesGrid() {
               className="h-full"
             >
               <Card
-                className="mob-feature-card h-full flex flex-col justify-between"
+                className="mob-feature-card h-full flex flex-col max-md:justify-start md:justify-between"
               >
                 <div style={{ marginBottom: 12 }}>
-                  <IconTile icon={feature.icon} mobileTone="info" />
+                  <IconTile
+                    icon={feature.icon}
+                    mobileTone="info"
+                    className="max-md:!w-10 max-md:!h-10"
+                  />
                 </div>
                 <div>
                   <h3
-                    className="text-slate-900 font-semibold"
+                    className="text-slate-900 font-semibold max-md:text-[15.5px] max-md:tracking-[-0.02em] max-md:leading-[1.25] md:text-[15px] md:leading-[1.3]"
                     style={{
-                      fontSize: 15,
-                      lineHeight: 1.3,
                       margin: 0,
                       marginBottom: 4,
                     }}

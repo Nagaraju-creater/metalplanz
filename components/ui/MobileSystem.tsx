@@ -430,17 +430,16 @@ export function Stat({
   return (
     <div
       ref={ref}
-      className={`flex flex-col items-start ${
+      className={`flex flex-col items-start min-w-0 ${
         highlight ? "max-md:bg-accent/[0.05]" : ""
       }`}
-      style={{ padding: "12px 12px" }}
+      style={{ padding: "12px 10px" }}
     >
       <span
-        className={`font-semibold leading-none whitespace-nowrap ${
+        className={`font-semibold leading-none whitespace-nowrap max-md:text-[19px] md:text-[22px] ${
           highlight ? "text-slate-900 max-md:text-[#c25e08] max-md:font-bold" : "text-slate-900"
         }`}
         style={{
-          fontSize: 22,
           fontVariantNumeric: "tabular-nums",
           letterSpacing: "-0.02em",
         }}
