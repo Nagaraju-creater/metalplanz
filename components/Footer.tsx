@@ -52,7 +52,7 @@ export default function Footer() {
 
   return (
     <footer
-      className="!pb-[calc(68px+env(safe-area-inset-bottom))] lg:!pb-[40px]"
+      className="!pb-[calc(68px+env(safe-area-inset-bottom))] lg:!pb-[40px] max-md:!bg-[#0a0e1a]"
       style={{
         backgroundColor: "#0a0d17",
         color: "#ffffff",
@@ -146,7 +146,7 @@ export default function Footer() {
                   onClick={() => setOpenGroup(isOpen ? null : group.id)}
                   aria-expanded={isOpen}
                   aria-controls={`mob-footer-group-${group.id}`}
-                  className="w-full min-h-12 flex items-center justify-between text-left text-white font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  className="w-full max-md:min-h-[52px] md:min-h-12 flex items-center justify-between text-left text-white font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                   style={{ fontSize: 15, paddingTop: 12, paddingBottom: 12 }}
                 >
                   <span>{group.title}</span>
@@ -155,7 +155,7 @@ export default function Footer() {
                     strokeWidth={1.5}
                     aria-hidden="true"
                     className={`text-slate-400 ${
-                      shouldReduceMotion ? "" : "transition-transform duration-200"
+                      shouldReduceMotion ? "" : "transition-transform max-md:duration-[250ms] md:duration-200"
                     } ${isOpen ? "rotate-180 text-accent" : ""}`}
                   />
                 </button>

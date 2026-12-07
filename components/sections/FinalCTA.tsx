@@ -47,11 +47,12 @@ export default function FinalCTA() {
           />
 
           <div
-            className="relative z-10 bg-[#0a0e1a] text-center overflow-hidden"
+            className="relative z-10 bg-[#0a0e1a] text-center overflow-hidden max-md:!rounded-[16px]"
             style={{ borderRadius: 15, padding: "28px 20px" }}
           >
             <SectionHeader
               eyebrow="Start Your Journey"
+              hideEyebrowMobile
               title="Ready to redefine your Industrial Strategy?"
               accentWord="Industrial Strategy?"
               lead="Join global enterprises trusting Metalplanz for critical precision components."
@@ -59,7 +60,7 @@ export default function FinalCTA() {
               tone="dark"
             />
 
-            <div className="flex flex-col items-center max-md:gap-2.5 md:gap-[6px]" style={{ marginBottom: 18 }}>
+            <div className="flex flex-col items-center max-md:gap-3 md:gap-[6px]" style={{ marginBottom: 18 }}>
               <Button variant="primary" href="/contact" fullWidth>
                 Get a Custom Quote
               </Button>

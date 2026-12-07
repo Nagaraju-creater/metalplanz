@@ -129,7 +129,7 @@ export default function StickyActionBar() {
             href={PHONE_HREF}
             aria-label="Call Metalplanz Engineering at +91 74489 82275"
             style={{ borderRadius: 12 }}
-            className="mob-sticky-call md:hidden h-11 bg-slate-50 border border-slate-200 text-slate-900 font-semibold text-[14px] inline-flex items-center justify-center gap-1.5 shrink-0 active:scale-[0.98] active:bg-slate-100 transition-[transform,background-color] duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+            className="mob-sticky-call md:hidden h-11 bg-slate-50 border border-slate-200 text-slate-900 font-semibold text-[14px] inline-flex items-center justify-center gap-1.5 shrink-0 active:scale-[0.98] active:bg-slate-100 transition-[transform,background-color] duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
             <Phone size={15} strokeWidth={1.75} className="text-blue-700 shrink-0" aria-hidden="true" />
             <span>Call</span>
