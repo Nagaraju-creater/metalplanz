@@ -17,6 +17,15 @@ const MOBILE_ADVANTAGE_STATS = [
 ];
 
 const MOBILE_FEATURE_SUMMARIES: Record<string, string> = {
+  "Quality Assurance": "ISO 9001 batch traceability.",
+  "Advanced Tech": "5-axis CNC & predictive foundries.",
+  "Expert Engineering": "In-house metallurgical DFM review.",
+  "Global Logistics": "Export-packed air & sea freight.",
+  Sustainability: "Closed-loop scrap alloy recycling.",
+  "24/7 Support": "Dedicated engineering desk.",
+};
+
+const COMPACT_FEATURE_SUMMARIES: Record<string, string> = {
   "Quality Assurance": "ISO 9001 batch control.",
   "Advanced Tech": "5-axis CNC & foundries.",
   "Expert Engineering": "In-house DFM engineering.",
@@ -199,7 +208,12 @@ export default function FeaturesGrid() {
                     className="text-slate-500 font-normal max-md:text-[15px] max-md:leading-[1.45] md:text-[14px] md:leading-[1.4]"
                     style={{ margin: 0 }}
                   >
-                    {MOBILE_FEATURE_SUMMARIES[feature.title] || feature.description}
+                    <span className="md:hidden">
+                      {COMPACT_FEATURE_SUMMARIES[feature.title] || feature.description}
+                    </span>
+                    <span className="hidden md:inline">
+                      {MOBILE_FEATURE_SUMMARIES[feature.title] || feature.description}
+                    </span>
                   </p>
                 </div>
               </Card>

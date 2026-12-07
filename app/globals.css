@@ -766,6 +766,9 @@ body {
   .mob-proof-badge {
     padding: 2px 8px;
   }
+  .mob-stat-cell {
+    padding: 12px 10px !important;
+  }
   .mob-proof-meta {
     margin-top: 4px;
   }

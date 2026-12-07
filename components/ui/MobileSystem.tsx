@@ -164,7 +164,7 @@ export function Card({
 }) {
   const toneClasses =
     tone === "dark"
-      ? "bg-[#0a0e1a] border border-white/10"
+      ? "max-md:bg-[#0a0e1a] md:bg-slate-900 border border-white/10"
       : "bg-white border border-slate-200";
 
   const interactiveClasses = interactive
@@ -298,7 +298,7 @@ export function SectionHeader({
     >
       {eyebrow && (
         <span
-          className={`${hideEyebrowMobile ? "hidden md:inline-block" : ""} md:uppercase font-semibold whitespace-nowrap max-md:normal-case max-md:text-[13px] max-md:tracking-normal max-md:leading-[1.25] md:text-[12px] md:tracking-[0.08em] md:leading-[1.2] ${
+          className={`${hideEyebrowMobile ? "hidden md:block" : ""} md:uppercase font-semibold whitespace-nowrap max-md:normal-case max-md:text-[13px] max-md:tracking-normal max-md:leading-[1.25] md:text-[12px] md:tracking-[0.08em] md:leading-[1.2] ${
             tone === "dark"
               ? "text-slate-400 max-md:text-slate-300"
               : "text-slate-500 max-md:text-slate-600"
@@ -430,10 +430,10 @@ export function Stat({
   return (
     <div
       ref={ref}
-      className={`flex flex-col items-start min-w-0 ${
+      className={`mob-stat-cell flex flex-col items-start min-w-0 ${
         highlight ? "max-md:bg-accent/[0.05]" : ""
       }`}
-      style={{ padding: "12px 10px" }}
+      style={{ padding: "12px 12px" }}
     >
       <span
         className={`font-semibold leading-none whitespace-nowrap max-md:text-[19px] md:text-[22px] ${
