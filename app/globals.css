@@ -704,6 +704,9 @@ body {
 .mob-timeline-card {
   padding: 16px;
 }
+.mob-wf-desc {
+  padding-top: 10px;
+}
 .mob-week-badge {
   padding: 6px 10px;
 }
