@@ -78,6 +78,7 @@ export default function ProcessTimeline() {
         >
           <SectionHeader
             eyebrow="Our Workflow"
+            hideEyebrowMobile
             title="The Precision Engineering Journey"
             lead="From initial concept to final delivery, we follow a rigorous 6-step engineering process to ensure uncompromising quality."
           />

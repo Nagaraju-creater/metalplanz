@@ -52,7 +52,7 @@ export default function Footer() {
 
   return (
     <footer
-      className="!pb-[calc(68px+env(safe-area-inset-bottom))] lg:!pb-[40px]"
+      className="!pb-[calc(68px+env(safe-area-inset-bottom))] lg:!pb-[40px] max-md:!bg-[#0a0e1a]"
       style={{
         backgroundColor: "#0a0d17",
         color: "#ffffff",
@@ -99,7 +99,7 @@ export default function Footer() {
               className="inline-flex items-center gap-1.5 font-mono text-[12px] text-slate-300 border border-white/10 bg-white/[0.04]"
               style={{ borderRadius: 999, padding: "4px 10px" }}
             >
-              <ShieldCheck size={14} strokeWidth={1.5} className="text-accent" aria-hidden="true" />
+              <ShieldCheck size={14} strokeWidth={1.5} className="text-accent max-md:text-blue-400" aria-hidden="true" />
               ISO 9001:2015
             </span>
           </div>
@@ -146,7 +146,7 @@ export default function Footer() {
                   onClick={() => setOpenGroup(isOpen ? null : group.id)}
                   aria-expanded={isOpen}
                   aria-controls={`mob-footer-group-${group.id}`}
-                  className="w-full min-h-12 flex items-center justify-between text-left text-white font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  className="w-full max-md:min-h-[52px] md:min-h-12 flex items-center justify-between text-left text-white font-semibold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                   style={{ fontSize: 15, paddingTop: 12, paddingBottom: 12 }}
                 >
                   <span>{group.title}</span>
@@ -155,7 +155,7 @@ export default function Footer() {
                     strokeWidth={1.5}
                     aria-hidden="true"
                     className={`text-slate-400 ${
-                      shouldReduceMotion ? "" : "transition-transform duration-200"
+                      shouldReduceMotion ? "" : "transition-transform max-md:duration-[250ms] md:duration-200"
                     } ${isOpen ? "rotate-180 text-accent" : ""}`}
                   />
                 </button>
@@ -236,13 +236,13 @@ export default function Footer() {
               </div>
 
               <div
-                className="flex items-start gap-3 text-slate-300"
+                className="flex items-start gap-3 text-slate-300 max-md:min-h-[44px] max-md:items-center"
                 style={{ fontSize: 14, lineHeight: 1.45, marginBottom: 4 }}
               >
                 <MapPin
                   size={16}
                   strokeWidth={1.5}
-                  className="text-accent shrink-0 mt-0.5"
+                  className="text-accent max-md:text-blue-400 shrink-0 mt-0.5 max-md:mt-0"
                   aria-hidden="true"
                 />
                 <span>{office.addressLines.join(", ")}</span>
@@ -256,7 +256,7 @@ export default function Footer() {
                 <Mail
                   size={16}
                   strokeWidth={1.5}
-                  className="text-accent shrink-0"
+                  className="text-accent max-md:text-blue-400 shrink-0"
                   aria-hidden="true"
                 />
                 <span className="break-all">{office.email}</span>
@@ -270,7 +270,7 @@ export default function Footer() {
                 <Phone
                   size={16}
                   strokeWidth={1.5}
-                  className="text-accent shrink-0"
+                  className="text-accent max-md:text-blue-400 shrink-0"
                   aria-hidden="true"
                 />
                 <span>{office.phone}</span>

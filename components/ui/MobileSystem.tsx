@@ -66,20 +66,21 @@ export function Button({
   let variantClasses = "";
   if (variant === "primary") {
     variantClasses =
-      "text-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] [@media(hover:hover)]:hover:bg-[#d46506]";
+      "text-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] max-md:active:brightness-95 [@media(hover:hover)]:hover:bg-[#d46506]";
   } else if (variant === "secondary") {
     variantClasses =
       tone === "dark"
-        ? "bg-white/5 text-white border border-white/15 [@media(hover:hover)]:hover:border-white/30 [@media(hover:hover)]:hover:bg-white/10"
-        : "bg-white text-slate-900 border border-slate-200 shadow-[0_1px_2px_rgba(15,23,42,0.04)] [@media(hover:hover)]:hover:border-slate-300";
+        ? "bg-white/5 text-white border border-white/15 max-md:active:bg-white/10 [@media(hover:hover)]:hover:border-white/30 [@media(hover:hover)]:hover:bg-white/10"
+        : "bg-white text-slate-900 border border-slate-200 shadow-[0_1px_2px_rgba(15,23,42,0.04)] max-md:active:bg-slate-50 [@media(hover:hover)]:hover:border-slate-300";
   } else {
     variantClasses =
       tone === "dark"
-        ? "bg-transparent text-slate-200 [@media(hover:hover)]:hover:text-white"
-        : "bg-transparent text-slate-700 [@media(hover:hover)]:hover:text-slate-900";
+        ? "bg-transparent text-slate-200 max-md:active:bg-white/[0.08] [@media(hover:hover)]:hover:text-white"
+        : "bg-transparent text-slate-700 max-md:active:bg-slate-100/80 [@media(hover:hover)]:hover:text-slate-900";
   }
 
-  const classes = `group inline-flex items-center justify-center ${heightClass} ${widthClass} ${variantClasses} select-none transition-[transform,colors,box-shadow] duration-200 ease-out active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-50 disabled:pointer-events-none ${className}`;
+  const classes = `group inline-flex items-center justify-center ${heightClass} ${widthClass} ${variantClasses} select-none transition-[transform,color,background-color,border-color,box-shadow,filter] duration-150 ease-out active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-50 disabled:pointer-events-none ${className}`;
+  const arrowDisplayClass = variant !== "primary" ? "hidden md:inline-block" : "";
 
   const content = (
     <>
@@ -94,7 +95,7 @@ export function Button({
           size={16}
           strokeWidth={1.5}
           aria-hidden="true"
-          className="shrink-0 transition-transform duration-200 group-active:translate-x-1 [@media(hover:hover)]:group-hover:translate-x-1"
+          className={`shrink-0 transition-transform duration-150 group-active:translate-x-1 [@media(hover:hover)]:group-hover:translate-x-1 ${arrowDisplayClass}`}
         />
       )}
     </>
@@ -163,12 +164,16 @@ export function Card({
 }) {
   const toneClasses =
     tone === "dark"
-      ? "bg-slate-900 border border-white/10"
+      ? "bg-[#0a0e1a] border border-white/10"
       : "bg-white border border-slate-200";
 
   const interactiveClasses = interactive
-    ? "transition-[transform,box-shadow,border-color] duration-200 ease-out active:scale-[0.98] active:shadow-[0_4px_12px_rgba(15,23,42,0.08)] [@media(hover:hover)]:hover:border-slate-300"
-    : "";
+    ? `mob-card-interactive transition-[transform,box-shadow,border-color,background-color] duration-150 ease-out active:scale-[0.98] ${
+        tone === "dark"
+          ? "max-md:active:bg-[#111729]"
+          : "max-md:active:bg-slate-50/90"
+      } active:shadow-[0_4px_12px_rgba(15,23,42,0.08)] [@media(hover:hover)]:hover:border-slate-300`
+    : "mob-card-flat";
 
   return (
     <div
@@ -260,13 +265,15 @@ export function SectionHeader({
   lead,
   align = "left",
   tone = "light",
+  hideEyebrowMobile = false,
 }: {
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   accentWord?: string;
   lead?: string;
   align?: "left" | "center";
   tone?: "light" | "dark";
+  hideEyebrowMobile?: boolean;
 }) {
   const alignClass = align === "center" ? "text-center items-center" : "text-left items-start";
 
@@ -289,19 +296,20 @@ export function SectionHeader({
       className={`flex flex-col ${alignClass}`}
       style={{ marginBottom: 24 }}
     >
-      <span
-        className={`uppercase font-semibold whitespace-nowrap ${
-          tone === "dark" ? "text-slate-400" : "text-slate-500"
-        }`}
-        style={{
-          fontSize: 12,
-          letterSpacing: "0.08em",
-          lineHeight: 1.2,
-          marginBottom: 8,
-        }}
-      >
-        {eyebrow}
-      </span>
+      {eyebrow && (
+        <span
+          className={`${hideEyebrowMobile ? "hidden md:block" : ""} md:uppercase font-semibold whitespace-nowrap max-md:normal-case max-md:text-[13px] max-md:tracking-normal max-md:leading-[1.25] md:text-[12px] md:tracking-[0.08em] md:leading-[1.2] ${
+            tone === "dark"
+              ? "text-slate-400 max-md:text-slate-300"
+              : "text-slate-500 max-md:text-slate-600"
+          }`}
+          style={{
+            marginBottom: 8,
+          }}
+        >
+          {eyebrow}
+        </span>
+      )}
 
       <h2
         className={tone === "dark" ? "text-white" : "text-slate-900"}
@@ -318,10 +326,11 @@ export function SectionHeader({
 
       {lead && (
         <p
-          className={tone === "dark" ? "text-slate-300" : "text-slate-600"}
+          className={`max-md:leading-[1.5] md:leading-[1.6] ${
+            tone === "dark" ? "text-slate-300" : "text-slate-600"
+          }`}
           style={{
             fontSize: 16,
-            lineHeight: 1.6,
             fontWeight: 400,
             marginTop: 10,
             marginBottom: 0,
@@ -336,33 +345,46 @@ export function SectionHeader({
 }
 
 /* -------------------------------------------------------------------------- */
-/* IconTile (Single neutral bordered 36px tile, strokeWidth=1.5, orange active)*/
+/* IconTile (Single neutral bordered tile, 12px mobile radius, strokeWidth=1.5)*/
 /* -------------------------------------------------------------------------- */
 export function IconTile({
   icon: Icon,
   active = false,
+  mobileTone = "neutral",
   size = "md",
   className = "",
 }: {
   icon: LucideIcon;
   active?: boolean;
-  size?: "sm" | "md";
+  mobileTone?: "neutral" | "info" | "accent";
+  size?: "sm" | "md" | "lg";
   className?: string;
 }) {
-  const isSm = size === "sm";
+  const sizeClass =
+    size === "sm"
+      ? "w-8 h-8 max-md:w-9 max-md:h-9"
+      : size === "lg"
+        ? "w-10 h-10"
+        : "w-9 h-9 max-md:w-10 max-md:h-10";
+  const iconPx = size === "sm" ? 16 : 18;
+  const mobileToneClasses = active
+    ? ""
+    : mobileTone === "info"
+      ? "max-md:bg-blue-50/80 max-md:border-blue-200/80 max-md:text-blue-700"
+      : mobileTone === "accent"
+        ? "max-md:bg-accent/[0.08] max-md:border-accent/40 max-md:text-accent"
+        : "";
   return (
     <span
-      className={`${
-        isSm ? "w-8 h-8" : "w-9 h-9"
-      } inline-flex items-center justify-center shrink-0 transition-colors duration-200 ${
+      className={`${sizeClass} inline-flex items-center justify-center shrink-0 transition-colors duration-150 max-md:!rounded-[12px] ${
         active
           ? "bg-accent/[0.08] border border-accent/40 text-accent"
           : "bg-slate-50 border border-slate-200 text-slate-700"
-      } ${className}`}
-      style={{ borderRadius: isSm ? 10 : 12 }}
+      } ${mobileToneClasses} ${className}`}
+      style={{ borderRadius: size === "sm" ? 10 : 12 }}
       aria-hidden="true"
     >
-      <Icon size={isSm ? 16 : 18} strokeWidth={1.5} />
+      <Icon size={iconPx} strokeWidth={1.5} />
     </span>
   );
 }
@@ -375,11 +397,13 @@ export function Stat({
   prefix = "",
   suffix = "",
   label,
+  highlight = false,
 }: {
   value: number;
   prefix?: string;
   suffix?: string;
   label: string;
+  highlight?: boolean;
 }) {
   const shouldReduceMotion = useReducedMotion();
   const [display, setDisplay] = useState(value);
@@ -388,13 +412,8 @@ export function Stat({
   const hasAnimatedRef = useRef(false);
 
   useEffect(() => {
-    if (!inView || hasAnimatedRef.current) return;
+    if (!inView || hasAnimatedRef.current || shouldReduceMotion) return;
     hasAnimatedRef.current = true;
-    if (shouldReduceMotion) {
-      setDisplay(value);
-      return;
-    }
-    setDisplay(0);
     const controls = animate(0, value, {
       duration: 1.1,
       ease: MP_EASE,
@@ -403,26 +422,33 @@ export function Stat({
     return () => controls.stop();
   }, [inView, value, shouldReduceMotion]);
 
+  const renderedValue = shouldReduceMotion ? value : display;
+
   return (
     <div
       ref={ref}
-      className="flex flex-col items-start"
+      className={`mob-stat-cell flex flex-col items-start min-w-0 ${
+        highlight ? "max-md:bg-accent/[0.05]" : ""
+      }`}
       style={{ padding: "12px 12px" }}
     >
       <span
-        className="text-slate-900 font-semibold leading-none whitespace-nowrap"
+        className={`font-semibold leading-none whitespace-nowrap max-md:text-[19px] md:text-[22px] ${
+          highlight ? "text-slate-900 max-md:text-[#c25e08] max-md:font-bold" : "text-slate-900"
+        }`}
         style={{
-          fontSize: 22,
           fontVariantNumeric: "tabular-nums",
           letterSpacing: "-0.02em",
         }}
       >
         {prefix}
-        {display.toLocaleString("en-US")}
+        {renderedValue.toLocaleString("en-US")}
         {suffix}
       </span>
       <span
-        className="text-slate-500 font-normal"
+        className={`font-normal ${
+          highlight ? "text-slate-500 max-md:text-slate-700 max-md:font-medium" : "text-slate-500"
+        }`}
         style={{ fontSize: 14, lineHeight: 1.35, marginTop: 6 }}
       >
         {label}

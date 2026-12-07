@@ -283,7 +283,7 @@ for (const srv of SERVERS) {
             const hero = document.querySelector('section[aria-label="Hero showcase"]');
             const header = document.querySelector("header");
             const h1 = hero?.querySelector("h1");
-            const eyebrow = hero?.querySelector("span.uppercase");
+            const eyebrow = hero?.querySelector("[data-hero-eyebrow], span.uppercase");
             const subtext = hero?.querySelector("p");
             const ctas = Array.from(hero?.querySelectorAll("a") || []);
             const videos = Array.from(hero?.querySelectorAll("video") || []).map((v) => {

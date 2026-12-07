@@ -23,7 +23,7 @@ export default function CTABanner() {
       >
         <Card tone="dark" style={{ padding: "24px 20px" }}>
           <span
-            className="block uppercase font-semibold text-slate-400 text-center"
+            className="block md:uppercase max-md:normal-case max-md:!tracking-normal max-md:!text-[13px] font-semibold text-slate-400 text-center"
             style={{
               fontSize: 12,
               letterSpacing: "0.08em",
@@ -34,9 +34,8 @@ export default function CTABanner() {
             Technical Documentation
           </span>
           <h2
-            className="text-white font-semibold text-center"
+            className="text-white font-semibold text-center max-md:text-[26px] max-md:!leading-[1.15] md:text-[24px]"
             style={{
-              fontSize: 24,
               lineHeight: 1.2,
               letterSpacing: "-0.02em",
               margin: 0,
@@ -46,7 +45,7 @@ export default function CTABanner() {
             Download our capabilities & material datasheet
           </h2>
           <p
-            className="text-slate-300 font-normal text-center mx-auto"
+            className="text-slate-300 font-normal text-center mx-auto max-md:!leading-[1.5]"
             style={{
               fontSize: 16,
               lineHeight: 1.55,
@@ -56,11 +55,16 @@ export default function CTABanner() {
           >
             Review alloy grades, casting tolerances, and CNC capacity across 8 industrial sectors.
           </p>
-          <div className="flex flex-col items-center" style={{ gap: 6 }}>
+          <div className="flex flex-col items-center max-md:gap-3 md:gap-[6px]">
             <Button variant="primary" href="/contact?topic=datasheet" fullWidth>
               Request Datasheet
             </Button>
-            <Button variant="ghost" tone="dark" href="/product-gallery">
+            <Button
+              variant="ghost"
+              tone="dark"
+              href="/product-gallery"
+              className="max-md:w-full max-md:border max-md:border-white/25 max-md:bg-white/[0.04] max-md:text-white"
+            >
               Product Gallery
             </Button>
           </div>

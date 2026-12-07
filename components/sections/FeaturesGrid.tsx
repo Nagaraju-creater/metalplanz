@@ -1,6 +1,6 @@
 "use client";
-import { useState, useEffect, useRef } from "react";
-import { motion, useInView, animate, useReducedMotion } from "framer-motion";
+import { useState } from "react";
+import { motion, useReducedMotion } from "framer-motion";
 import { ShieldCheck, Cpu, Zap, Earth, Headphones, Recycle } from "lucide-react";
 import {
   Card,
@@ -25,54 +25,14 @@ const MOBILE_FEATURE_SUMMARIES: Record<string, string> = {
   "24/7 Support": "Dedicated engineering desk.",
 };
 
-const advantageMetrics = [
-  { value: 100, suffix: "%", label: "Inspection" },
-  { value: 200, suffix: "+", label: "Yrs Expertise" },
-  { value: 14, suffix: "d", label: "Global Ship" },
-];
-
-function AdvantageStat({
-  value,
-  suffix,
-  label,
-}: {
-  value: number;
-  suffix: string;
-  label: string;
-}) {
-  const shouldReduceMotion = useReducedMotion();
-  const [display, setDisplay] = useState(shouldReduceMotion ? value : 0);
-  const ref = useRef<HTMLDivElement>(null);
-  const inView = useInView(ref, { once: true, margin: "-10% 0px" });
-
-  useEffect(() => {
-    if (!inView) return;
-    if (shouldReduceMotion) {
-      setDisplay(value);
-      return;
-    }
-    const controls = animate(0, value, {
-      duration: 1.2,
-      ease: [0.22, 1, 0.36, 1],
-      onUpdate: (v) => setDisplay(Math.floor(v)),
-    });
-    return () => controls.stop();
-  }, [inView, value, shouldReduceMotion]);
-
-  return (
-    <div
-      ref={ref}
-      className="bg-white rounded-2xl border border-slate-200 text-center"
-      style={{ padding: "12px 8px" }}
-    >
-      <div className="text-xl font-black text-slate-900 leading-none">
-        {display}
-        {suffix}
-      </div>
-      <div className="text-[14px] font-semibold text-slate-600 mt-1">{label}</div>
-    </div>
-  );
-}
+const COMPACT_FEATURE_SUMMARIES: Record<string, string> = {
+  "Quality Assurance": "ISO 9001 batch control.",
+  "Advanced Tech": "5-axis CNC & foundries.",
+  "Expert Engineering": "In-house DFM engineering.",
+  "Global Logistics": "Air & sea global freight.",
+  Sustainability: "Closed-loop alloy reuse.",
+  "24/7 Support": "Dedicated support desk.",
+};
 
 const features = [
   {
@@ -124,7 +84,7 @@ export default function FeaturesGrid() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section className="bg-slate-50">
+    <section id="advantage" className="bg-slate-50">
       {/* Mobile-only Compact 2-Col Advantage Grid + Hairline Stat Strip (<1024px) */}
       <div
         className="lg:hidden"
@@ -139,13 +99,14 @@ export default function FeaturesGrid() {
       >
         <SectionHeader
           eyebrow="Why Partner With Us"
+          hideEyebrowMobile
           title="The Metalplanz Advantage"
           lead="Engineering excellence and reliability tailored to your enterprise."
         />
 
         {/* Hairline-Divided Metric Strip */}
         <div
-          className="grid grid-cols-3 border border-slate-200 bg-white divide-x divide-slate-200"
+          className="grid grid-cols-3 border border-slate-200 bg-white divide-x divide-slate-200 max-md:overflow-hidden"
           style={{ borderRadius: 16, marginBottom: 20 }}
         >
           {MOBILE_ADVANTAGE_STATS.map((m) => (
@@ -155,6 +116,7 @@ export default function FeaturesGrid() {
               prefix={m.prefix}
               suffix={m.suffix}
               label={m.label}
+              highlight={m.prefix === "<"}
             />
           ))}
         </div>
@@ -174,18 +136,19 @@ export default function FeaturesGrid() {
               className="h-full"
             >
               <Card
-                className="h-full flex flex-col justify-between"
-                style={{ padding: 14 }}
+                className="mob-feature-card h-full flex flex-col max-md:justify-start md:justify-between"
               >
                 <div style={{ marginBottom: 12 }}>
-                  <IconTile icon={feature.icon} />
+                  <IconTile
+                    icon={feature.icon}
+                    mobileTone="info"
+                    className="max-md:!w-10 max-md:!h-10"
+                  />
                 </div>
                 <div>
                   <h3
-                    className="text-slate-900 font-semibold"
+                    className="text-slate-900 font-semibold max-md:text-[15.5px] max-md:tracking-[-0.02em] max-md:leading-[1.25] md:text-[15px] md:leading-[1.3]"
                     style={{
-                      fontSize: 15,
-                      lineHeight: 1.3,
                       margin: 0,
                       marginBottom: 4,
                     }}
@@ -193,10 +156,15 @@ export default function FeaturesGrid() {
                     {feature.title}
                   </h3>
                   <p
-                    className="text-slate-500 font-normal"
-                    style={{ fontSize: 14, lineHeight: 1.4, margin: 0 }}
+                    className="text-slate-500 font-normal max-md:text-[15px] max-md:leading-[1.45] md:text-[14px] md:leading-[1.4]"
+                    style={{ margin: 0 }}
                   >
-                    {MOBILE_FEATURE_SUMMARIES[feature.title] || feature.description}
+                    <span className="md:hidden">
+                      {COMPACT_FEATURE_SUMMARIES[feature.title] || feature.description}
+                    </span>
+                    <span className="hidden md:inline">
+                      {MOBILE_FEATURE_SUMMARIES[feature.title] || feature.description}
+                    </span>
                   </p>
                 </div>
               </Card>
