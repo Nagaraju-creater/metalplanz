@@ -40,4 +40,12 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-diagnosis/
+/test-results/
+diagnosis/audit-before/
+diagnosis/audit-after/
+diagnosis/frames/
+diagnosis/runs/
+diagnosis/hero-probe*
+diagnosis/playwright.probe.config.cjs
+diagnosis/run-probe-matrix.mjs
+diagnosis/REPORT.md

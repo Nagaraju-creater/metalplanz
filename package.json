@@ -8,7 +8,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "node scripts/check-offices.mjs && eslint",
-    "test:hero": "node diagnosis/run-probe-matrix.mjs verify"
+    "test:hero": "node diagnosis/run-audit.mjs verify"
   },
   "dependencies": {
     "@headlessui/react": "^2.2.9",

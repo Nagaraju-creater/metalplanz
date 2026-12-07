@@ -380,17 +380,17 @@ body {
   }
 }
 
-/* Hero single-layer directional scrim: left-weighted on desktop, bottom-weighted on mobile */
+/* Hero single-layer directional scrim: left-weighted on desktop (AA contrast behind copy), bottom-weighted on mobile */
 .hero-scrim {
   background-image:
-    linear-gradient(180deg, rgba(10, 14, 26, 0.45) 0px, rgba(10, 14, 26, 0) 88px),
-    linear-gradient(90deg, rgba(10, 14, 26, 0.86) 0%, rgba(10, 14, 26, 0.56) 36%, rgba(10, 14, 26, 0.14) 56%, rgba(10, 14, 26, 0) 75%);
+    linear-gradient(180deg, rgba(10, 14, 26, 0.55) 0px, rgba(10, 14, 26, 0) 88px),
+    linear-gradient(90deg, rgba(10, 14, 26, 0.90) 0%, rgba(10, 14, 26, 0.84) 38%, rgba(10, 14, 26, 0.72) 56%, rgba(10, 14, 26, 0.28) 68%, rgba(10, 14, 26, 0) 80%);
 }
 
 @media (max-width: 1023px) {
   .hero-scrim {
     background-image:
-      linear-gradient(180deg, rgba(10, 14, 26, 0.42) 0px, rgba(10, 14, 26, 0) 84px, rgba(10, 14, 26, 0.14) 48%, rgba(10, 14, 26, 0.86) 78%, rgba(10, 14, 26, 0.94) 100%);
+      linear-gradient(180deg, rgba(10, 14, 26, 0.45) 0px, rgba(10, 14, 26, 0) 96px, rgba(10, 14, 26, 0.35) 28%, rgba(10, 14, 26, 0.72) 38%, rgba(10, 14, 26, 0.86) 46%, rgba(10, 14, 26, 0.93) 62%, rgba(10, 14, 26, 0.96) 100%);
   }
 }
 
@@ -403,10 +403,10 @@ body {
   -webkit-appearance: none;
 }
 
-/* SSR-visible initial slide GPU animations (text stays opacity 1 in HTML for instant LCP) */
+/* SSR-visible initial slide GPU transform-only animations (text always opacity 1, never clipped out of view) */
 @keyframes heroLineDraw {
   from {
-    transform: scaleX(0);
+    transform: scaleX(0.35);
   }
   to {
     transform: scaleX(1);
@@ -415,7 +415,7 @@ body {
 
 @keyframes heroMaskUp {
   from {
-    transform: translate3d(0, 100%, 0);
+    transform: translate3d(0, 10px, 0);
   }
   to {
     transform: translate3d(0, 0, 0);
@@ -424,7 +424,7 @@ body {
 
 @keyframes heroSlideUp {
   from {
-    transform: translate3d(0, 12px, 0);
+    transform: translate3d(0, 8px, 0);
   }
   to {
     transform: translate3d(0, 0, 0);
@@ -433,7 +433,7 @@ body {
 
 @keyframes heroUnderlineSweep {
   from {
-    transform: scaleX(0);
+    transform: scaleX(0.25);
   }
   to {
     transform: scaleX(1);

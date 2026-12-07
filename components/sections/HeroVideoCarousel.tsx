@@ -10,72 +10,14 @@ import {
 } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 import { ArrowRight, Pause, Play } from "lucide-react";
+import { heroSlides, type HeroSlide } from "@/data/heroSlides";
 
 const useIsomorphicLayoutEffect =
   typeof window !== "undefined" ? useLayoutEffect : useEffect;
 
-export interface HeroVideoSlide {
-  id: string;
-  video: string;
-  webmSrc?: string;
-  poster: string;
-  label: string;
-  headlineLines: readonly string[];
-  headline: string;
-  accentPhrase?: string;
-  subtext: string;
-}
-
-const HERO_VIDEO_SLIDES: readonly HeroVideoSlide[] = [
-  {
-    id: "process",
-    video: "/hero/hero-1-process.mp4",
-    poster: "/videos/hero-1-process-poster.webp",
-    label: "End-to-End Manufacturing",
-    headlineLines: ["From Molten Metal to", "Finished Precision."],
-    headline: "From Molten Metal to Finished Precision.",
-    accentPhrase: "Finished Precision.",
-    subtext:
-      "Casting, forging and CNC machining under one roof, delivering components built to exact specification.",
-  },
-  {
-    id: "forging",
-    video: "/hero/hero-2-forging.mp4",
-    poster: "/videos/hero-2-forging-poster.webp",
-    label: "Forging",
-    headlineLines: ["Strength Forged Into", "Every Part."],
-    headline: "Strength Forged Into Every Part.",
-    accentPhrase: "Every Part.",
-    subtext:
-      "Controlled heat and hydraulic force produce dense, durable components for demanding applications.",
-  },
-  {
-    id: "machining",
-    video: "/hero/hero-3-machining.mp4",
-    poster: "/videos/hero-3-machining-poster.webp",
-    label: "CNC Machining & Automation",
-    headlineLines: ["Tolerances You", "Can Trust."],
-    headline: "Tolerances You Can Trust.",
-    accentPhrase: "Can Trust.",
-    subtext:
-      "High-precision CNC machining with robotic handling for consistent quality, batch after batch.",
-  },
-  {
-    id: "analysis",
-    video: "/hero/hero-4-analysis.mp4",
-    poster: "/videos/hero-4-analysis-poster.webp",
-    label: "Engineering & Analysis",
-    headlineLines: ["Engineered.", "Analyzed. Verified."],
-    headline: "Engineered. Analyzed. Verified.",
-    accentPhrase: "Verified.",
-    subtext:
-      "From CAD and stress simulation to inspection, every design is validated before and after it is made.",
-  },
-];
-
-const CROSSFADE_MS = 600;
+const EXIT_TRANSITION_MS = 200;
 const MIN_DWELL_MS = 6000;
 const DEFAULT_DURATION_MS = 10000;
 const STALL_GRACE_MS = 800;
@@ -85,6 +27,28 @@ const EASE_CURVE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 interface NetworkInformationLike {
   saveData?: boolean;
   effectiveType?: string;
+}
+
+const emptySubscribe = () => () => {};
+
+function subscribeReducedMotion(cb: () => void) {
+  if (typeof window === "undefined") return () => {};
+  const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+  mq.addEventListener("change", cb);
+  return () => mq.removeEventListener("change", cb);
+}
+
+function getReducedMotionSnapshot(): boolean {
+  if (typeof window === "undefined") return false;
+  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+function getSlowConnectionSnapshot(): boolean {
+  if (typeof navigator === "undefined") return false;
+  const nav = navigator as Navigator & { connection?: NetworkInformationLike };
+  const saveData = Boolean(nav.connection?.saveData);
+  const effectiveType = nav.connection?.effectiveType;
+  return saveData || effectiveType === "slow-2g" || effectiveType === "2g";
 }
 
 function renderHeadlineLineWithAccent(
@@ -113,9 +77,9 @@ function renderHeadlineLineWithAccent(
         ) : (
           <motion.span
             aria-hidden="true"
-            initial={{ scaleX: 0 }}
+            initial={{ scaleX: 0.25 }}
             animate={{ scaleX: 1 }}
-            transition={{ duration: 0.55, delay: 0.92, ease: EASE_CURVE }}
+            transition={{ duration: 0.45, delay: 0.25, ease: EASE_CURVE }}
             className="absolute left-0 right-0 -bottom-1 block rounded-full"
             style={{
               height: "3px",
@@ -128,28 +92,6 @@ function renderHeadlineLineWithAccent(
       {after}
     </>
   );
-}
-
-const emptySubscribe = () => () => {};
-
-function subscribeReducedMotion(cb: () => void) {
-  if (typeof window === "undefined") return () => {};
-  const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
-  mq.addEventListener("change", cb);
-  return () => mq.removeEventListener("change", cb);
-}
-
-function getReducedMotionSnapshot(): boolean {
-  if (typeof window === "undefined") return false;
-  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-}
-
-function getSlowConnectionSnapshot(): boolean {
-  if (typeof navigator === "undefined") return false;
-  const nav = navigator as Navigator & { connection?: NetworkInformationLike };
-  const saveData = Boolean(nav.connection?.saveData);
-  const effectiveType = nav.connection?.effectiveType;
-  return saveData || effectiveType === "slow-2g" || effectiveType === "2g";
 }
 
 export default function HeroVideoCarousel() {
@@ -168,9 +110,10 @@ export default function HeroVideoCarousel() {
     getSlowConnectionSnapshot,
     () => false
   );
+
   const [current, setCurrent] = useState(0);
   const [transitionCount, setTransitionCount] = useState(0);
-  const [fadingOutIdx, setFadingOutIdx] = useState<number | null>(null);
+  const [isExitingText, setIsExitingText] = useState(false);
   const [playingMap, setPlayingMap] = useState<Record<number, boolean>>({});
   const [stalledMap, setStalledMap] = useState<Record<number, boolean>>({});
   const [playRejectedMap, setPlayRejectedMap] = useState<Record<number, boolean>>({});
@@ -183,14 +126,16 @@ export default function HeroVideoCarousel() {
 
   const sectionRef = useRef<HTMLElement>(null);
   const videoRefs = useRef<Record<number, HTMLVideoElement | null>>({});
-  const crossfadeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const exitTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const stallTimersRef = useRef<Record<number, ReturnType<typeof setTimeout> | null>>({});
   const posterHideTimersRef = useRef<Record<number, ReturnType<typeof setTimeout> | null>>({});
   const touchStartXRef = useRef<number | null>(null);
   const dwellElapsedMsRef = useRef(0);
   const lastDwellTickRef = useRef<number | null>(null);
 
-  const staticPosterOnly = !hasHydrated || prefersReducedMotion || isSlowConnection;
+  const activeIdx = prefersReducedMotion || isSlowConnection ? 0 : current;
+  const activeSlide: HeroSlide = heroSlides[activeIdx];
+  const staticPosterOnly = prefersReducedMotion || isSlowConnection;
   const shouldPlay =
     hasHydrated &&
     !prefersReducedMotion &&
@@ -199,12 +144,16 @@ export default function HeroVideoCarousel() {
     isTabVisible &&
     isInView;
 
-  const isCurrentBuffering = Boolean(stalledMap[current]);
-  const isCurrentPlayRejected = Boolean(playRejectedMap[current]);
+  const isCurrentBuffering = Boolean(stalledMap[activeIdx]);
+  const isCurrentPlayRejected = Boolean(playRejectedMap[activeIdx]);
   const isCurrentVideoActive =
-    Boolean(playingMap[current]) && !isCurrentBuffering && !isCurrentPlayRejected;
+    Boolean(playingMap[activeIdx]) && !isCurrentBuffering && !isCurrentPlayRejected;
   const isTimerPaused =
-    !shouldPlay || !isCurrentVideoActive || isCurrentBuffering || isCurrentPlayRejected;
+    !shouldPlay ||
+    !isCurrentVideoActive ||
+    isCurrentBuffering ||
+    isCurrentPlayRejected ||
+    isExitingText;
   const isActivePosterVisible = staticPosterOnly || !isCurrentVideoActive;
 
   // Pause video playback when hero scrolls offscreen
@@ -287,41 +236,58 @@ export default function HeroVideoCarousel() {
     (nextIdx: number) => {
       if (staticPosterOnly) return;
       const normalized =
-        ((nextIdx % HERO_VIDEO_SLIDES.length) + HERO_VIDEO_SLIDES.length) %
-        HERO_VIDEO_SLIDES.length;
-      if (normalized === current) return;
+        ((nextIdx % heroSlides.length) + heroSlides.length) % heroSlides.length;
 
-      clearStallTimer(current);
-      clearPosterHideTimer(normalized);
-      if (crossfadeTimerRef.current) clearTimeout(crossfadeTimerRef.current);
-
-      dwellElapsedMsRef.current = 0;
-      lastDwellTickRef.current = null;
-      setFadingOutIdx(current);
-      setCurrent(normalized);
-      setTransitionCount((c) => c + 1);
-      setPlayingMap((prev) => ({ ...prev, [normalized]: false }));
-      setStalledMap((prev) => ({ ...prev, [normalized]: false }));
-      setPlayRejectedMap((prev) => ({ ...prev, [normalized]: false }));
-      setPosterHiddenMap((prev) => ({ ...prev, [normalized]: false }));
-
-      const targetEl = videoRefs.current[normalized];
-      if (targetEl) {
-        targetEl.currentTime = 0;
+      if (exitTimerRef.current) {
+        clearTimeout(exitTimerRef.current);
+        exitTimerRef.current = null;
       }
 
-      crossfadeTimerRef.current = setTimeout(() => {
-        setFadingOutIdx(null);
-      }, CROSSFADE_MS + 50);
+      if (normalized === current) {
+        setIsExitingText(false);
+        return;
+      }
+
+      const commitSlideChange = () => {
+        clearStallTimer(current);
+        clearPosterHideTimer(normalized);
+        dwellElapsedMsRef.current = 0;
+        lastDwellTickRef.current = null;
+
+        setIsExitingText(false);
+        setCurrent(normalized);
+        setTransitionCount((c) => c + 1);
+        setPlayingMap((prev) => ({ ...prev, [normalized]: false }));
+        setStalledMap((prev) => ({ ...prev, [normalized]: false }));
+        setPlayRejectedMap((prev) => ({ ...prev, [normalized]: false }));
+        setPosterHiddenMap((prev) => ({ ...prev, [normalized]: false }));
+
+        const targetEl = videoRefs.current[normalized];
+        if (targetEl && targetEl.readyState > 0 && targetEl.currentTime > 0) {
+          targetEl.currentTime = 0;
+        }
+      };
+
+      if (prefersReducedMotion) {
+        commitSlideChange();
+        return;
+      }
+
+      // Exit text for 200ms while current slide remains intact, then switch slide index atomically
+      setIsExitingText(true);
+      exitTimerRef.current = setTimeout(() => {
+        exitTimerRef.current = null;
+        commitSlideChange();
+      }, EXIT_TRANSITION_MS);
     },
-    [clearPosterHideTimer, clearStallTimer, current, staticPosterOnly]
+    [clearPosterHideTimer, clearStallTimer, current, prefersReducedMotion, staticPosterOnly]
   );
 
   useEffect(() => {
     const stallTimers = stallTimersRef.current;
     const posterHideTimers = posterHideTimersRef.current;
     return () => {
-      if (crossfadeTimerRef.current) clearTimeout(crossfadeTimerRef.current);
+      if (exitTimerRef.current) clearTimeout(exitTimerRef.current);
       Object.values(stallTimers).forEach((t) => {
         if (t) clearTimeout(t);
       });
@@ -331,17 +297,16 @@ export default function HeroVideoCarousel() {
     };
   }, []);
 
-  // Release network & decoder resources for inactive videos; drive active play/pause
+  // Synchronize muted/playsInline via ref, pause/release inactive videos, and start active playback
   useIsomorphicLayoutEffect(() => {
     if (staticPosterOnly) return;
 
-    const activeSet = new Set<number>([current]);
-    if (fadingOutIdx !== null) activeSet.add(fadingOutIdx);
+    const preloadSet = new Set<number>([activeIdx]);
     if (hasFirstPlayed && !isCurrentBuffering) {
-      activeSet.add((current + 1) % HERO_VIDEO_SLIDES.length);
+      preloadSet.add((activeIdx + 1) % heroSlides.length);
     }
 
-    HERO_VIDEO_SLIDES.forEach((_, idx) => {
+    heroSlides.forEach((_, idx) => {
       const el = videoRefs.current[idx];
       if (!el) return;
 
@@ -349,21 +314,13 @@ export default function HeroVideoCarousel() {
       el.defaultMuted = true;
       el.playsInline = true;
 
-      if (!activeSet.has(idx)) {
+      if (!preloadSet.has(idx)) {
         el.pause();
-        if (el.getAttribute("src") || el.querySelector("source")) {
-          el.removeAttribute("src");
-          el.load();
-        }
         return;
       }
 
-      if (idx === current && shouldPlay) {
+      if (idx === activeIdx && shouldPlay) {
         if (el.ended) el.currentTime = 0;
-        // Reconcile state immediately if browser already began playback before effect ran
-        if (!el.paused && el.readyState >= 2 && el.currentTime > 0) {
-          markSlidePlaying(idx);
-        }
         const p = el.play();
         if (p && typeof p.catch === "function") {
           p.catch((err: unknown) => {
@@ -375,23 +332,21 @@ export default function HeroVideoCarousel() {
         }
       } else {
         el.pause();
-        if (idx !== current && idx !== fadingOutIdx) {
+        if (idx !== activeIdx) {
           el.currentTime = 0;
         }
       }
     });
   }, [
-    current,
-    fadingOutIdx,
+    activeIdx,
     hasFirstPlayed,
     isCurrentBuffering,
     shouldPlay,
     staticPosterOnly,
-    markSlidePlaying,
     clearPosterHideTimer,
   ]);
 
-  // Accumulate active playing dwell time; pauses cleanly during stalls, hidden tab, offscreen, or pause
+  // Dwell timer: never advances before max(video duration, 6s), pauses during stalls/pause/hidden
   useEffect(() => {
     if (isTimerPaused || staticPosterOnly) {
       lastDwellTickRef.current = null;
@@ -403,12 +358,12 @@ export default function HeroVideoCarousel() {
       const now = performance.now();
       const prevTick = lastDwellTickRef.current ?? now;
       lastDwellTickRef.current = now;
-      const activeEl = videoRefs.current[current];
+      const activeEl = videoRefs.current[activeIdx];
       if (!activeEl || activeEl.paused || activeEl.readyState < 2) {
         return;
       }
       dwellElapsedMsRef.current += now - prevTick;
-      const durSec = durationMap[current];
+      const durSec = durationMap[activeIdx];
       const dwellTargetMs = Math.max(
         durSec && Number.isFinite(durSec) && durSec > 0
           ? durSec * 1000
@@ -416,12 +371,12 @@ export default function HeroVideoCarousel() {
         MIN_DWELL_MS
       );
       if (dwellElapsedMsRef.current >= dwellTargetMs) {
-        goToSlide(current + 1);
+        goToSlide(activeIdx + 1);
       }
     }, 200);
 
     return () => clearInterval(interval);
-  }, [current, durationMap, goToSlide, isTimerPaused, staticPosterOnly]);
+  }, [activeIdx, durationMap, goToSlide, isTimerPaused, staticPosterOnly]);
 
   const handleKeyDown = (e: React.KeyboardEvent<HTMLElement>) => {
     if (staticPosterOnly) return;
@@ -449,13 +404,8 @@ export default function HeroVideoCarousel() {
     }
   };
 
-  const nextIndex = (current + 1) % HERO_VIDEO_SLIDES.length;
-  const activeSlide = staticPosterOnly
-    ? HERO_VIDEO_SLIDES[0]
-    : HERO_VIDEO_SLIDES[current];
-
-  const visibleVideoIndices = new Set<number>([current]);
-  if (fadingOutIdx !== null) visibleVideoIndices.add(fadingOutIdx);
+  const nextIndex = (activeIdx + 1) % heroSlides.length;
+  const visibleVideoIndices = new Set<number>([activeIdx]);
   if (hasFirstPlayed && !isCurrentBuffering) visibleVideoIndices.add(nextIndex);
 
   const isInitialSsrPass = transitionCount === 0;
@@ -484,30 +434,26 @@ export default function HeroVideoCarousel() {
       <div className="absolute inset-0 z-0 pointer-events-none">
         {staticPosterOnly ? (
           <Image
-            src={HERO_VIDEO_SLIDES[0].poster}
-            alt={HERO_VIDEO_SLIDES[0].headline}
+            src={heroSlides[0].poster}
+            alt={heroSlides[0].headline}
             fill
             priority
             sizes="100vw"
             style={{
               objectFit: "cover",
-              objectPosition: "center",
+              objectPosition: heroSlides[0].objectPosition,
               filter: "brightness(1.1) contrast(1.05) saturate(1.05)",
             }}
           />
         ) : (
-          HERO_VIDEO_SLIDES.map((slide, idx) => {
+          heroSlides.map((slide, idx) => {
             if (!visibleVideoIndices.has(idx)) return null;
-            const isActive = idx === current;
-            const isFadingOut = idx === fadingOutIdx;
-            const zIndex = isActive ? 2 : isFadingOut ? 1 : 0;
+            const isActive = idx === activeIdx;
             const showPosterOverlay =
               !playingMap[idx] ||
               Boolean(stalledMap[idx]) ||
               Boolean(playRejectedMap[idx]);
             const keepPosterMounted = showPosterOverlay || !posterHiddenMap[idx];
-            const slideDur = durationMap[idx];
-            const needsLoop = Boolean(slideDur && slideDur * 1000 < MIN_DWELL_MS);
 
             return (
               <div
@@ -515,9 +461,9 @@ export default function HeroVideoCarousel() {
                 style={{
                   position: "absolute",
                   inset: 0,
-                  zIndex,
+                  zIndex: isActive ? 2 : 0,
                   opacity: isActive ? 1 : 0,
-                  transition: `opacity ${CROSSFADE_MS}ms cubic-bezier(0.22, 1, 0.36, 1)`,
+                  pointerEvents: "none",
                 }}
               >
                 <video
@@ -525,7 +471,7 @@ export default function HeroVideoCarousel() {
                     videoRefs.current[idx] = node;
                   }}
                   poster={slide.poster}
-                  loop={needsLoop}
+                  loop
                   muted
                   playsInline
                   preload={isActive ? "auto" : "metadata"}
@@ -543,7 +489,7 @@ export default function HeroVideoCarousel() {
                     }
                   }}
                   onCanPlay={(e) => {
-                    if (idx === current && shouldPlay && e.currentTarget.paused) {
+                    if (idx === activeIdx && shouldPlay && e.currentTarget.paused) {
                       const p = e.currentTarget.play();
                       if (p && typeof p.catch === "function") {
                         p.catch((err: unknown) => {
@@ -561,48 +507,39 @@ export default function HeroVideoCarousel() {
                     markSlidePlaying(idx);
                   }}
                   onTimeUpdate={(e) => {
+                    const v = e.currentTarget;
                     if (
-                      idx === current &&
-                      shouldPlay &&
-                      !e.currentTarget.paused &&
-                      e.currentTarget.currentTime > 0 &&
-                      (!playingMap[idx] || stalledMap[idx])
+                      idx === activeIdx &&
+                      !v.paused &&
+                      v.readyState >= 2 &&
+                      v.currentTime > 0.05 &&
+                      (stalledMap[idx] || !playingMap[idx])
                     ) {
                       markSlidePlaying(idx);
                     }
                   }}
                   onWaiting={() => {
-                    if (idx === current && shouldPlay) {
+                    if (idx === activeIdx && shouldPlay) {
                       scheduleStallFallback(idx);
                     }
                   }}
                   onStalled={() => {
-                    if (idx === current && shouldPlay) {
+                    if (idx === activeIdx && shouldPlay) {
                       scheduleStallFallback(idx);
                     }
                   }}
                   onError={() => {
-                    if (idx === current) {
+                    if (idx === activeIdx) {
                       clearStallTimer(idx);
                       clearPosterHideTimer(idx);
                       setPosterHiddenMap((prev) => ({ ...prev, [idx]: false }));
                       setStalledMap((prev) => ({ ...prev, [idx]: true }));
                     }
                   }}
-                  onEnded={() => {
-                    if (idx === current && shouldPlay && !needsLoop) {
-                      const durMs = slideDur ? slideDur * 1000 : DEFAULT_DURATION_MS;
-                      if (
-                        dwellElapsedMsRef.current >= Math.min(MIN_DWELL_MS, durMs) - 300 ||
-                        durMs >= MIN_DWELL_MS
-                      ) {
-                        goToSlide((idx + 1) % HERO_VIDEO_SLIDES.length);
-                      }
-                    }
-                  }}
                   className="hero-video absolute inset-0 w-full h-full object-cover"
                   style={{
                     zIndex: 1,
+                    objectPosition: slide.objectPosition,
                     filter: "brightness(1.1) contrast(1.05) saturate(1.05)",
                     opacity: 1,
                   }}
@@ -612,7 +549,7 @@ export default function HeroVideoCarousel() {
                   )}
                   <source src={slide.video} type="video/mp4" />
                 </video>
-                {/* Exact frame-0 poster above video until playback starts; 300ms fade-out then removed */}
+                {/* Exact frame-0 poster above video until `playing` fires; 300ms fade-out then removed */}
                 {keepPosterMounted && (
                   <div
                     className="absolute inset-0"
@@ -631,7 +568,7 @@ export default function HeroVideoCarousel() {
                       sizes="100vw"
                       style={{
                         objectFit: "cover",
-                        objectPosition: "center",
+                        objectPosition: slide.objectPosition,
                         filter: "brightness(1.1) contrast(1.05) saturate(1.05)",
                       }}
                     />
@@ -661,15 +598,21 @@ export default function HeroVideoCarousel() {
         }}
       />
 
-      {/* Foreground Copy & Actions */}
+      {/* Foreground Copy, Actions & Slide Indicator */}
       <div
         className="relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24 lg:!pr-12"
         style={{
           paddingTop: "80px",
-          paddingBottom: "max(36px, env(safe-area-inset-bottom))",
+          paddingBottom: "max(32px, env(safe-area-inset-bottom))",
         }}
       >
-        <div className="w-full max-w-[720px] lg:pt-8">
+        <div
+          className="w-full max-w-[780px] lg:pt-8"
+          style={{
+            transform: isExitingText ? "translate3d(0, -6px, 0)" : "translate3d(0, 0, 0)",
+            transition: `transform ${EXIT_TRANSITION_MS}ms cubic-bezier(0.22, 1, 0.36, 1)`,
+          }}
+        >
           {isInitialSsrPass ? (
             <div key="ssr-initial">
               {/* Eyebrow */}
@@ -689,23 +632,23 @@ export default function HeroVideoCarousel() {
                   }}
                 />
                 <span
-                  className="uppercase font-mono font-bold text-[#ff9f47]"
+                  className="uppercase font-mono font-bold text-[#ffb36b]"
                   style={{
                     fontSize: "13px",
                     letterSpacing: "0.14em",
                     lineHeight: 1.2,
                   }}
                 >
-                  {activeSlide.label}
+                  {activeSlide.eyebrow}
                 </span>
               </div>
 
-              {/* SSR-visible Selectable Headline with Line Masks */}
+              {/* SSR-visible Selectable Headline (always opacity 1, transform only) */}
               <h1
                 aria-label={activeSlide.headline}
                 className="text-white"
                 style={{
-                  fontSize: "clamp(2rem, 5.2vw, 4.35rem)",
+                  fontSize: "clamp(1.95rem, 4.8vw, 4.1rem)",
                   lineHeight: 1.08,
                   fontWeight: 900,
                   letterSpacing: "-0.02em",
@@ -717,24 +660,22 @@ export default function HeroVideoCarousel() {
                   <span
                     key={line}
                     aria-hidden="true"
-                    className="block overflow-hidden"
+                    className={`block ${cssLineClass(idx)}`}
                     style={{ paddingBottom: "4px" }}
                   >
-                    <span className={`block ${cssLineClass(idx)}`}>
-                      {renderHeadlineLineWithAccent(
-                        line,
-                        activeSlide.accentPhrase,
-                        true
-                      )}
-                      {idx < activeSlide.headlineLines.length - 1 ? " " : ""}
-                    </span>
+                    {renderHeadlineLineWithAccent(
+                      line,
+                      activeSlide.accentPhrase,
+                      true
+                    )}
+                    {idx < activeSlide.headlineLines.length - 1 ? " " : ""}
                   </span>
                 ))}
               </h1>
 
               {/* Supporting Copy */}
               <p
-                className="hero-ssr-subtext text-slate-100/90 font-normal"
+                className="hero-ssr-subtext text-slate-100/95 font-normal"
                 style={{
                   fontSize: "clamp(15px, 1.5vw, 17px)",
                   lineHeight: 1.65,
@@ -743,7 +684,7 @@ export default function HeroVideoCarousel() {
                   textShadow: "0 1px 10px rgba(10, 14, 26, 0.4)",
                 }}
               >
-                {activeSlide.subtext}
+                {activeSlide.support}
               </p>
 
               {/* Buttons: 1 Primary + 1 Outline */}
@@ -753,7 +694,7 @@ export default function HeroVideoCarousel() {
               >
                 <div className="hero-ssr-btn-0">
                   <Link
-                    href="/solutions"
+                    href={activeSlide.primaryCta.href}
                     className="w-full sm:w-auto inline-flex items-center justify-center rounded-full font-bold text-white transition-transform duration-200 active:scale-[0.98] [@media(hover:hover)]:hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
                     style={{
                       minHeight: "48px",
@@ -766,14 +707,14 @@ export default function HeroVideoCarousel() {
                       textDecoration: "none",
                     }}
                   >
-                    <span>Explore Our Solutions</span>
+                    <span>{activeSlide.primaryCta.label}</span>
                     <ArrowRight size={16} aria-hidden="true" />
                   </Link>
                 </div>
 
                 <div className="hero-ssr-btn-1">
                   <Link
-                    href="/process"
+                    href={activeSlide.secondaryCta.href}
                     className="w-full sm:w-auto inline-flex items-center justify-center rounded-full font-semibold text-white/95 border border-white/30 bg-white/[0.08] backdrop-blur-md transition-colors duration-200 active:scale-[0.98] [@media(hover:hover)]:hover:bg-white/15 [@media(hover:hover)]:hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
                     style={{
                       minHeight: "48px",
@@ -782,190 +723,204 @@ export default function HeroVideoCarousel() {
                       textDecoration: "none",
                     }}
                   >
-                    Watch the process
+                    {activeSlide.secondaryCta.label}
                   </Link>
                 </div>
               </div>
             </div>
           ) : (
-            <AnimatePresence mode="wait">
-              <motion.div
-                key={`${activeSlide.id}-${transitionCount}`}
-                exit={
-                  prefersReducedMotion
-                    ? { opacity: 0, transition: { duration: 0.1 } }
-                    : { opacity: 0, transition: { duration: 0.2, ease: EASE_CURVE } }
-                }
+            <div key={`${activeSlide.id}-${transitionCount}`}>
+              {/* Eyebrow: transform-only (no opacity: 0) */}
+              <div
+                className="flex items-center"
+                style={{ gap: "10px", marginBottom: "14px" }}
               >
-                {/* Eyebrow: line draws left-to-right (500ms) -> label fades in */}
-                <div
-                  className="flex items-center"
-                  style={{ gap: "10px", marginBottom: "14px" }}
-                >
-                  <motion.span
-                    aria-hidden="true"
-                    initial={prefersReducedMotion ? false : { scaleX: 0 }}
-                    animate={{ scaleX: 1 }}
-                    transition={{
-                      duration: prefersReducedMotion ? 0 : 0.5,
-                      ease: EASE_CURVE,
-                    }}
-                    style={{
-                      width: "28px",
-                      height: "2px",
-                      background: "#e8720a",
-                      flexShrink: 0,
-                      display: "inline-block",
-                      transformOrigin: "left center",
-                    }}
-                  />
-                  <motion.span
-                    initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0 }}
-                    animate={{ opacity: 1 }}
-                    transition={{
-                      duration: prefersReducedMotion ? 0.05 : 0.35,
-                      delay: prefersReducedMotion ? 0 : 0.2,
-                      ease: EASE_CURVE,
-                    }}
-                    className="uppercase font-mono font-bold text-[#ff9f47]"
-                    style={{
-                      fontSize: "13px",
-                      letterSpacing: "0.14em",
-                      lineHeight: 1.2,
-                    }}
-                  >
-                    {activeSlide.label}
-                  </motion.span>
-                </div>
-
-                {/* Masked Headline Lines (800ms, 80ms stagger) */}
-                <h1
-                  aria-label={activeSlide.headline}
-                  className="text-white"
-                  style={{
-                    fontSize: "clamp(2rem, 5.2vw, 4.35rem)",
-                    lineHeight: 1.08,
-                    fontWeight: 900,
-                    letterSpacing: "-0.02em",
-                    marginBottom: "18px",
-                    textShadow: "0 1px 12px rgba(10, 14, 26, 0.45)",
-                  }}
-                >
-                  {activeSlide.headlineLines.map((line, idx) => (
-                    <span
-                      key={line}
-                      aria-hidden="true"
-                      className="block overflow-hidden"
-                      style={{ paddingBottom: "4px" }}
-                    >
-                      <motion.span
-                        className="block"
-                        initial={
-                          prefersReducedMotion
-                            ? { opacity: 0 }
-                            : { y: "100%" }
-                        }
-                        animate={
-                          prefersReducedMotion
-                            ? { opacity: 1 }
-                            : { y: "0%" }
-                        }
-                        transition={{
-                          duration: prefersReducedMotion ? 0.05 : 0.8,
-                          delay: prefersReducedMotion ? 0 : idx * 0.08,
-                          ease: EASE_CURVE,
-                        }}
-                      >
-                        {renderHeadlineLineWithAccent(
-                          line,
-                          activeSlide.accentPhrase,
-                          false
-                        )}
-                        {idx < activeSlide.headlineLines.length - 1 ? " " : ""}
-                      </motion.span>
-                    </span>
-                  ))}
-                </h1>
-
-                {/* Supporting Text (y 12->0, 600ms, 250ms delay) */}
-                <motion.p
-                  initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: 12 }}
-                  animate={{ opacity: 1, y: 0 }}
+                <motion.span
+                  aria-hidden="true"
+                  initial={prefersReducedMotion ? false : { scaleX: 0.35 }}
+                  animate={{ scaleX: 1 }}
                   transition={{
-                    duration: prefersReducedMotion ? 0.05 : 0.6,
-                    delay: prefersReducedMotion ? 0 : 0.25,
+                    duration: prefersReducedMotion ? 0 : 0.4,
                     ease: EASE_CURVE,
                   }}
-                  className="text-slate-100/90 font-normal"
                   style={{
-                    fontSize: "clamp(15px, 1.5vw, 17px)",
-                    lineHeight: 1.65,
-                    maxWidth: "560px",
-                    marginBottom: "28px",
-                    textShadow: "0 1px 10px rgba(10, 14, 26, 0.4)",
+                    width: "28px",
+                    height: "2px",
+                    background: "#e8720a",
+                    flexShrink: 0,
+                    display: "inline-block",
+                    transformOrigin: "left center",
+                  }}
+                />
+                <motion.span
+                  initial={prefersReducedMotion ? false : { y: 6 }}
+                  animate={{ y: 0 }}
+                  transition={{
+                    duration: prefersReducedMotion ? 0 : 0.35,
+                    ease: EASE_CURVE,
+                  }}
+                  className="uppercase font-mono font-bold text-[#ffb36b]"
+                  style={{
+                    fontSize: "13px",
+                    letterSpacing: "0.14em",
+                    lineHeight: 1.2,
                   }}
                 >
-                  {activeSlide.subtext}
-                </motion.p>
+                  {activeSlide.eyebrow}
+                </motion.span>
+              </div>
 
-                {/* Staggered Buttons (y 12->0, 80ms apart) */}
-                <div
-                  className="flex flex-col sm:flex-row items-stretch sm:items-center"
-                  style={{ gap: "12px" }}
+              {/* Headline Lines: transform-only glide, never opacity: 0, never clipped */}
+              <h1
+                aria-label={activeSlide.headline}
+                className="text-white"
+                style={{
+                  fontSize: "clamp(1.95rem, 4.8vw, 4.1rem)",
+                  lineHeight: 1.08,
+                  fontWeight: 900,
+                  letterSpacing: "-0.02em",
+                  marginBottom: "18px",
+                  textShadow: "0 1px 12px rgba(10, 14, 26, 0.45)",
+                }}
+              >
+                {activeSlide.headlineLines.map((line, idx) => (
+                  <motion.span
+                    key={line}
+                    aria-hidden="true"
+                    className="block"
+                    style={{ paddingBottom: "4px" }}
+                    initial={prefersReducedMotion ? false : { y: 10 }}
+                    animate={{ y: 0 }}
+                    transition={{
+                      duration: prefersReducedMotion ? 0 : 0.45,
+                      delay: prefersReducedMotion ? 0 : idx * 0.05,
+                      ease: EASE_CURVE,
+                    }}
+                  >
+                    {renderHeadlineLineWithAccent(
+                      line,
+                      activeSlide.accentPhrase,
+                      false
+                    )}
+                    {idx < activeSlide.headlineLines.length - 1 ? " " : ""}
+                  </motion.span>
+                ))}
+              </h1>
+
+              {/* Supporting Copy: transform-only (no opacity: 0) */}
+              <motion.p
+                initial={prefersReducedMotion ? false : { y: 8 }}
+                animate={{ y: 0 }}
+                transition={{
+                  duration: prefersReducedMotion ? 0 : 0.4,
+                  delay: prefersReducedMotion ? 0 : 0.06,
+                  ease: EASE_CURVE,
+                }}
+                className="text-slate-100/95 font-normal"
+                style={{
+                  fontSize: "clamp(15px, 1.5vw, 17px)",
+                  lineHeight: 1.65,
+                  maxWidth: "560px",
+                  marginBottom: "28px",
+                  textShadow: "0 1px 10px rgba(10, 14, 26, 0.4)",
+                }}
+              >
+                {activeSlide.support}
+              </motion.p>
+
+              {/* CTAs: transform-only (no opacity: 0) */}
+              <div
+                className="flex flex-col sm:flex-row items-stretch sm:items-center"
+                style={{ gap: "12px" }}
+              >
+                <motion.div
+                  initial={prefersReducedMotion ? false : { y: 8 }}
+                  animate={{ y: 0 }}
+                  transition={{
+                    duration: prefersReducedMotion ? 0 : 0.35,
+                    delay: prefersReducedMotion ? 0 : 0.08,
+                    ease: EASE_CURVE,
+                  }}
                 >
-                  <motion.div
-                    initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: 12 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{
-                      duration: prefersReducedMotion ? 0.05 : 0.5,
-                      delay: prefersReducedMotion ? 0 : 0.32,
-                      ease: EASE_CURVE,
+                  <Link
+                    href={activeSlide.primaryCta.href}
+                    className="w-full sm:w-auto inline-flex items-center justify-center rounded-full font-bold text-white transition-transform duration-200 active:scale-[0.98] [@media(hover:hover)]:hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
+                    style={{
+                      minHeight: "48px",
+                      padding: "13px 28px",
+                      gap: "8px",
+                      fontSize: "15px",
+                      letterSpacing: "0.02em",
+                      background: "linear-gradient(135deg, #e8720a, #f59332)",
+                      boxShadow: "0 8px 28px rgba(232, 114, 10, 0.32)",
+                      textDecoration: "none",
                     }}
                   >
-                    <Link
-                      href="/solutions"
-                      className="w-full sm:w-auto inline-flex items-center justify-center rounded-full font-bold text-white transition-transform duration-200 active:scale-[0.98] [@media(hover:hover)]:hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
-                      style={{
-                        minHeight: "48px",
-                        padding: "13px 28px",
-                        gap: "8px",
-                        fontSize: "15px",
-                        letterSpacing: "0.02em",
-                        background: "linear-gradient(135deg, #e8720a, #f59332)",
-                        boxShadow: "0 8px 28px rgba(232, 114, 10, 0.32)",
-                        textDecoration: "none",
-                      }}
-                    >
-                      <span>Explore Our Solutions</span>
-                      <ArrowRight size={16} aria-hidden="true" />
-                    </Link>
-                  </motion.div>
+                    <span>{activeSlide.primaryCta.label}</span>
+                    <ArrowRight size={16} aria-hidden="true" />
+                  </Link>
+                </motion.div>
 
-                  <motion.div
-                    initial={prefersReducedMotion ? { opacity: 0 } : { opacity: 0, y: 12 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{
-                      duration: prefersReducedMotion ? 0.05 : 0.5,
-                      delay: prefersReducedMotion ? 0 : 0.4,
-                      ease: EASE_CURVE,
+                <motion.div
+                  initial={prefersReducedMotion ? false : { y: 8 }}
+                  animate={{ y: 0 }}
+                  transition={{
+                    duration: prefersReducedMotion ? 0 : 0.35,
+                    delay: prefersReducedMotion ? 0 : 0.12,
+                    ease: EASE_CURVE,
+                  }}
+                >
+                  <Link
+                    href={activeSlide.secondaryCta.href}
+                    className="w-full sm:w-auto inline-flex items-center justify-center rounded-full font-semibold text-white/95 border border-white/30 bg-white/[0.08] backdrop-blur-md transition-colors duration-200 active:scale-[0.98] [@media(hover:hover)]:hover:bg-white/15 [@media(hover:hover)]:hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
+                    style={{
+                      minHeight: "48px",
+                      padding: "13px 24px",
+                      fontSize: "15px",
+                      textDecoration: "none",
                     }}
                   >
-                    <Link
-                      href="/process"
-                      className="w-full sm:w-auto inline-flex items-center justify-center rounded-full font-semibold text-white/95 border border-white/30 bg-white/[0.08] backdrop-blur-md transition-colors duration-200 active:scale-[0.98] [@media(hover:hover)]:hover:bg-white/15 [@media(hover:hover)]:hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
+                    {activeSlide.secondaryCta.label}
+                  </Link>
+                </motion.div>
+              </div>
+            </div>
+          )}
+
+          {/* Slide Indicator Pills derived from activeIdx */}
+          {!staticPosterOnly && (
+            <div
+              role="tablist"
+              aria-label="Hero slides"
+              className="flex items-center"
+              style={{ gap: "8px", marginTop: "18px" }}
+            >
+              {heroSlides.map((slide, idx) => {
+                const isSelected = idx === activeIdx;
+                return (
+                  <button
+                    key={slide.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={isSelected}
+                    aria-label={`Slide ${idx + 1} of ${heroSlides.length}: ${slide.eyebrow}`}
+                    onClick={() => goToSlide(idx)}
+                    className="inline-flex items-center py-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent cursor-pointer bg-transparent border-0"
+                  >
+                    <span
+                      className="block rounded-full transition-all duration-300"
                       style={{
-                        minHeight: "48px",
-                        padding: "13px 24px",
-                        fontSize: "15px",
-                        textDecoration: "none",
+                        width: isSelected ? "32px" : "16px",
+                        height: "3px",
+                        backgroundColor: isSelected
+                          ? "#e8720a"
+                          : "rgba(255, 255, 255, 0.35)",
                       }}
-                    >
-                      Watch the process
-                    </Link>
-                  </motion.div>
-                </div>
-              </motion.div>
-            </AnimatePresence>
+                    />
+                  </button>
+                );
+              })}
+            </div>
           )}
         </div>
       </div>
