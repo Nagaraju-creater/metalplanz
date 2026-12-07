@@ -55,7 +55,7 @@ export const INDUSTRIES: readonly IndustryItem[] = [
     subtitle: "Structural Excellence",
     shortDescription:
       "High-strength structural components for modern architecture and infrastructure.",
-    mobileShortDescription: "Structural steel for buildings & bridges.",
+    mobileShortDescription: "Steel for buildings & bridges.",
     solutionDescription:
       "Comprehensive structural steel and cast metal assemblies for commercial towers, bridges, and civil infrastructure projects.",
     icon: "construction",
@@ -75,7 +75,7 @@ export const INDUSTRIES: readonly IndustryItem[] = [
     subtitle: "Industrial Scale",
     shortDescription:
       "Robust precision parts for industrial machinery and large-scale manufacturing.",
-    mobileShortDescription: "Precision parts for plant machinery.",
+    mobileShortDescription: "Precision parts for machinery.",
     solutionDescription:
       "Production-scale castings, forgings, and CNC-finished housings engineered for heavy industrial equipment and plant machinery.",
     icon: "factory",
@@ -95,7 +95,7 @@ export const INDUSTRIES: readonly IndustryItem[] = [
     subtitle: "Precision Mobility",
     shortDescription:
       "Certified casting and forged components for high-performance vehicles.",
-    mobileShortDescription: "Certified cast & forged auto parts.",
+    mobileShortDescription: "Cast & forged auto parts.",
     solutionDescription:
       "High-pressure aluminum die castings and forged drivetrain parts supporting OEM and Tier-1 automotive programs.",
     icon: "car",
@@ -115,7 +115,7 @@ export const INDUSTRIES: readonly IndustryItem[] = [
     subtitle: "Micron-Level Precision",
     shortDescription:
       "Ultra-lightweight and durable components meeting aerospace standards.",
-    mobileShortDescription: "Lightweight alloys at tight tolerances.",
+    mobileShortDescription: "Lightweight alloy parts.",
     solutionDescription:
       "High-integrity alloy castings and 5-axis machined structural brackets built under strict material traceability.",
     icon: "plane",
@@ -135,7 +135,7 @@ export const INDUSTRIES: readonly IndustryItem[] = [
     subtitle: "Powering the Future",
     shortDescription:
       "Critical parts for renewable energy systems and traditional power plants.",
-    mobileShortDescription: "Components for wind, solar & power plants.",
+    mobileShortDescription: "Wind, solar & power parts.",
     solutionDescription:
       "Specialized metal components for wind turbine hubs, solar tracking hardware, substations, and thermal generation plants.",
     icon: "zap",
@@ -155,7 +155,7 @@ export const INDUSTRIES: readonly IndustryItem[] = [
     subtitle: "Mission-Critical Strength",
     shortDescription:
       "Rugged and reliable metal components for military and defense equipment.",
-    mobileShortDescription: "High-tensile parts for defense gear.",
+    mobileShortDescription: "High-tensile gear parts.",
     solutionDescription:
       "Hot-forged and CNC-machined structural assemblies engineered for extreme load resistance and zero-failure field reliability.",
     icon: "shield",
@@ -175,7 +175,7 @@ export const INDUSTRIES: readonly IndustryItem[] = [
     subtitle: "Custom Versatility",
     shortDescription:
       "Custom solutions for versatile engineering needs across various sectors.",
-    mobileShortDescription: "Custom alloys & multi-axis CNC parts.",
+    mobileShortDescription: "Custom alloy & CNC parts.",
     solutionDescription:
       "Flexible custom fabrication combining NX 3D design, simulation verification, casting, forging, and finish machining.",
     icon: "settings",
@@ -195,7 +195,7 @@ export const INDUSTRIES: readonly IndustryItem[] = [
     subtitle: "Global Supply Precision",
     shortDescription:
       "Mass-produced precision hardware for commercial and residential use.",
-    mobileShortDescription: "ISO valves, fittings & threaded bolts.",
+    mobileShortDescription: "Valves, fittings & fasteners.",
     solutionDescription:
       "High-volume ISO-grade valves, pipe fittings, architectural fasteners, and precision-threaded metal hardware.",
     icon: "briefcase",

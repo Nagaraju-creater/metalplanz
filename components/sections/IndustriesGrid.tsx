@@ -80,10 +80,9 @@ export default function IndustriesGrid() {
                     </div>
                     <div>
                       <h3
-                        className="text-slate-900 font-semibold"
+                        className="text-slate-900 font-semibold max-md:text-[16px] md:text-[15px]"
                         style={{
-                          fontSize: 15,
-                          lineHeight: 1.3,
+                          lineHeight: 1.25,
                           margin: 0,
                           marginBottom: 4,
                         }}
@@ -91,7 +90,7 @@ export default function IndustriesGrid() {
                         {item.title}
                       </h3>
                       <p
-                        className="text-slate-500 font-normal max-md:text-[15px] max-md:leading-[1.45] max-md:line-clamp-2 md:text-[14px] md:leading-[1.4]"
+                        className="text-slate-500 font-normal max-md:text-[15px] max-md:leading-[1.5] md:text-[14px] md:leading-[1.4]"
                         style={{ margin: 0 }}
                       >
                         {item.mobileShortDescription}

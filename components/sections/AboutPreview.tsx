@@ -140,6 +140,7 @@ export default function AboutPreview() {
         >
           <SectionHeader
             eyebrow="Get To Know Us"
+            hideEyebrowMobile
             title="Your Trusted Manufacturing Partner"
           />
 
@@ -161,11 +162,11 @@ export default function AboutPreview() {
             className="mob-callout-box max-md:bg-slate-50 max-md:border max-md:border-slate-200 max-md:border-l-[3px] max-md:border-l-accent max-md:rounded-[12px] md:border-l-2 md:border-accent"
             style={{ marginBottom: 22 }}
           >
-            <span className="mob-callout-eyebrow hidden max-md:block uppercase font-semibold text-slate-500 text-[12px] tracking-[0.06em]">
-              Strategic Partnership
+            <span className="mob-callout-eyebrow hidden max-md:block font-semibold text-slate-600 text-[13px] leading-[1.2]">
+              Strategic partnership
             </span>
             <p
-              className="text-slate-900 font-medium m-0"
+              className="text-slate-900 font-medium m-0 max-md:text-[15px]"
               style={{
                 fontSize: 16,
                 lineHeight: 1.5,
@@ -181,9 +182,9 @@ export default function AboutPreview() {
             </Button>
           </div>
 
-          {/* 3-Column Hairline-Divided Stats Row (aligned with Solutions) */}
+          {/* 3-Column Hairline-Divided Stats Row (aligned baseline & tabular-nums) */}
           <div
-            className="grid grid-cols-3 border border-slate-200 bg-slate-50/70 divide-x divide-slate-200"
+            className="grid grid-cols-3 border border-slate-200 bg-slate-50/70 divide-x divide-slate-200 items-stretch"
             style={{ borderRadius: 16, marginBottom: 28 }}
           >
             {MOBILE_ABOUT_STATS.map((s) => (
@@ -196,56 +197,59 @@ export default function AboutPreview() {
             ))}
           </div>
 
-          {/* Quiet Non-Interactive Capabilities Reference */}
+          {/* Capabilities: clean horizontal scroll chips (<md) / aligned grid (md+) */}
           <div>
             <span
-              className="block uppercase font-semibold text-slate-500"
+              className="block md:uppercase max-md:normal-case font-semibold text-slate-500 max-md:text-slate-600 max-md:text-[13px] md:text-[12px] max-md:tracking-normal md:tracking-[0.08em]"
               style={{
-                fontSize: 12,
-                letterSpacing: "0.08em",
                 lineHeight: 1.2,
                 marginBottom: 12,
               }}
             >
-              7 Core Capabilities
+              Core capabilities
             </span>
 
-            <ul
-              className="grid grid-cols-2 auto-rows-fr list-none"
-              style={{ gap: 8, padding: 0, margin: 0 }}
-            >
-              {MOBILE_CAPABILITIES.map((cap, idx) => {
-                const Icon = cap.icon;
-                return (
-                  <li
-                    key={cap.name}
-                    className={`mob-cap-chip h-full min-h-11 flex items-center border border-slate-200 bg-white max-md:bg-slate-50/60 max-md:gap-2 md:gap-[6px] ${
-                      idx === 0 ? "col-span-2" : ""
-                    }`}
-                    style={{
-                      borderRadius: 12,
-                    }}
-                  >
-                    <Icon
-                      size={15}
-                      strokeWidth={1.5}
-                      aria-hidden="true"
-                      className="text-slate-700 max-md:text-blue-700 shrink-0"
-                    />
-                    <span
-                      className="text-slate-800 font-medium md:whitespace-nowrap max-md:leading-snug"
+            <div className="relative max-md:-mx-5">
+              <ul
+                className="max-md:flex max-md:overflow-x-auto max-md:snap-x max-md:no-scrollbar max-md:px-5 max-md:pr-10 md:grid md:grid-cols-2 md:auto-rows-fr list-none"
+                style={{ gap: 8, paddingTop: 0, paddingBottom: 0, margin: 0 }}
+              >
+                {MOBILE_CAPABILITIES.map((cap, idx) => {
+                  const Icon = cap.icon;
+                  return (
+                    <li
+                      key={cap.name}
+                      className={`mob-cap-chip h-full min-h-11 flex items-center border border-slate-200 bg-white max-md:bg-slate-50/80 max-md:shrink-0 max-md:snap-start max-md:gap-2 md:gap-[6px] ${
+                        idx === 0 ? "md:col-span-2" : ""
+                      }`}
                       style={{
-                        fontSize: 14,
-                        lineHeight: 1.25,
-                        letterSpacing: "-0.015em",
+                        borderRadius: 12,
                       }}
                     >
-                      {cap.name}
-                    </span>
-                  </li>
-                );
-              })}
-            </ul>
+                      <Icon
+                        size={15}
+                        strokeWidth={1.5}
+                        aria-hidden="true"
+                        className="text-slate-700 max-md:text-blue-700 shrink-0"
+                      />
+                      <span
+                        className="text-slate-800 font-medium whitespace-nowrap max-md:text-[13px] md:text-[14px]"
+                        style={{
+                          lineHeight: 1.25,
+                          letterSpacing: "-0.015em",
+                        }}
+                      >
+                        {cap.name}
+                      </span>
+                    </li>
+                  );
+                })}
+              </ul>
+              <div
+                aria-hidden="true"
+                className="pointer-events-none hidden max-md:block absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-white via-white/85 to-transparent"
+              />
+            </div>
           </div>
         </motion.div>
       </div>
