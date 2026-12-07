@@ -66,20 +66,20 @@ export function Button({
   let variantClasses = "";
   if (variant === "primary") {
     variantClasses =
-      "text-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] [@media(hover:hover)]:hover:bg-[#d46506]";
+      "text-white shadow-[0_1px_2px_rgba(15,23,42,0.04)] max-md:active:brightness-95 [@media(hover:hover)]:hover:bg-[#d46506]";
   } else if (variant === "secondary") {
     variantClasses =
       tone === "dark"
-        ? "bg-white/5 text-white border border-white/15 [@media(hover:hover)]:hover:border-white/30 [@media(hover:hover)]:hover:bg-white/10"
-        : "bg-white text-slate-900 border border-slate-200 shadow-[0_1px_2px_rgba(15,23,42,0.04)] [@media(hover:hover)]:hover:border-slate-300";
+        ? "bg-white/5 text-white border border-white/15 max-md:active:bg-white/10 [@media(hover:hover)]:hover:border-white/30 [@media(hover:hover)]:hover:bg-white/10"
+        : "bg-white text-slate-900 border border-slate-200 shadow-[0_1px_2px_rgba(15,23,42,0.04)] max-md:active:bg-slate-50 [@media(hover:hover)]:hover:border-slate-300";
   } else {
     variantClasses =
       tone === "dark"
-        ? "bg-transparent text-slate-200 [@media(hover:hover)]:hover:text-white"
-        : "bg-transparent text-slate-700 [@media(hover:hover)]:hover:text-slate-900";
+        ? "bg-transparent text-slate-200 max-md:active:bg-white/[0.08] [@media(hover:hover)]:hover:text-white"
+        : "bg-transparent text-slate-700 max-md:active:bg-slate-100/80 [@media(hover:hover)]:hover:text-slate-900";
   }
 
-  const classes = `group inline-flex items-center justify-center ${heightClass} ${widthClass} ${variantClasses} select-none transition-[transform,colors,box-shadow] duration-200 ease-out active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-50 disabled:pointer-events-none ${className}`;
+  const classes = `group inline-flex items-center justify-center ${heightClass} ${widthClass} ${variantClasses} select-none transition-[transform,color,background-color,border-color,box-shadow,filter] duration-200 ease-out active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-50 disabled:pointer-events-none ${className}`;
 
   const content = (
     <>
@@ -167,7 +167,11 @@ export function Card({
       : "bg-white border border-slate-200";
 
   const interactiveClasses = interactive
-    ? "transition-[transform,box-shadow,border-color] duration-200 ease-out active:scale-[0.98] active:shadow-[0_4px_12px_rgba(15,23,42,0.08)] [@media(hover:hover)]:hover:border-slate-300"
+    ? `transition-[transform,box-shadow,border-color,background-color] duration-200 ease-out active:scale-[0.98] ${
+        tone === "dark"
+          ? "max-md:active:bg-slate-800/90"
+          : "max-md:active:bg-slate-50/90"
+      } active:shadow-[0_4px_12px_rgba(15,23,42,0.08)] [@media(hover:hover)]:hover:border-slate-300`
     : "";
 
   return (
@@ -341,15 +345,24 @@ export function SectionHeader({
 export function IconTile({
   icon: Icon,
   active = false,
+  mobileTone = "neutral",
   size = "md",
   className = "",
 }: {
   icon: LucideIcon;
   active?: boolean;
+  mobileTone?: "neutral" | "info" | "accent";
   size?: "sm" | "md";
   className?: string;
 }) {
   const isSm = size === "sm";
+  const mobileToneClasses = active
+    ? ""
+    : mobileTone === "info"
+      ? "max-md:bg-blue-50/80 max-md:border-blue-200/80 max-md:text-blue-700"
+      : mobileTone === "accent"
+        ? "max-md:bg-accent/[0.08] max-md:border-accent/40 max-md:text-accent"
+        : "";
   return (
     <span
       className={`${
@@ -358,7 +371,7 @@ export function IconTile({
         active
           ? "bg-accent/[0.08] border border-accent/40 text-accent"
           : "bg-slate-50 border border-slate-200 text-slate-700"
-      } ${className}`}
+      } ${mobileToneClasses} ${className}`}
       style={{ borderRadius: isSm ? 10 : 12 }}
       aria-hidden="true"
     >
@@ -375,11 +388,13 @@ export function Stat({
   prefix = "",
   suffix = "",
   label,
+  highlight = false,
 }: {
   value: number;
   prefix?: string;
   suffix?: string;
   label: string;
+  highlight?: boolean;
 }) {
   const shouldReduceMotion = useReducedMotion();
   const [display, setDisplay] = useState(value);
@@ -406,11 +421,15 @@ export function Stat({
   return (
     <div
       ref={ref}
-      className="flex flex-col items-start"
+      className={`flex flex-col items-start ${
+        highlight ? "max-md:bg-accent/[0.05]" : ""
+      }`}
       style={{ padding: "12px 12px" }}
     >
       <span
-        className="text-slate-900 font-semibold leading-none whitespace-nowrap"
+        className={`font-semibold leading-none whitespace-nowrap ${
+          highlight ? "text-slate-900 max-md:text-[#c25e08] max-md:font-bold" : "text-slate-900"
+        }`}
         style={{
           fontSize: 22,
           fontVariantNumeric: "tabular-nums",
@@ -422,7 +441,9 @@ export function Stat({
         {suffix}
       </span>
       <span
-        className="text-slate-500 font-normal"
+        className={`font-normal ${
+          highlight ? "text-slate-500 max-md:text-slate-700 max-md:font-medium" : "text-slate-500"
+        }`}
         style={{ fontSize: 14, lineHeight: 1.35, marginTop: 6 }}
       >
         {label}

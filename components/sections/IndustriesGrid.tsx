@@ -41,6 +41,8 @@ export default function IndustriesGrid() {
         >
           {INDUSTRIES.map((item, idx) => {
             const Icon = INDUSTRY_ICONS[item.icon];
+            const isOddLast =
+              INDUSTRIES.length % 2 === 1 && idx === INDUSTRIES.length - 1;
             return (
               <motion.div
                 key={`mob-${item.slug}`}
@@ -52,24 +54,23 @@ export default function IndustriesGrid() {
                   delay: shouldReduceMotion ? 0 : Math.min(idx * 0.04, 0.24),
                   ease: MP_EASE,
                 }}
-                className="h-full"
+                className={`h-full ${isOddLast ? "max-md:col-span-2" : ""}`}
               >
                 <Link
                   href={`/solutions#${item.slug}`}
                   aria-label={`View ${item.title} solutions`}
-                  className="group block h-full focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  className="group block h-full min-h-[44px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
                   style={{ borderRadius: 16, textDecoration: "none" }}
                 >
                   <Card
                     interactive
-                    className="h-full flex flex-col justify-between"
-                    style={{ padding: 14 }}
+                    className="mob-sector-card h-full flex flex-col justify-between"
                   >
                     <div
                       className="flex items-center justify-between"
                       style={{ marginBottom: 12 }}
                     >
-                      <IconTile icon={Icon} size="sm" />
+                      <IconTile icon={Icon} size="sm" mobileTone="info" />
                       <ArrowRight
                         size={15}
                         strokeWidth={1.5}
@@ -90,8 +91,8 @@ export default function IndustriesGrid() {
                         {item.title}
                       </h3>
                       <p
-                        className="text-slate-500 font-normal"
-                        style={{ fontSize: 14, lineHeight: 1.4, margin: 0 }}
+                        className="text-slate-500 font-normal max-md:text-[15px] max-md:leading-[1.45] max-md:line-clamp-2 md:text-[14px] md:leading-[1.4]"
+                        style={{ margin: 0 }}
                       >
                         {item.mobileShortDescription}
                       </p>

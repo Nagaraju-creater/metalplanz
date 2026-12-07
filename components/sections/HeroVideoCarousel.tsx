@@ -607,7 +607,7 @@ export default function HeroVideoCarousel() {
         }}
       >
         <div
-          className="w-full max-w-[780px] lg:pt-8"
+          className="hero-content-shell w-full max-w-[780px] lg:pt-8"
           style={{
             transform: isExitingText ? "translate3d(0, -6px, 0)" : "translate3d(0, 0, 0)",
             transition: `transform ${EXIT_TRANSITION_MS}ms cubic-bezier(0.22, 1, 0.36, 1)`,
@@ -617,8 +617,8 @@ export default function HeroVideoCarousel() {
             <div key="ssr-initial">
               {/* Eyebrow */}
               <div
-                className="flex items-center"
-                style={{ gap: "10px", marginBottom: "14px" }}
+                className="hero-eyebrow-row flex items-center"
+                style={{ gap: "10px" }}
               >
                 <span
                   aria-hidden="true"
@@ -632,7 +632,7 @@ export default function HeroVideoCarousel() {
                   }}
                 />
                 <span
-                  className="uppercase font-mono font-bold text-[#ffb36b]"
+                  className="uppercase font-mono font-bold text-[#ffb36b] max-md:text-[#ffc68a]"
                   style={{
                     fontSize: "13px",
                     letterSpacing: "0.14em",
@@ -646,13 +646,11 @@ export default function HeroVideoCarousel() {
               {/* SSR-visible Selectable Headline (always opacity 1, transform only) */}
               <h1
                 aria-label={activeSlide.headline}
-                className="text-white"
+                className="hero-headline-h1 text-white leading-[1.05] md:leading-[1.08]"
                 style={{
                   fontSize: "clamp(1.95rem, 4.8vw, 4.1rem)",
-                  lineHeight: 1.08,
                   fontWeight: 900,
                   letterSpacing: "-0.02em",
-                  marginBottom: "18px",
                   textShadow: "0 1px 12px rgba(10, 14, 26, 0.45)",
                 }}
               >
@@ -675,12 +673,11 @@ export default function HeroVideoCarousel() {
 
               {/* Supporting Copy */}
               <p
-                className="hero-ssr-subtext text-slate-100/95 font-normal"
+                className="hero-support-p hero-ssr-subtext text-slate-100/95 max-md:text-white font-normal"
                 style={{
                   fontSize: "clamp(15px, 1.5vw, 17px)",
                   lineHeight: 1.65,
                   maxWidth: "560px",
-                  marginBottom: "28px",
                   textShadow: "0 1px 10px rgba(10, 14, 26, 0.4)",
                 }}
               >
@@ -692,10 +689,10 @@ export default function HeroVideoCarousel() {
                 className="flex flex-col sm:flex-row items-stretch sm:items-center"
                 style={{ gap: "12px" }}
               >
-                <div className="hero-ssr-btn-0">
+                <div className="hero-ssr-btn-0 max-md:w-full">
                   <Link
                     href={activeSlide.primaryCta.href}
-                    className="w-full sm:w-auto inline-flex items-center justify-center rounded-full font-bold text-white transition-transform duration-200 active:scale-[0.98] [@media(hover:hover)]:hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
+                    className="w-full md:w-auto inline-flex items-center justify-center rounded-full font-bold text-white transition-transform duration-200 active:scale-[0.98] [@media(hover:hover)]:hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
                     style={{
                       minHeight: "48px",
                       padding: "13px 28px",
@@ -712,10 +709,10 @@ export default function HeroVideoCarousel() {
                   </Link>
                 </div>
 
-                <div className="hero-ssr-btn-1">
+                <div className="hero-ssr-btn-1 max-md:w-full">
                   <Link
                     href={activeSlide.secondaryCta.href}
-                    className="w-full sm:w-auto inline-flex items-center justify-center rounded-full font-semibold text-white/95 border border-white/30 bg-white/[0.08] backdrop-blur-md transition-colors duration-200 active:scale-[0.98] [@media(hover:hover)]:hover:bg-white/15 [@media(hover:hover)]:hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
+                    className="w-full md:w-auto inline-flex items-center justify-center rounded-full font-semibold text-white/95 max-md:text-white border border-white/30 max-md:border-white/50 bg-white/[0.08] max-md:bg-white/[0.05] backdrop-blur-md transition-colors duration-200 active:scale-[0.98] max-md:active:bg-white/15 [@media(hover:hover)]:hover:bg-white/15 [@media(hover:hover)]:hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
                     style={{
                       minHeight: "48px",
                       padding: "13px 24px",
@@ -732,8 +729,8 @@ export default function HeroVideoCarousel() {
             <div key={`${activeSlide.id}-${transitionCount}`}>
               {/* Eyebrow: transform-only (no opacity: 0) */}
               <div
-                className="flex items-center"
-                style={{ gap: "10px", marginBottom: "14px" }}
+                className="hero-eyebrow-row flex items-center"
+                style={{ gap: "10px" }}
               >
                 <motion.span
                   aria-hidden="true"
@@ -759,7 +756,7 @@ export default function HeroVideoCarousel() {
                     duration: prefersReducedMotion ? 0 : 0.35,
                     ease: EASE_CURVE,
                   }}
-                  className="uppercase font-mono font-bold text-[#ffb36b]"
+                  className="uppercase font-mono font-bold text-[#ffb36b] max-md:text-[#ffc68a]"
                   style={{
                     fontSize: "13px",
                     letterSpacing: "0.14em",
@@ -773,13 +770,11 @@ export default function HeroVideoCarousel() {
               {/* Headline Lines: transform-only glide, never opacity: 0, never clipped */}
               <h1
                 aria-label={activeSlide.headline}
-                className="text-white"
+                className="hero-headline-h1 text-white leading-[1.05] md:leading-[1.08]"
                 style={{
                   fontSize: "clamp(1.95rem, 4.8vw, 4.1rem)",
-                  lineHeight: 1.08,
                   fontWeight: 900,
                   letterSpacing: "-0.02em",
-                  marginBottom: "18px",
                   textShadow: "0 1px 12px rgba(10, 14, 26, 0.45)",
                 }}
               >
@@ -816,12 +811,11 @@ export default function HeroVideoCarousel() {
                   delay: prefersReducedMotion ? 0 : 0.06,
                   ease: EASE_CURVE,
                 }}
-                className="text-slate-100/95 font-normal"
+                className="hero-support-p text-slate-100/95 max-md:text-white font-normal"
                 style={{
                   fontSize: "clamp(15px, 1.5vw, 17px)",
                   lineHeight: 1.65,
                   maxWidth: "560px",
-                  marginBottom: "28px",
                   textShadow: "0 1px 10px rgba(10, 14, 26, 0.4)",
                 }}
               >
@@ -834,6 +828,7 @@ export default function HeroVideoCarousel() {
                 style={{ gap: "12px" }}
               >
                 <motion.div
+                  className="max-md:w-full"
                   initial={prefersReducedMotion ? false : { y: 8 }}
                   animate={{ y: 0 }}
                   transition={{
@@ -844,7 +839,7 @@ export default function HeroVideoCarousel() {
                 >
                   <Link
                     href={activeSlide.primaryCta.href}
-                    className="w-full sm:w-auto inline-flex items-center justify-center rounded-full font-bold text-white transition-transform duration-200 active:scale-[0.98] [@media(hover:hover)]:hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
+                    className="w-full md:w-auto inline-flex items-center justify-center rounded-full font-bold text-white transition-transform duration-200 active:scale-[0.98] [@media(hover:hover)]:hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
                     style={{
                       minHeight: "48px",
                       padding: "13px 28px",
@@ -862,6 +857,7 @@ export default function HeroVideoCarousel() {
                 </motion.div>
 
                 <motion.div
+                  className="max-md:w-full"
                   initial={prefersReducedMotion ? false : { y: 8 }}
                   animate={{ y: 0 }}
                   transition={{
@@ -872,7 +868,7 @@ export default function HeroVideoCarousel() {
                 >
                   <Link
                     href={activeSlide.secondaryCta.href}
-                    className="w-full sm:w-auto inline-flex items-center justify-center rounded-full font-semibold text-white/95 border border-white/30 bg-white/[0.08] backdrop-blur-md transition-colors duration-200 active:scale-[0.98] [@media(hover:hover)]:hover:bg-white/15 [@media(hover:hover)]:hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
+                    className="w-full md:w-auto inline-flex items-center justify-center rounded-full font-semibold text-white/95 max-md:text-white border border-white/30 max-md:border-white/50 bg-white/[0.08] max-md:bg-white/[0.05] backdrop-blur-md transition-colors duration-200 active:scale-[0.98] max-md:active:bg-white/15 [@media(hover:hover)]:hover:bg-white/15 [@media(hover:hover)]:hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
                     style={{
                       minHeight: "48px",
                       padding: "13px 24px",
@@ -905,7 +901,7 @@ export default function HeroVideoCarousel() {
                     aria-selected={isSelected}
                     aria-label={`Slide ${idx + 1} of ${heroSlides.length}: ${slide.eyebrow}`}
                     onClick={() => goToSlide(idx)}
-                    className="inline-flex items-center py-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent cursor-pointer bg-transparent border-0"
+                    className="hero-tab-btn inline-flex items-center focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent cursor-pointer bg-transparent border-0"
                   >
                     <span
                       className="block rounded-full transition-all duration-300"

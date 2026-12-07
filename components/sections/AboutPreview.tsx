@@ -157,17 +157,23 @@ export default function AboutPreview() {
             supply chains engineered for demanding global industries.
           </p>
 
-          <p
-            className="text-slate-900 font-medium border-l-2 border-accent"
-            style={{
-              fontSize: 16,
-              lineHeight: 1.5,
-              paddingLeft: 14,
-              marginBottom: 22,
-            }}
+          <div
+            className="mob-callout-box max-md:bg-slate-50 max-md:border max-md:border-slate-200 max-md:border-l-[3px] max-md:border-l-accent max-md:rounded-[12px] md:border-l-2 md:border-accent"
+            style={{ marginBottom: 22 }}
           >
-            Strategic Partnership for Engineered Components
-          </p>
+            <span className="mob-callout-eyebrow hidden max-md:block uppercase font-semibold text-slate-500 text-[12px] tracking-[0.06em]">
+              Strategic Partnership
+            </span>
+            <p
+              className="text-slate-900 font-medium m-0"
+              style={{
+                fontSize: 16,
+                lineHeight: 1.5,
+              }}
+            >
+              Strategic Partnership for Engineered Components
+            </p>
+          </div>
 
           <div style={{ marginBottom: 28 }}>
             <Button variant="secondary" href="/about" fullWidth>
@@ -213,23 +219,21 @@ export default function AboutPreview() {
                 return (
                   <li
                     key={cap.name}
-                    className={`h-full min-h-11 flex items-center border border-slate-200 bg-white ${
+                    className={`mob-cap-chip h-full min-h-11 flex items-center border border-slate-200 bg-white max-md:bg-slate-50/60 max-md:gap-2 md:gap-[6px] ${
                       idx === 0 ? "col-span-2" : ""
                     }`}
                     style={{
                       borderRadius: 12,
-                      padding: "10px 9px",
-                      gap: 6,
                     }}
                   >
                     <Icon
                       size={15}
                       strokeWidth={1.5}
                       aria-hidden="true"
-                      className="text-slate-700 shrink-0"
+                      className="text-slate-700 max-md:text-blue-700 shrink-0"
                     />
                     <span
-                      className="text-slate-800 font-medium whitespace-nowrap"
+                      className="text-slate-800 font-medium md:whitespace-nowrap max-md:leading-snug"
                       style={{
                         fontSize: 14,
                         lineHeight: 1.25,

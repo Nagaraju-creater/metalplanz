@@ -125,9 +125,15 @@ const works = [
 export default function ProductGallery() {
   const [activeCategory, setActiveCategory] = useState("All Works");
   const [expandedWorkId, setExpandedWorkId] = useState<string | null>(null);
+  const [activeSlideIdx, setActiveSlideIdx] = useState(0);
   const shouldReduceMotion = useReducedMotion();
   const chipRowRef = useRef<HTMLDivElement>(null);
+  const carouselRef = useRef<HTMLDivElement>(null);
   const didMountChipRef = useRef(false);
+
+  const filteredWorks = works.filter(
+    (w) => activeCategory === "All Works" || w.category === activeCategory
+  );
 
   useEffect(() => {
     if (!didMountChipRef.current) {
@@ -152,9 +158,36 @@ export default function ProductGallery() {
     });
   }, [activeCategory, shouldReduceMotion]);
 
-  const filteredWorks = works.filter(
-    (w) => activeCategory === "All Works" || w.category === activeCategory
-  );
+  const handleCarouselScroll = () => {
+    const track = carouselRef.current;
+    if (!track) return;
+    const cards = Array.from(track.querySelectorAll<HTMLElement>("article"));
+    if (cards.length === 0) return;
+    const trackLeft = track.scrollLeft + 20;
+    let closest = 0;
+    let bestDist = Infinity;
+    cards.forEach((card, i) => {
+      const dist = Math.abs(card.offsetLeft - trackLeft);
+      if (dist < bestDist) {
+        bestDist = dist;
+        closest = i;
+      }
+    });
+    setActiveSlideIdx(closest);
+  };
+
+  const scrollToSlide = (idx: number) => {
+    const track = carouselRef.current;
+    if (!track) return;
+    const cards = Array.from(track.querySelectorAll<HTMLElement>("article"));
+    const target = cards[idx];
+    if (!target) return;
+    track.scrollTo({
+      left: Math.max(0, target.offsetLeft - 20),
+      behavior: shouldReduceMotion ? "auto" : "smooth",
+    });
+    setActiveSlideIdx(idx);
+  };
 
   return (
     <section id="works" className="bg-white relative">
@@ -206,6 +239,7 @@ export default function ProductGallery() {
                     onClick={() => {
                       setActiveCategory(cat);
                       setExpandedWorkId(null);
+                      setActiveSlideIdx(0);
                     }}
                   >
                     {cat}
@@ -220,10 +254,12 @@ export default function ProductGallery() {
           </div>
         </div>
 
-        {/* Horizontal Peeking Carousel (82% Card Width, snap-start, trailing right padding) */}
+        {/* Horizontal Peeking Carousel (~85% Card Width mobile, snap-start, dot indicators) */}
         <AnimatePresence mode="wait">
           <motion.div
+            ref={carouselRef}
             key={`carousel-${activeCategory}`}
+            onScroll={handleCarouselScroll}
             initial={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             exit={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: -6 }}
@@ -241,7 +277,7 @@ export default function ProductGallery() {
               return (
                 <article
                   key={`mob-${work.id}`}
-                  className="w-[82%] max-w-[320px] shrink-0 snap-start flex flex-col"
+                  className="w-[85%] max-w-[336px] md:w-[82%] md:max-w-[320px] shrink-0 snap-start flex flex-col"
                 >
                   <Card className="h-full overflow-hidden flex flex-col">
                     <div className="relative w-full aspect-[4/3] bg-slate-100 border-b border-slate-200/80">
@@ -252,7 +288,7 @@ export default function ProductGallery() {
                         loading="lazy"
                         placeholder="blur"
                         blurDataURL={BLUR_DATA_URL}
-                        sizes="82vw"
+                        sizes="85vw"
                         style={{ objectFit: "cover" }}
                       />
                     </div>
@@ -284,8 +320,31 @@ export default function ProductGallery() {
                         {MOBILE_WORK_DESCS[work.id] || work.desc}
                       </p>
 
-                      {/* Collapsible Key Features */}
-                      <div>
+                      {/* Mobile (<768px): Stacked Key Features so nothing is truncated or cut off */}
+                      <div className="mob-work-features md:hidden border-t border-slate-200/80 flex flex-col gap-1.5">
+                        <span className="text-[12px] uppercase tracking-[0.06em] font-semibold text-slate-500">
+                          Key features
+                        </span>
+                        <ul className="list-none m-0 p-0 flex flex-col gap-1.5">
+                          {work.features.map((feat) => (
+                            <li
+                              key={feat}
+                              className="flex items-start gap-2 text-[14px] leading-snug text-slate-700"
+                            >
+                              <CheckCircle2
+                                size={15}
+                                strokeWidth={1.5}
+                                className="text-blue-700 shrink-0 mt-0.5"
+                                aria-hidden="true"
+                              />
+                              <span>{feat}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+
+                      {/* Tablet (768px..1023px): preserved collapsible Key Features */}
+                      <div className="hidden md:block">
                         <button
                           type="button"
                           onClick={() =>
@@ -372,6 +431,36 @@ export default function ProductGallery() {
             <div aria-hidden="true" className="shrink-0 w-2" />
           </motion.div>
         </AnimatePresence>
+
+        {/* Mobile (<768px): Pagination Dot Indicators */}
+        {filteredWorks.length > 1 && (
+          <div
+            className="mob-carousel-dots flex md:hidden items-center justify-center"
+            role="tablist"
+            aria-label="Carousel slide indicators"
+          >
+            {filteredWorks.map((work, i) => {
+              const isCurrent = i === activeSlideIdx;
+              return (
+                <button
+                  key={`dot-${work.id}`}
+                  type="button"
+                  role="tab"
+                  aria-selected={isCurrent}
+                  aria-label={`View ${work.title} (${i + 1} of ${filteredWorks.length})`}
+                  onClick={() => scrollToSlide(i)}
+                  className="mob-dot-btn min-h-11 inline-flex items-center justify-center bg-transparent border-0 cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent"
+                >
+                  <span
+                    className={`block h-1.5 rounded-full transition-all duration-200 ${
+                      isCurrent ? "w-5 bg-accent" : "w-1.5 bg-slate-300"
+                    }`}
+                  />
+                </button>
+              );
+            })}
+          </div>
+        )}
       </div>
 
       {/* Desktop View (>=1024px pixel-identical) */}

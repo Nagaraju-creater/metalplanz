@@ -145,7 +145,7 @@ export default function FeaturesGrid() {
 
         {/* Hairline-Divided Metric Strip */}
         <div
-          className="grid grid-cols-3 border border-slate-200 bg-white divide-x divide-slate-200"
+          className="grid grid-cols-3 border border-slate-200 bg-white divide-x divide-slate-200 max-md:overflow-hidden"
           style={{ borderRadius: 16, marginBottom: 20 }}
         >
           {MOBILE_ADVANTAGE_STATS.map((m) => (
@@ -155,6 +155,7 @@ export default function FeaturesGrid() {
               prefix={m.prefix}
               suffix={m.suffix}
               label={m.label}
+              highlight={m.prefix === "<"}
             />
           ))}
         </div>
@@ -174,11 +175,10 @@ export default function FeaturesGrid() {
               className="h-full"
             >
               <Card
-                className="h-full flex flex-col justify-between"
-                style={{ padding: 14 }}
+                className="mob-feature-card h-full flex flex-col justify-between"
               >
                 <div style={{ marginBottom: 12 }}>
-                  <IconTile icon={feature.icon} />
+                  <IconTile icon={feature.icon} mobileTone="info" />
                 </div>
                 <div>
                   <h3
@@ -193,8 +193,8 @@ export default function FeaturesGrid() {
                     {feature.title}
                   </h3>
                   <p
-                    className="text-slate-500 font-normal"
-                    style={{ fontSize: 14, lineHeight: 1.4, margin: 0 }}
+                    className="text-slate-500 font-normal max-md:text-[15px] max-md:leading-[1.45] md:text-[14px] md:leading-[1.4]"
+                    style={{ margin: 0 }}
                   >
                     {MOBILE_FEATURE_SUMMARIES[feature.title] || feature.description}
                   </p>

@@ -56,11 +56,16 @@ export default function CTABanner() {
           >
             Review alloy grades, casting tolerances, and CNC capacity across 8 industrial sectors.
           </p>
-          <div className="flex flex-col items-center" style={{ gap: 6 }}>
+          <div className="flex flex-col items-center max-md:gap-2.5 md:gap-[6px]">
             <Button variant="primary" href="/contact?topic=datasheet" fullWidth>
               Request Datasheet
             </Button>
-            <Button variant="ghost" tone="dark" href="/product-gallery">
+            <Button
+              variant="ghost"
+              tone="dark"
+              href="/product-gallery"
+              className="max-md:w-full max-md:border max-md:border-white/25 max-md:bg-white/[0.04] max-md:text-white"
+            >
               Product Gallery
             </Button>
           </div>

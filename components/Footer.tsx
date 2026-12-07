@@ -99,7 +99,7 @@ export default function Footer() {
               className="inline-flex items-center gap-1.5 font-mono text-[12px] text-slate-300 border border-white/10 bg-white/[0.04]"
               style={{ borderRadius: 999, padding: "4px 10px" }}
             >
-              <ShieldCheck size={14} strokeWidth={1.5} className="text-accent" aria-hidden="true" />
+              <ShieldCheck size={14} strokeWidth={1.5} className="text-accent max-md:text-blue-400" aria-hidden="true" />
               ISO 9001:2015
             </span>
           </div>
@@ -236,13 +236,13 @@ export default function Footer() {
               </div>
 
               <div
-                className="flex items-start gap-3 text-slate-300"
+                className="flex items-start gap-3 text-slate-300 max-md:min-h-[44px] max-md:items-center"
                 style={{ fontSize: 14, lineHeight: 1.45, marginBottom: 4 }}
               >
                 <MapPin
                   size={16}
                   strokeWidth={1.5}
-                  className="text-accent shrink-0 mt-0.5"
+                  className="text-accent max-md:text-blue-400 shrink-0 mt-0.5 max-md:mt-0"
                   aria-hidden="true"
                 />
                 <span>{office.addressLines.join(", ")}</span>
@@ -256,7 +256,7 @@ export default function Footer() {
                 <Mail
                   size={16}
                   strokeWidth={1.5}
-                  className="text-accent shrink-0"
+                  className="text-accent max-md:text-blue-400 shrink-0"
                   aria-hidden="true"
                 />
                 <span className="break-all">{office.email}</span>
@@ -270,7 +270,7 @@ export default function Footer() {
                 <Phone
                   size={16}
                   strokeWidth={1.5}
-                  className="text-accent shrink-0"
+                  className="text-accent max-md:text-blue-400 shrink-0"
                   aria-hidden="true"
                 />
                 <span>{office.phone}</span>

@@ -59,7 +59,7 @@ export default function FinalCTA() {
               tone="dark"
             />
 
-            <div className="flex flex-col items-center" style={{ gap: 6, marginBottom: 18 }}>
+            <div className="flex flex-col items-center max-md:gap-2.5 md:gap-[6px]" style={{ marginBottom: 18 }}>
               <Button variant="primary" href="/contact" fullWidth>
                 Get a Custom Quote
               </Button>
@@ -69,11 +69,12 @@ export default function FinalCTA() {
                 href="tel:+917448982275"
                 external
                 showArrow={false}
+                className="max-md:w-full max-md:border max-md:border-white/25 max-md:bg-white/[0.04] max-md:text-white"
                 icon={
                   <Phone
                     size={16}
                     strokeWidth={1.5}
-                    className="text-slate-300"
+                    className="text-slate-300 max-md:text-blue-400"
                     aria-hidden="true"
                   />
                 }
@@ -83,26 +84,26 @@ export default function FinalCTA() {
             </div>
 
             <div
-              className="flex items-center justify-center gap-6 border-t border-white/10 text-[14px] font-medium text-slate-300"
+              className="flex flex-nowrap items-center justify-center max-md:gap-4 max-[380px]:gap-3 md:gap-6 border-t border-white/10 max-md:text-[13px] max-[365px]:text-[12px] md:text-[14px] font-medium text-slate-300"
               style={{ paddingTop: 16 }}
             >
-              <span className="inline-flex items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 md:gap-2 whitespace-nowrap shrink-0">
                 <Shield
-                  size={16}
+                  size={15}
                   strokeWidth={1.5}
-                  className="text-slate-400"
+                  className="text-slate-400 max-md:text-blue-400 shrink-0"
                   aria-hidden="true"
                 />
-                Secured Partner
+                <span>Secured Partner</span>
               </span>
-              <span className="inline-flex items-center gap-2">
+              <span className="inline-flex items-center gap-1.5 md:gap-2 whitespace-nowrap shrink-0">
                 <CircleCheck
-                  size={16}
+                  size={15}
                   strokeWidth={1.5}
-                  className="text-slate-400"
+                  className="text-slate-400 max-md:text-blue-400 shrink-0"
                   aria-hidden="true"
                 />
-                Verified Quality
+                <span>Verified Quality</span>
               </span>
             </div>
           </div>
