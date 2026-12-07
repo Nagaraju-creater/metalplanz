@@ -1,6 +1,6 @@
 "use client";
-import { useState, useEffect, useRef } from "react";
-import { motion, useInView, animate, useReducedMotion } from "framer-motion";
+import { useState } from "react";
+import { motion, useReducedMotion } from "framer-motion";
 import { ShieldCheck, Cpu, Zap, Earth, Headphones, Recycle } from "lucide-react";
 import {
   Card,
@@ -33,55 +33,6 @@ const COMPACT_FEATURE_SUMMARIES: Record<string, string> = {
   Sustainability: "Closed-loop alloy reuse.",
   "24/7 Support": "Dedicated support desk.",
 };
-
-const advantageMetrics = [
-  { value: 100, suffix: "%", label: "Inspection" },
-  { value: 200, suffix: "+", label: "Yrs Expertise" },
-  { value: 14, suffix: "d", label: "Global Ship" },
-];
-
-function AdvantageStat({
-  value,
-  suffix,
-  label,
-}: {
-  value: number;
-  suffix: string;
-  label: string;
-}) {
-  const shouldReduceMotion = useReducedMotion();
-  const [display, setDisplay] = useState(shouldReduceMotion ? value : 0);
-  const ref = useRef<HTMLDivElement>(null);
-  const inView = useInView(ref, { once: true, margin: "-10% 0px" });
-
-  useEffect(() => {
-    if (!inView) return;
-    if (shouldReduceMotion) {
-      setDisplay(value);
-      return;
-    }
-    const controls = animate(0, value, {
-      duration: 1.2,
-      ease: [0.22, 1, 0.36, 1],
-      onUpdate: (v) => setDisplay(Math.floor(v)),
-    });
-    return () => controls.stop();
-  }, [inView, value, shouldReduceMotion]);
-
-  return (
-    <div
-      ref={ref}
-      className="bg-white rounded-2xl border border-slate-200 text-center"
-      style={{ padding: "12px 8px" }}
-    >
-      <div className="text-xl font-black text-slate-900 leading-none">
-        {display}
-        {suffix}
-      </div>
-      <div className="text-[14px] font-semibold text-slate-600 mt-1">{label}</div>
-    </div>
-  );
-}
 
 const features = [
   {

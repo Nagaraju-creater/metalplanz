@@ -164,7 +164,7 @@ export function Card({
 }) {
   const toneClasses =
     tone === "dark"
-      ? "max-md:bg-[#0a0e1a] md:bg-slate-900 border border-white/10"
+      ? "bg-[#0a0e1a] border border-white/10"
       : "bg-white border border-slate-200";
 
   const interactiveClasses = interactive
@@ -412,13 +412,8 @@ export function Stat({
   const hasAnimatedRef = useRef(false);
 
   useEffect(() => {
-    if (!inView || hasAnimatedRef.current) return;
+    if (!inView || hasAnimatedRef.current || shouldReduceMotion) return;
     hasAnimatedRef.current = true;
-    if (shouldReduceMotion) {
-      setDisplay(value);
-      return;
-    }
-    setDisplay(0);
     const controls = animate(0, value, {
       duration: 1.1,
       ease: MP_EASE,
@@ -426,6 +421,8 @@ export function Stat({
     });
     return () => controls.stop();
   }, [inView, value, shouldReduceMotion]);
+
+  const renderedValue = shouldReduceMotion ? value : display;
 
   return (
     <div
@@ -445,7 +442,7 @@ export function Stat({
         }}
       >
         {prefix}
-        {display.toLocaleString("en-US")}
+        {renderedValue.toLocaleString("en-US")}
         {suffix}
       </span>
       <span
