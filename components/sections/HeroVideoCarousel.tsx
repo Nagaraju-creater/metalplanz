@@ -650,7 +650,7 @@ export default function HeroVideoCarousel() {
               {/* SSR-visible Selectable Headline (always opacity 1, transform only) */}
               <h1
                 aria-label={activeSlide.headline}
-                className="hero-headline-h1 text-white max-md:!text-[36px] max-md:leading-[1.1] md:leading-[1.08]"
+                className="hero-headline-h1 text-white max-md:!text-[36px] max-md:leading-[1.1] max-md:!font-extrabold max-md:!tracking-[-0.03em] md:leading-[1.08]"
                 style={{
                   fontSize: "clamp(1.95rem, 4.8vw, 4.1rem)",
                   fontWeight: 900,
@@ -774,7 +774,7 @@ export default function HeroVideoCarousel() {
               {/* Headline Lines: transform-only glide, never opacity: 0, never clipped */}
               <h1
                 aria-label={activeSlide.headline}
-                className="hero-headline-h1 text-white max-md:!text-[36px] max-md:leading-[1.1] md:leading-[1.08]"
+                className="hero-headline-h1 text-white max-md:!text-[36px] max-md:leading-[1.1] max-md:!font-extrabold max-md:!tracking-[-0.03em] md:leading-[1.08]"
                 style={{
                   fontSize: "clamp(1.95rem, 4.8vw, 4.1rem)",
                   fontWeight: 900,
