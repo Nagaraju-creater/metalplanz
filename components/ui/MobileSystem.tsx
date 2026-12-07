@@ -79,7 +79,8 @@ export function Button({
         : "bg-transparent text-slate-700 max-md:active:bg-slate-100/80 [@media(hover:hover)]:hover:text-slate-900";
   }
 
-  const classes = `group inline-flex items-center justify-center ${heightClass} ${widthClass} ${variantClasses} select-none transition-[transform,color,background-color,border-color,box-shadow,filter] duration-200 ease-out active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-50 disabled:pointer-events-none ${className}`;
+  const classes = `group inline-flex items-center justify-center ${heightClass} ${widthClass} ${variantClasses} select-none transition-[transform,color,background-color,border-color,box-shadow,filter] duration-150 ease-out active:scale-[0.98] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent disabled:opacity-50 disabled:pointer-events-none ${className}`;
+  const arrowDisplayClass = variant !== "primary" ? "hidden md:inline-block" : "";
 
   const content = (
     <>
@@ -94,7 +95,7 @@ export function Button({
           size={16}
           strokeWidth={1.5}
           aria-hidden="true"
-          className="shrink-0 transition-transform duration-200 group-active:translate-x-1 [@media(hover:hover)]:group-hover:translate-x-1"
+          className={`shrink-0 transition-transform duration-150 group-active:translate-x-1 [@media(hover:hover)]:group-hover:translate-x-1 ${arrowDisplayClass}`}
         />
       )}
     </>
@@ -163,16 +164,16 @@ export function Card({
 }) {
   const toneClasses =
     tone === "dark"
-      ? "bg-slate-900 border border-white/10"
+      ? "bg-[#0a0e1a] border border-white/10"
       : "bg-white border border-slate-200";
 
   const interactiveClasses = interactive
-    ? `transition-[transform,box-shadow,border-color,background-color] duration-200 ease-out active:scale-[0.98] ${
+    ? `mob-card-interactive transition-[transform,box-shadow,border-color,background-color] duration-150 ease-out active:scale-[0.98] ${
         tone === "dark"
-          ? "max-md:active:bg-slate-800/90"
+          ? "max-md:active:bg-[#111729]"
           : "max-md:active:bg-slate-50/90"
       } active:shadow-[0_4px_12px_rgba(15,23,42,0.08)] [@media(hover:hover)]:hover:border-slate-300`
-    : "";
+    : "mob-card-flat";
 
   return (
     <div
@@ -264,13 +265,15 @@ export function SectionHeader({
   lead,
   align = "left",
   tone = "light",
+  hideEyebrowMobile = false,
 }: {
-  eyebrow: string;
+  eyebrow?: string;
   title: string;
   accentWord?: string;
   lead?: string;
   align?: "left" | "center";
   tone?: "light" | "dark";
+  hideEyebrowMobile?: boolean;
 }) {
   const alignClass = align === "center" ? "text-center items-center" : "text-left items-start";
 
@@ -293,19 +296,20 @@ export function SectionHeader({
       className={`flex flex-col ${alignClass}`}
       style={{ marginBottom: 24 }}
     >
-      <span
-        className={`uppercase font-semibold whitespace-nowrap ${
-          tone === "dark" ? "text-slate-400" : "text-slate-500"
-        }`}
-        style={{
-          fontSize: 12,
-          letterSpacing: "0.08em",
-          lineHeight: 1.2,
-          marginBottom: 8,
-        }}
-      >
-        {eyebrow}
-      </span>
+      {eyebrow && (
+        <span
+          className={`${hideEyebrowMobile ? "hidden md:inline-block" : ""} md:uppercase font-semibold whitespace-nowrap max-md:normal-case max-md:text-[13px] max-md:tracking-normal max-md:leading-[1.25] md:text-[12px] md:tracking-[0.08em] md:leading-[1.2] ${
+            tone === "dark"
+              ? "text-slate-400 max-md:text-slate-300"
+              : "text-slate-500 max-md:text-slate-600"
+          }`}
+          style={{
+            marginBottom: 8,
+          }}
+        >
+          {eyebrow}
+        </span>
+      )}
 
       <h2
         className={tone === "dark" ? "text-white" : "text-slate-900"}
@@ -322,10 +326,11 @@ export function SectionHeader({
 
       {lead && (
         <p
-          className={tone === "dark" ? "text-slate-300" : "text-slate-600"}
+          className={`max-md:leading-[1.5] md:leading-[1.6] ${
+            tone === "dark" ? "text-slate-300" : "text-slate-600"
+          }`}
           style={{
             fontSize: 16,
-            lineHeight: 1.6,
             fontWeight: 400,
             marginTop: 10,
             marginBottom: 0,
@@ -340,7 +345,7 @@ export function SectionHeader({
 }
 
 /* -------------------------------------------------------------------------- */
-/* IconTile (Single neutral bordered 36px tile, strokeWidth=1.5, orange active)*/
+/* IconTile (Single neutral bordered tile, 12px mobile radius, strokeWidth=1.5)*/
 /* -------------------------------------------------------------------------- */
 export function IconTile({
   icon: Icon,
@@ -352,10 +357,16 @@ export function IconTile({
   icon: LucideIcon;
   active?: boolean;
   mobileTone?: "neutral" | "info" | "accent";
-  size?: "sm" | "md";
+  size?: "sm" | "md" | "lg";
   className?: string;
 }) {
-  const isSm = size === "sm";
+  const sizeClass =
+    size === "sm"
+      ? "w-8 h-8 max-md:w-9 max-md:h-9"
+      : size === "lg"
+        ? "w-10 h-10"
+        : "w-9 h-9 max-md:w-10 max-md:h-10";
+  const iconPx = size === "sm" ? 16 : 18;
   const mobileToneClasses = active
     ? ""
     : mobileTone === "info"
@@ -365,17 +376,15 @@ export function IconTile({
         : "";
   return (
     <span
-      className={`${
-        isSm ? "w-8 h-8" : "w-9 h-9"
-      } inline-flex items-center justify-center shrink-0 transition-colors duration-200 ${
+      className={`${sizeClass} inline-flex items-center justify-center shrink-0 transition-colors duration-150 max-md:!rounded-[12px] ${
         active
           ? "bg-accent/[0.08] border border-accent/40 text-accent"
           : "bg-slate-50 border border-slate-200 text-slate-700"
       } ${mobileToneClasses} ${className}`}
-      style={{ borderRadius: isSm ? 10 : 12 }}
+      style={{ borderRadius: size === "sm" ? 10 : 12 }}
       aria-hidden="true"
     >
-      <Icon size={isSm ? 16 : 18} strokeWidth={1.5} />
+      <Icon size={iconPx} strokeWidth={1.5} />
     </span>
   );
 }
