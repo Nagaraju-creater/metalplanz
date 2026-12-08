@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
+import { usePathname } from "next/navigation";
 import { MP_EASE } from "@/components/ui/MobileSystem";
 import { offices, findOfficeAddressPlaceholders } from "@/data/offices";
 
@@ -47,6 +48,8 @@ const MOBILE_FOOTER_GROUPS = [
 ];
 
 export default function Footer() {
+  const pathname = usePathname();
+  const isAbout = pathname === "/about";
   const shouldReduceMotion = useReducedMotion();
   const [openGroup, setOpenGroup] = useState<string | null>("core");
 
@@ -99,7 +102,7 @@ export default function Footer() {
               className="inline-flex items-center gap-1.5 font-mono text-[12px] text-slate-300 border border-white/10 bg-white/[0.04]"
               style={{ borderRadius: 999, padding: "4px 10px" }}
             >
-              <ShieldCheck size={14} strokeWidth={1.5} className="text-accent max-md:text-blue-400" aria-hidden="true" />
+              <ShieldCheck size={14} strokeWidth={1.5} className={isAbout ? "text-accent max-md:text-slate-400" : "text-accent max-md:text-blue-400"} aria-hidden="true" />
               ISO 9001:2015
             </span>
           </div>
@@ -156,7 +159,7 @@ export default function Footer() {
                     aria-hidden="true"
                     className={`text-slate-400 ${
                       shouldReduceMotion ? "" : "transition-transform max-md:duration-[250ms] md:duration-200"
-                    } ${isOpen ? "rotate-180 text-accent" : ""}`}
+                    } ${isOpen ? (isAbout ? "rotate-180 max-md:text-white md:text-accent" : "rotate-180 text-accent") : ""}`}
                   />
                 </button>
 
@@ -167,7 +170,7 @@ export default function Footer() {
                       initial={shouldReduceMotion ? { opacity: 0 } : { height: 0, opacity: 0 }}
                       animate={shouldReduceMotion ? { opacity: 1 } : { height: "auto", opacity: 1 }}
                       exit={shouldReduceMotion ? { opacity: 0 } : { height: 0, opacity: 0 }}
-                      transition={{ duration: 0.22, ease: MP_EASE }}
+                      transition={{ duration: isAbout ? 0.25 : 0.22, ease: MP_EASE }}
                       className="overflow-hidden"
                     >
                       <div
@@ -242,7 +245,7 @@ export default function Footer() {
                 <MapPin
                   size={16}
                   strokeWidth={1.5}
-                  className="text-accent max-md:text-blue-400 shrink-0 mt-0.5 max-md:mt-0"
+                  className={isAbout ? "text-accent max-md:text-slate-400 shrink-0 mt-0.5 max-md:mt-0" : "text-accent max-md:text-blue-400 shrink-0 mt-0.5 max-md:mt-0"}
                   aria-hidden="true"
                 />
                 <span>{office.addressLines.join(", ")}</span>
@@ -256,7 +259,7 @@ export default function Footer() {
                 <Mail
                   size={16}
                   strokeWidth={1.5}
-                  className="text-accent max-md:text-blue-400 shrink-0"
+                  className={isAbout ? "text-accent max-md:text-slate-400 shrink-0" : "text-accent max-md:text-blue-400 shrink-0"}
                   aria-hidden="true"
                 />
                 <span className="break-all">{office.email}</span>
@@ -270,7 +273,7 @@ export default function Footer() {
                 <Phone
                   size={16}
                   strokeWidth={1.5}
-                  className="text-accent max-md:text-blue-400 shrink-0"
+                  className={isAbout ? "text-accent max-md:text-slate-400 shrink-0" : "text-accent max-md:text-blue-400 shrink-0"}
                   aria-hidden="true"
                 />
                 <span>{office.phone}</span>
