@@ -1,8 +1,68 @@
 "use client";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, Sparkles, Target, Shield, Zap, Globe } from "lucide-react";
+
+function RevealOnView({
+  children,
+  delayMs = 0,
+  className = "",
+}: {
+  children: ReactNode;
+  delayMs?: number;
+  className?: string;
+}) {
+  const ref = useRef<HTMLDivElement>(null);
+  const shouldReduceMotion = useReducedMotion();
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    if (shouldReduceMotion) {
+      setVisible(true);
+      return;
+    }
+    const el = ref.current;
+    if (!el || typeof IntersectionObserver === "undefined") {
+      setVisible(true);
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            setVisible(true);
+            observer.unobserve(entry.target);
+            observer.disconnect();
+            break;
+          }
+        }
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [shouldReduceMotion]);
+
+  const isShown = shouldReduceMotion || visible;
+
+  return (
+    <div
+      ref={ref}
+      className={className}
+      style={{
+        opacity: isShown ? 1 : 0,
+        transform: isShown ? "translate3d(0, 0, 0)" : "translate3d(0, 10px, 0)",
+        transition: shouldReduceMotion
+          ? "none"
+          : `opacity 260ms cubic-bezier(0.22, 1, 0.36, 1) ${delayMs}ms, transform 260ms cubic-bezier(0.22, 1, 0.36, 1) ${delayMs}ms`,
+      }}
+    >
+      {children}
+    </div>
+  );
+}
 
 const milestones = [
   {
@@ -155,11 +215,54 @@ export default function AboutPage() {
       </section>
 
       {/* Story Section */}
-      <section
-        id="story"
-        style={{ padding: "140px 24px", backgroundColor: "#ffffff", position: "relative" }}
-      >
-        <div style={{ maxWidth: 1280, margin: "0 auto" }}>
+      <section id="story" className="about-story-section">
+        {/* Mobile (<768px) */}
+        <div className="md:hidden">
+          <p className="about-mob-eyebrow">Our journey</p>
+          <h2 className="about-mob-h2">
+            Defining the Gold Standard{" "}
+            <span className="text-slate-500">in Fabrication</span>
+          </h2>
+          <p className="about-mob-p">
+            Metalplanz was founded with a singular belief: that manufacturing excellence
+            shouldn&apos;t be a compromise. We rapidly evolved by prioritizing long-term
+            client trust over short-term gains.
+          </p>
+          <p className="about-mob-p-last">
+            Every component we craft reflects our obsession with accuracy. Our facility is
+            more than just a shop—it&apos;s a hub of engineering innovation where complex
+            challenges meet elegant solutions.
+          </p>
+
+          <div className="about-mob-timeline">
+            <div aria-hidden="true" className="about-mob-timeline-track" />
+            <div className="about-mob-timeline-list">
+              {milestones.map((m, i) => {
+                const isLatest = i === milestones.length - 1;
+                return (
+                  <RevealOnView key={`mob-${m.year}`} delayMs={i * 50}>
+                    <div style={{ position: "relative" }}>
+                      <div
+                        aria-hidden="true"
+                        className="about-mob-timeline-node"
+                        style={{
+                          backgroundColor: isLatest ? "#e8720a" : "#ffffff",
+                          border: isLatest ? "2px solid #e8720a" : "2px solid #94a3b8",
+                        }}
+                      />
+                      <span className="about-mob-timeline-year">{m.year}</span>
+                      <h3 className="about-mob-timeline-title">{m.title}</h3>
+                      <p className="about-mob-timeline-desc">{m.desc}</p>
+                    </div>
+                  </RevealOnView>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+
+        {/* Desktop (>=768px pixel-identical) */}
+        <div className="hidden md:block" style={{ maxWidth: 1280, margin: "0 auto" }}>
           <div
             style={{
               display: "grid",

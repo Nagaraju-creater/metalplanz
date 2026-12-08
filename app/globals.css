@@ -822,6 +822,87 @@ body {
   color: #cbd5e1;
   max-width: 680px;
 }
+.about-story-section {
+  padding: 56px 20px;
+  background-color: #ffffff;
+  position: relative;
+}
+.about-mob-eyebrow {
+  font-size: 13px;
+  line-height: 1.3;
+  font-weight: 500;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+.about-mob-h2 {
+  font-size: 28px;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+.about-mob-p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #475569;
+  margin-bottom: 12px;
+}
+.about-mob-p-last {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #475569;
+  margin-bottom: 28px;
+}
+.about-mob-timeline {
+  position: relative;
+  padding-left: 28px;
+}
+.about-mob-timeline-track {
+  position: absolute;
+  left: 5px;
+  top: 7px;
+  bottom: 7px;
+  width: 1px;
+  background-color: #e2e8f0;
+}
+.about-mob-timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.about-mob-timeline-node {
+  position: absolute;
+  left: -28px;
+  top: 4px;
+  width: 12px;
+  height: 12px;
+  border-radius: 9999px;
+  z-index: 2;
+}
+.about-mob-timeline-year {
+  display: block;
+  font-size: 13px;
+  line-height: 1.3;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: #64748b;
+  margin-bottom: 2px;
+}
+.about-mob-timeline-title {
+  font-size: 17px;
+  line-height: 1.25;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+.about-mob-timeline-desc {
+  font-size: 15px;
+  line-height: 1.5;
+  color: #475569;
+  margin: 0;
+}
 @media (min-width: 768px) {
   .about-shell {
     padding-top: 80px;
@@ -841,5 +922,8 @@ body {
     font-size: 22px;
     line-height: 1.6;
     color: rgba(255, 255, 255, 0.7);
+  }
+  .about-story-section {
+    padding: 140px 24px;
   }
 }
