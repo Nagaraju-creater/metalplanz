@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import Image from "next/image";
-import { motion } from "framer-motion";
+import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, Sparkles, Target, Shield, Zap, Globe } from "lucide-react";
 
 const milestones = [
@@ -58,19 +58,14 @@ const principles = [
 ];
 
 export default function AboutPage() {
+  const shouldReduceMotion = useReducedMotion();
+
   return (
-    <main style={{ minHeight: "100vh", paddingTop: 80, backgroundColor: "#ffffff" }}>
-      <div style={{ height: 20 }} />
+    <div className="about-shell">
+      <div className="hidden md:block" style={{ height: 20 }} />
 
       {/* Hero */}
-      <section
-        style={{
-          position: "relative",
-          padding: "100px 24px 140px",
-          backgroundColor: "#0f172a",
-          overflow: "hidden",
-        }}
-      >
+      <section className="about-hero">
         <div style={{ position: "absolute", inset: 0, zIndex: 1 }}>
           <Image
             src="/hero/industrial-3.png"
@@ -78,19 +73,27 @@ export default function AboutPage() {
             fill
             priority
             sizes="100vw"
-            style={{ objectFit: "cover", opacity: 0.25 }}
+            className="object-cover opacity-35 md:opacity-25"
           />
           <div
+            aria-hidden="true"
+            className="md:hidden absolute inset-0"
             style={{
-              position: "absolute",
-              inset: 0,
+              background:
+                "linear-gradient(180deg, rgba(10, 14, 26, 0.72) 0%, rgba(10, 14, 26, 0.82) 55%, rgba(10, 14, 26, 0.95) 100%)",
+            }}
+          />
+          <div
+            aria-hidden="true"
+            className="hidden md:block absolute inset-0"
+            style={{
               background: "linear-gradient(to right, #0f172a 30%, transparent 100%)",
             }}
           />
           <div
+            aria-hidden="true"
+            className="hidden md:block absolute inset-0"
             style={{
-              position: "absolute",
-              inset: 0,
               background:
                 "linear-gradient(to bottom, #0f172a 0%, transparent 20%, transparent 80%, #0f172a 100%)",
             }}
@@ -99,12 +102,14 @@ export default function AboutPage() {
 
         <div style={{ maxWidth: 1280, margin: "0 auto", position: "relative", zIndex: 10 }}>
           <div style={{ maxWidth: 896 }}>
+            <p className="md:hidden about-hero-eyebrow">About Metalplanz</p>
+
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
+              className="hidden md:inline-flex"
               style={{
-                display: "inline-flex",
                 alignItems: "center",
                 gap: 8,
                 padding: "8px 20px",
@@ -124,42 +129,22 @@ export default function AboutPage() {
             </motion.div>
 
             <motion.h1
-              initial={{ opacity: 0, y: 20 }}
+              initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              style={{
-                fontSize: "clamp(44px, 8vw, 76px)",
-                lineHeight: 1.05,
-                fontWeight: 900,
-                color: "#ffffff",
-                marginBottom: 40,
-                letterSpacing: "-0.03em",
-              }}
+              className="about-hero-h1 max-md:!opacity-100 max-md:!transform-none"
             >
               Engineered on <br />
-              <span
-                style={{
-                  background: "linear-gradient(135deg, #e8720a 0%, #ff8c2a 100%)",
-                  WebkitBackgroundClip: "text",
-                  WebkitTextFillColor: "transparent",
-                  backgroundClip: "text",
-                }}
-              >
+              <span className="text-[#e8720a] md:bg-gradient-to-br md:from-[#e8720a] md:to-[#ff8c2a] md:bg-clip-text md:[-webkit-text-fill-color:transparent]">
                 Precision &amp; Trust
               </span>
             </motion.h1>
 
             <motion.p
-              initial={{ opacity: 0, y: 20 }}
+              initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.4 }}
-              style={{
-                fontSize: 22,
-                lineHeight: 1.6,
-                color: "rgba(255, 255, 255, 0.7)",
-                maxWidth: 680,
-                fontWeight: 400,
-              }}
+              className="about-hero-p max-md:!opacity-100 max-md:!transform-none"
             >
               Since 2020, we&apos;ve transformed from a focused fabrication shop into a global
               leader in precision metal solutions. Our journey is defined by pushing the limits
@@ -517,6 +502,6 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
-    </main>
+    </div>
   );
 }
