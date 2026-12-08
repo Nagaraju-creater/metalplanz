@@ -20,15 +20,9 @@ function RevealOnView({
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    if (shouldReduceMotion) {
-      setVisible(true);
-      return;
-    }
+    if (shouldReduceMotion) return;
     const el = ref.current;
-    if (!el || typeof IntersectionObserver === "undefined") {
-      setVisible(true);
-      return;
-    }
+    if (!el || typeof IntersectionObserver === "undefined") return;
     const observer = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
