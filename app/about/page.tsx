@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { motion, useReducedMotion } from "framer-motion";
+import { motion, animate, useReducedMotion } from "framer-motion";
 import { ArrowRight, Sparkles, Target, Shield, Zap, Globe } from "lucide-react";
 
 function RevealOnView({
@@ -88,11 +88,77 @@ const milestones = [
 ];
 
 const stats = [
-  { value: "0.01mm", label: "Precision", sub: "Tolerance" },
-  { value: "4+", label: "Expertise", sub: "Years" },
-  { value: "40+", label: "Global Reach", sub: "Countries" },
-  { value: "100%", label: "Quality Scale", sub: "Inspection" },
+  { value: "0.01mm", numValue: 0.01, decimals: 2, unit: "mm", label: "Precision", sub: "Tolerance" },
+  { value: "4+", numValue: 4, decimals: 0, unit: "+", label: "Expertise", sub: "Years" },
+  { value: "40+", numValue: 40, decimals: 0, unit: "+", label: "Global Reach", sub: "Countries" },
+  { value: "100%", numValue: 100, decimals: 0, unit: "%", label: "Quality Scale", sub: "Inspection" },
 ];
+
+function MobileStatCell({
+  stat,
+  index,
+}: {
+  stat: (typeof stats)[number];
+  index: number;
+}) {
+  const shouldReduceMotion = useReducedMotion();
+  const [display, setDisplay] = useState(stat.numValue);
+  const cellRef = useRef<HTMLDivElement>(null);
+  const animatedRef = useRef(false);
+
+  useEffect(() => {
+    if (shouldReduceMotion || animatedRef.current) return;
+    const el = cellRef.current;
+    if (!el || typeof IntersectionObserver === "undefined") return;
+
+    let controls: { stop: () => void } | null = null;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting && !animatedRef.current) {
+            animatedRef.current = true;
+            observer.unobserve(entry.target);
+            observer.disconnect();
+            controls = animate(0, stat.numValue, {
+              duration: 0.9,
+              ease: [0.22, 1, 0.36, 1],
+              onUpdate: (v) => setDisplay(v),
+            });
+            break;
+          }
+        }
+      },
+      { threshold: 0.25 }
+    );
+    observer.observe(el);
+    return () => {
+      observer.disconnect();
+      controls?.stop();
+    };
+  }, [stat.numValue, shouldReduceMotion]);
+
+  const activeVal = shouldReduceMotion ? stat.numValue : display;
+  const formatted =
+    stat.decimals > 0
+      ? activeVal.toFixed(stat.decimals)
+      : String(Math.round(activeVal));
+
+  const borderStyle: React.CSSProperties = {
+    borderRight: index % 2 === 0 ? "1px solid #e2e8f0" : undefined,
+    borderBottom: index < 2 ? "1px solid #e2e8f0" : undefined,
+  };
+
+  return (
+    <div ref={cellRef} className="about-mob-stat-cell" style={borderStyle}>
+      <div className="about-mob-stat-val">
+        <span>{formatted}</span>
+        <span className="about-mob-stat-unit">{stat.unit}</span>
+      </div>
+      <div className="about-mob-stat-label">{stat.label}</div>
+      <div className="about-mob-stat-sub">{stat.sub}</div>
+    </div>
+  );
+}
 
 const principles = [
   {
@@ -395,15 +461,18 @@ export default function AboutPage() {
       </section>
 
       {/* Stats Band */}
-      <section
-        style={{
-          backgroundColor: "#f8fafc",
-          padding: "100px 24px",
-          borderTop: "1px solid #e2e8f0",
-          borderBottom: "1px solid #e2e8f0",
-        }}
-      >
-        <div style={{ maxWidth: 1280, margin: "0 auto" }}>
+      <section className="about-stats-section">
+        {/* Mobile (<768px): 2x2 hairline grid */}
+        <div className="md:hidden">
+          <div className="about-mob-stats-grid">
+            {stats.map((s, idx) => (
+              <MobileStatCell key={`mob-${s.label}`} stat={s} index={idx} />
+            ))}
+          </div>
+        </div>
+
+        {/* Desktop (>=768px pixel-identical) */}
+        <div className="hidden md:block" style={{ maxWidth: 1280, margin: "0 auto" }}>
           <div
             style={{
               display: "grid",

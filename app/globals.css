@@ -903,6 +903,56 @@ body {
   color: #475569;
   margin: 0;
 }
+.about-stats-section {
+  background-color: #f8fafc;
+  padding: 56px 20px;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+}
+.about-mob-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+.about-mob-stat-cell {
+  padding: 20px 16px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+.about-mob-stat-val {
+  font-size: 36px;
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+.about-mob-stat-unit {
+  font-size: 20px;
+  font-weight: 500;
+  color: #64748b;
+  margin-left: 2px;
+}
+.about-mob-stat-label {
+  font-size: 13px;
+  line-height: 1.35;
+  font-weight: 600;
+  color: #475569;
+}
+.about-mob-stat-sub {
+  font-size: 13px;
+  line-height: 1.35;
+  font-weight: 400;
+  color: #475569;
+  margin-top: 2px;
+}
 @media (min-width: 768px) {
   .about-shell {
     padding-top: 80px;
@@ -925,5 +975,8 @@ body {
   }
   .about-story-section {
     padding: 140px 24px;
+  }
+  .about-stats-section {
+    padding: 100px 24px;
   }
 }
