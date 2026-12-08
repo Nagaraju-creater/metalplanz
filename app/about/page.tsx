@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { motion, animate, useReducedMotion } from "framer-motion";
 import { ArrowRight, Sparkles, Target, Shield, Zap, Globe } from "lucide-react";
+import { Button } from "@/components/ui/MobileSystem";
 
 function RevealOnView({
   children,
@@ -622,8 +623,41 @@ export default function AboutPage() {
       </section>
 
       {/* CTA */}
-      <section style={{ padding: "100px 24px", backgroundColor: "#ffffff" }}>
+      <section className="about-cta-section">
+        {/* Mobile (<768px): unified dark card, no glow blob, equal 48px full-width buttons */}
+        <div id="about-cta" data-cta-section="true" className="md:hidden">
+          <RevealOnView>
+            <div className="about-mob-cta-card">
+              <h2 className="about-mob-cta-h2">
+                Ready to Engineer{" "}
+                <span className="text-slate-400">the Next Breakthrough?</span>
+              </h2>
+              <p className="about-mob-cta-p">
+                Join our global network of industrial partners and experience fabrication at
+                the limits of precision.
+              </p>
+              <div className="about-mob-cta-actions">
+                <Button variant="primary" href="/contact" fullWidth>
+                  Get a Free Quote
+                </Button>
+                <Button
+                  variant="ghost"
+                  tone="dark"
+                  href="/solutions"
+                  fullWidth
+                  showArrow={false}
+                  className="border border-white/15"
+                >
+                  Learn More
+                </Button>
+              </div>
+            </div>
+          </RevealOnView>
+        </div>
+
+        {/* Desktop (>=768px pixel-identical) */}
         <div
+          className="hidden md:block"
           style={{
             maxWidth: 1280,
             margin: "0 auto",
