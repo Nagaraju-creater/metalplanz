@@ -512,8 +512,39 @@ export default function AboutPage() {
       </section>
 
       {/* Values */}
-      <section id="values" style={{ padding: "140px 24px", backgroundColor: "#ffffff" }}>
-        <div style={{ maxWidth: 1280, margin: "0 auto" }}>
+      <section id="values" className="about-values-section">
+        {/* Mobile (<768px): left-aligned heading + single bordered container with 4 compact rows */}
+        <div className="md:hidden">
+          <h2 className="about-mob-h2" style={{ marginBottom: 24 }}>
+            The Principles <span className="text-slate-500">Drive Us</span>
+          </h2>
+
+          <RevealOnView>
+            <div className="about-mob-principles-card">
+              {principles.map((p, idx) => (
+                <div
+                  key={`mob-${p.title}`}
+                  className="about-mob-principle-row"
+                  style={{
+                    borderBottom:
+                      idx < principles.length - 1 ? "1px solid #e2e8f0" : undefined,
+                  }}
+                >
+                  <span aria-hidden="true" className="about-mob-principle-icon">
+                    <p.icon size={16} strokeWidth={1.5} />
+                  </span>
+                  <div style={{ minWidth: 0, flex: 1 }}>
+                    <h3 className="about-mob-principle-title">{p.title}</h3>
+                    <p className="about-mob-principle-desc">{p.desc}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </RevealOnView>
+        </div>
+
+        {/* Desktop (>=768px pixel-identical) */}
+        <div className="hidden md:block" style={{ maxWidth: 1280, margin: "0 auto" }}>
           <div style={{ textAlign: "center", marginBottom: 80 }}>
             <h2
               style={{
