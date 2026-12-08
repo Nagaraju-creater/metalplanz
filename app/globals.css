@@ -815,6 +815,9 @@ body {
   color: #ffffff;
   margin-bottom: 20px;
 }
+.about-hero-accent {
+  color: #e8720a;
+}
 .about-hero-p {
   font-size: 16px;
   line-height: 1.5;
@@ -1053,6 +1056,12 @@ body {
     font-weight: 900;
     letter-spacing: -0.03em;
     margin-bottom: 40px;
+  }
+  .about-hero-accent {
+    background: linear-gradient(135deg, #e8720a 0%, #ff8c2a 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
   }
   .about-hero-p {
     font-size: 22px;

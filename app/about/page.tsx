@@ -256,7 +256,7 @@ export default function AboutPage() {
               className="about-hero-h1 max-md:!opacity-100 max-md:!transform-none"
             >
               Engineered on <br />
-              <span className="text-[#e8720a] md:bg-gradient-to-br md:from-[#e8720a] md:to-[#ff8c2a] md:bg-clip-text md:[-webkit-text-fill-color:transparent]">
+              <span className="about-hero-accent">
                 Precision &amp; Trust
               </span>
             </motion.h1>
