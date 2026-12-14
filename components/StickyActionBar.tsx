@@ -17,7 +17,8 @@ export default function StickyActionBar() {
     pathname === "/about" ||
     pathname === "/solutions" ||
     pathname === "/process" ||
-    pathname === "/rd";
+    pathname === "/rd" ||
+    pathname === "/contact";
   const { isDrawerOpen } = useMobileNavState();
   const shouldReduceMotion = useReducedMotion();
   const [pastHero, setPastHero] = useState(false);

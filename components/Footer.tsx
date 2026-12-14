@@ -53,7 +53,8 @@ export default function Footer() {
     pathname === "/about" ||
     pathname === "/solutions" ||
     pathname === "/process" ||
-    pathname === "/rd";
+    pathname === "/rd" ||
+    pathname === "/contact";
   const shouldReduceMotion = useReducedMotion();
   const [openGroup, setOpenGroup] = useState<string | null>("core");
 
