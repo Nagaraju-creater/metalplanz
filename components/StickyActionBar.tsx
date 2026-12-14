@@ -14,7 +14,10 @@ const WHATSAPP_HREF =
 export default function StickyActionBar() {
   const pathname = usePathname();
   const isPolishedRoute =
-    pathname === "/about" || pathname === "/solutions" || pathname === "/process";
+    pathname === "/about" ||
+    pathname === "/solutions" ||
+    pathname === "/process" ||
+    pathname === "/rd";
   const { isDrawerOpen } = useMobileNavState();
   const shouldReduceMotion = useReducedMotion();
   const [pastHero, setPastHero] = useState(false);

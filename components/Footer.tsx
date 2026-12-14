@@ -50,7 +50,10 @@ const MOBILE_FOOTER_GROUPS = [
 export default function Footer() {
   const pathname = usePathname();
   const isPolishedRoute =
-    pathname === "/about" || pathname === "/solutions" || pathname === "/process";
+    pathname === "/about" ||
+    pathname === "/solutions" ||
+    pathname === "/process" ||
+    pathname === "/rd";
   const shouldReduceMotion = useReducedMotion();
   const [openGroup, setOpenGroup] = useState<string | null>("core");
 
