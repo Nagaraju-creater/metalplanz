@@ -309,13 +309,6 @@ export default function RDClient() {
                     />
                   </motion.div>
                 </AnimatePresence>
-
-                <span
-                  className="absolute top-3 left-3 z-10 font-mono text-[12px] font-medium text-slate-200 bg-[#0a0e1a]/80 backdrop-blur-md border border-white/15"
-                  style={{ borderRadius: 999, padding: "4px 10px" }}
-                >
-                  {String(selected + 1).padStart(2, "0")} / 0{simulations.length}
-                </span>
               </div>
 
               <div className="rd-mob-sim-body">
