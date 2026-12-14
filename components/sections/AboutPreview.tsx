@@ -11,6 +11,8 @@ import {
   Cog,
   Box,
   Wrench,
+  ArrowRight,
+  CheckCircle2,
 } from "lucide-react";
 import {
   Button,
@@ -50,6 +52,23 @@ const stats = [
   { value: 18, suffix: "+", label: "Global Clients", color: "#3b82f6" },
   { value: 5, suffix: "+", label: "Years Experience", color: "#e8720a" },
 ];
+
+const XL_CAPABILITY_NOTES: Record<string, string> = {
+  "R&D and Design Support":
+    "FEA stress simulation, solidification modeling, and pattern gating design.",
+  "Investment Casting":
+    "Lost-wax ceramic shell components held to ISO 8062 ±0.1mm repeatability.",
+  "Sand Casting":
+    "Green-sand and resin-bonded heavy iron & steel housings with high structural mass.",
+  Forging:
+    "Closed- and open-die hot forgings engineered for dense, continuous grain flow.",
+  "Precision Machining":
+    "Multi-face 5-axis simultaneous milling, boring, and automated CMM inspection.",
+  HPDC:
+    "High-pressure aluminum die castings with thin-wall ribs and integral thermal paths.",
+  "Pipes & Fittings":
+    "Pressure-tested flanges, manifold couplings, and industrial fluid connectors.",
+};
 
 function StatCounter({
   value,
@@ -254,9 +273,9 @@ export default function AboutPreview() {
         </motion.div>
       </div>
 
-      {/* Desktop View (>=1024px pixel-identical) */}
+      {/* Tablet/Small-Desktop View (1024px..1279px pixel-identical) */}
       <div
-        className="hidden lg:block"
+        className="hidden lg:block xl:hidden"
         style={{
           maxWidth: "1280px",
           margin: "0 auto",
@@ -539,6 +558,183 @@ export default function AboutPreview() {
               </div>
             </div>
           </motion.div>
+        </div>
+      </div>
+
+      {/* Desktop Integrated Engineering Manifesto (>=1280px) */}
+      <div className="hidden xl:block">
+        <div className="hx-band-white">
+          <div className="hx-wrap">
+            <div className="hx-about-grid">
+              {/* Left Interactive Capability Index Panel */}
+              <div className="hx-about-dark-panel">
+                <div>
+                  <div
+                    className="flex items-center justify-between"
+                    style={{ marginBottom: 14 }}
+                  >
+                    <span className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.12em] text-slate-400">
+                      Core Capability Stack
+                    </span>
+                    <span
+                      className="font-mono text-[11px] font-medium text-accent rounded-full border border-accent/35 bg-accent/10"
+                      style={{ padding: "3px 10px" }}
+                    >
+                      ISO 9001:2015
+                    </span>
+                  </div>
+
+                  <div className="flex flex-col" style={{ gap: 8 }}>
+                    {MOBILE_CAPABILITIES.map((cap, idx) => {
+                      const CapIcon = cap.icon;
+                      const isSel = idx === activeIndex;
+                      return (
+                        <button
+                          key={`xl-cap-${cap.name}`}
+                          type="button"
+                          aria-pressed={isSel}
+                          data-active={isSel ? "true" : "false"}
+                          onMouseEnter={() => setHovered(idx)}
+                          onMouseLeave={() => setHovered(null)}
+                          onClick={() => setActiveIndex(idx)}
+                          className="hx-about-cap-item focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                        >
+                          <div className="flex items-center" style={{ gap: 12 }}>
+                            <span
+                              className="w-8 h-8 rounded-lg flex items-center justify-center shrink-0 transition-colors"
+                              style={{
+                                backgroundColor: isSel
+                                  ? "#e8720a"
+                                  : "rgba(255,255,255,0.06)",
+                                color: isSel ? "#ffffff" : "#cbd5e1",
+                              }}
+                              aria-hidden="true"
+                            >
+                              <CapIcon size={16} strokeWidth={1.6} />
+                            </span>
+                            <span
+                              className="font-semibold text-[14px]"
+                              style={{ color: isSel ? "#ffffff" : "#e2e8f0" }}
+                            >
+                              {cap.name}
+                            </span>
+                          </div>
+                          <ArrowRight
+                            size={14}
+                            aria-hidden="true"
+                            style={{
+                              color: isSel ? "#ff9b42" : "#64748b",
+                              opacity: isSel ? 1 : 0.45,
+                            }}
+                          />
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                <div
+                  className="border-t border-white/10 flex items-start"
+                  style={{ paddingTop: 14, gap: 10 }}
+                >
+                  <CheckCircle2
+                    size={16}
+                    className="text-accent shrink-0 mt-0.5"
+                    aria-hidden="true"
+                  />
+                  <p
+                    className="text-slate-300"
+                    style={{ fontSize: 13.5, lineHeight: 1.5, margin: 0 }}
+                  >
+                    {
+                      XL_CAPABILITY_NOTES[
+                        MOBILE_CAPABILITIES[
+                          hovered !== null ? hovered : activeIndex
+                        ]?.name || "Investment Casting"
+                      ]
+                    }
+                  </p>
+                </div>
+              </div>
+
+              {/* Right Editorial Story & Hairline KPI Bar */}
+              <div
+                className="flex flex-col justify-between"
+                style={{ gap: 28 }}
+              >
+                <div>
+                  <p className="hx-eyebrow">Get To Know Us</p>
+                  <h2 className="hx-h2" style={{ marginBottom: 16 }}>
+                    Your Trusted{" "}
+                    <span className="text-accent">Manufacturing</span> Partner
+                  </h2>
+                  <p
+                    className="text-slate-600"
+                    style={{ fontSize: 16, lineHeight: 1.65, marginBottom: 24 }}
+                  >
+                    Metalplanz delivers precision engineering and resilient global
+                    supply chain solutions—combining 5+ years of plant operations
+                    with over 200 combined engineering years across casting, forging,
+                    and multi-axis CNC machining.
+                  </p>
+
+                  <div
+                    className="border-l-2 border-accent bg-slate-50"
+                    style={{
+                      padding: "14px 18px",
+                      borderRadius: "0 12px 12px 0",
+                      marginBottom: 24,
+                    }}
+                  >
+                    <p
+                      className="text-slate-900 font-semibold"
+                      style={{ fontSize: 15.5, lineHeight: 1.4, margin: 0 }}
+                    >
+                      Strategic Partnership for Engineered Components
+                    </p>
+                  </div>
+
+                  <Link
+                    href="/about"
+                    className="group inline-flex items-center min-h-12 rounded-xl bg-[#e8720a] text-white font-semibold text-[15px] hover:bg-[#d46506] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    style={{ padding: "12px 24px", gap: 10, textDecoration: "none" }}
+                  >
+                    <span>Discover Our Story</span>
+                    <ArrowRight
+                      size={16}
+                      className="group-hover:translate-x-0.5 transition-transform"
+                      aria-hidden="true"
+                    />
+                  </Link>
+                </div>
+
+                <div className="hx-about-kpis">
+                  {stats.map((s) => (
+                    <div key={`xl-kpi-${s.label}`} className="hx-about-kpi-cell">
+                      <div
+                        className="font-extrabold text-slate-900"
+                        style={{
+                          fontSize: 30,
+                          lineHeight: 1.05,
+                          fontVariantNumeric: "tabular-nums",
+                          letterSpacing: "-0.02em",
+                        }}
+                      >
+                        {s.value}
+                        <span className="text-accent">{s.suffix}</span>
+                      </div>
+                      <p
+                        className="text-slate-600 font-medium"
+                        style={{ fontSize: 12.5, lineHeight: 1.35, marginTop: 6 }}
+                      >
+                        {s.label}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>

@@ -105,9 +105,9 @@ export default function IndustriesGrid() {
         </div>
       </div>
 
-      {/* Desktop View (>=1024px pixel-identical) */}
+      {/* Tablet/Small-Desktop View (1024px..1279px preserved pixel-identical) */}
       <div
-        className="hidden lg:block px-mobile"
+        className="hidden lg:block xl:hidden px-mobile"
         style={{
           paddingTop: "clamp(64px, 10vh, 120px)",
           paddingBottom: "clamp(64px, 10vh, 120px)",
@@ -291,6 +291,76 @@ export default function IndustriesGrid() {
           })}
         </div>
       </div>
+      </div>
+
+      {/* Desktop Architecture Grid (>=1280px) */}
+      <div className="hidden xl:block">
+        <div className="hx-band-slate">
+          <div className="hx-wrap">
+            <div className="hx-header-row">
+              <div>
+                <p className="hx-eyebrow">Industries Served</p>
+                <h2 className="hx-h2">Providing Excellence Across Sectors</h2>
+                <p className="hx-lead">
+                  Safety-critical castings, forgings, and CNC-machined assemblies built to
+                  sector-specific global compliance standards.
+                </p>
+              </div>
+              <Link href="/solutions" className="hx-outline-link">
+                <span>Explore Sector Solutions</span>
+                <ArrowRight size={15} className="text-accent" aria-hidden="true" />
+              </Link>
+            </div>
+
+            <div className="hx-sectors-matrix">
+              {INDUSTRIES.map((item) => {
+                const Icon = INDUSTRY_ICONS[item.icon];
+                return (
+                  <Link
+                    key={`xl-${item.slug}`}
+                    href={`/solutions#${item.slug}`}
+                    aria-label={`View ${item.title} solutions`}
+                    className="group hx-sector-cell focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-accent"
+                  >
+                    <div
+                      className="flex items-center justify-between w-full"
+                      style={{ marginBottom: 20 }}
+                    >
+                      <span className="hx-sector-icon" aria-hidden="true">
+                        <Icon size={19} strokeWidth={1.65} />
+                      </span>
+                      <ArrowRight
+                        size={15}
+                        aria-hidden="true"
+                        className="text-slate-400 group-hover:text-accent group-hover:translate-x-0.5 transition-all"
+                      />
+                    </div>
+
+                    <div>
+                      <h3
+                        className="text-slate-900 font-bold group-hover:text-slate-950"
+                        style={{
+                          fontSize: 18,
+                          lineHeight: 1.25,
+                          letterSpacing: "-0.015em",
+                          marginBottom: 8,
+                        }}
+                      >
+                        {item.title}
+                      </h3>
+                      <p
+                        className="text-slate-600"
+                        style={{ fontSize: 14, lineHeight: 1.55, margin: 0 }}
+                      >
+                        {item.shortDescription}
+                      </p>
+                    </div>
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
