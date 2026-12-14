@@ -13,7 +13,12 @@ const WHATSAPP_HREF =
 
 export default function StickyActionBar() {
   const pathname = usePathname();
-  const isAbout = pathname === "/about";
+  const isPolishedRoute =
+    pathname === "/about" ||
+    pathname === "/solutions" ||
+    pathname === "/process" ||
+    pathname === "/rd" ||
+    pathname === "/contact";
   const { isDrawerOpen } = useMobileNavState();
   const shouldReduceMotion = useReducedMotion();
   const [pastHero, setPastHero] = useState(false);
@@ -134,7 +139,7 @@ export default function StickyActionBar() {
             style={{ borderRadius: 12 }}
             className="mob-sticky-call md:hidden h-11 bg-slate-50 border border-slate-200 text-slate-900 font-semibold text-[14px] inline-flex items-center justify-center gap-1.5 shrink-0 active:scale-[0.98] active:bg-slate-100 transition-[transform,background-color] duration-150 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
           >
-            <Phone size={15} strokeWidth={1.75} className={isAbout ? "text-slate-600 shrink-0" : "text-blue-700 shrink-0"} aria-hidden="true" />
+            <Phone size={15} strokeWidth={1.75} className={isPolishedRoute ? "text-slate-600 shrink-0" : "text-blue-700 shrink-0"} aria-hidden="true" />
             <span>Call</span>
           </a>
 

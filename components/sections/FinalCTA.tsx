@@ -1,10 +1,13 @@
 "use client";
+import { usePathname } from "next/navigation";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, Shield, CircleCheck, Phone } from "lucide-react";
 import Link from "next/link";
 import { Button, MP_EASE, SectionHeader } from "@/components/ui/MobileSystem";
 
 export default function FinalCTA() {
+  const pathname = usePathname();
+  const isRdRoute = pathname === "/rd";
   const shouldReduceMotion = useReducedMotion();
 
   return (
@@ -75,7 +78,11 @@ export default function FinalCTA() {
                   <Phone
                     size={16}
                     strokeWidth={1.5}
-                    className="text-slate-300 max-md:text-blue-400"
+                    className={
+                      isRdRoute
+                        ? "text-slate-300 max-md:text-slate-400"
+                        : "text-slate-300 max-md:text-blue-400"
+                    }
                     aria-hidden="true"
                   />
                 }
@@ -92,7 +99,11 @@ export default function FinalCTA() {
                 <Shield
                   size={15}
                   strokeWidth={1.5}
-                  className="text-slate-400 max-md:text-blue-400 shrink-0"
+                  className={
+                    isRdRoute
+                      ? "text-slate-400 max-md:text-slate-400 shrink-0"
+                      : "text-slate-400 max-md:text-blue-400 shrink-0"
+                  }
                   aria-hidden="true"
                 />
                 <span>Secured Partner</span>
@@ -101,7 +112,11 @@ export default function FinalCTA() {
                 <CircleCheck
                   size={15}
                   strokeWidth={1.5}
-                  className="text-slate-400 max-md:text-blue-400 shrink-0"
+                  className={
+                    isRdRoute
+                      ? "text-slate-400 max-md:text-slate-400 shrink-0"
+                      : "text-slate-400 max-md:text-blue-400 shrink-0"
+                  }
                   aria-hidden="true"
                 />
                 <span>Verified Quality</span>
