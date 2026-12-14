@@ -79,6 +79,13 @@ const features = [
   },
 ];
 
+const XL_COMPLIANCE_ITEMS = [
+  { code: "ISO", title: "ISO 9001:2015", meta: "Certified QMS traceability" },
+  { code: "NDT", title: "NDT Certified", meta: "Ultrasonic & MPI inspection" },
+  { code: "ASTM", title: "ASTM / DIN Spec", meta: "Certified mill test reports" },
+  { code: "CMM", title: "CMM Inspected", meta: "±0.01mm coordinate accuracy" },
+];
+
 export default function FeaturesGrid() {
   const [hovered, setHovered] = useState<number | null>(null);
   const shouldReduceMotion = useReducedMotion();
@@ -173,9 +180,9 @@ export default function FeaturesGrid() {
         </div>
       </div>
 
-      {/* Desktop View (>=1024px pixel-identical) */}
+      {/* Tablet/Small-Desktop View (1024px..1279px pixel-identical) */}
       <div
-        className="hidden lg:block"
+        className="hidden lg:block xl:hidden"
         style={{ paddingTop: "120px", paddingBottom: "120px" }}
       >
       <div
@@ -305,6 +312,133 @@ export default function FeaturesGrid() {
           })}
         </div>
       </div>
+      </div>
+
+      {/* Desktop Split Advantage + Compliance Proof Bento (>=1280px) */}
+      <div className="hidden xl:block">
+        <div className="hx-band-slate">
+          <div className="hx-wrap">
+            <div className="hx-adv-layout">
+              {/* Left Column: Engineering Summary + Compliance Standards */}
+              <div className="flex flex-col" style={{ gap: 24 }}>
+                <div>
+                  <p className="hx-eyebrow">Why Partner With Us</p>
+                  <h2 className="hx-h2">The Metalplanz Advantage</h2>
+                  <p className="hx-lead">
+                    We deliver more than individual parts—we back every production lot
+                    with metallurgical traceability, inline metrology, and global logistics.
+                  </p>
+                </div>
+
+                {/* Tabular Metric Strip */}
+                <div
+                  className="grid grid-cols-3 border border-slate-200 bg-white divide-x divide-slate-200"
+                  style={{ borderRadius: 12, overflow: "hidden" }}
+                >
+                  {MOBILE_ADVANTAGE_STATS.map((st) => (
+                    <div key={`xl-adv-st-${st.label}`} style={{ padding: "14px 16px" }}>
+                      <div
+                        className="font-extrabold text-slate-900"
+                        style={{
+                          fontSize: 22,
+                          lineHeight: 1.1,
+                          fontVariantNumeric: "tabular-nums",
+                        }}
+                      >
+                        {st.prefix}
+                        {st.value}
+                        <span className="text-accent">{st.suffix}</span>
+                      </div>
+                      <p
+                        className="text-slate-600"
+                        style={{ fontSize: 12.5, lineHeight: 1.35, marginTop: 4 }}
+                      >
+                        {st.label}
+                      </p>
+                    </div>
+                  ))}
+                </div>
+
+                {/* Desktop Verified Quality & Compliance Matrix (surfaces hidden ProofStrip on desktop) */}
+                <div>
+                  <p
+                    className="font-mono uppercase text-slate-500 font-semibold"
+                    style={{ fontSize: 11.5, letterSpacing: "0.1em", marginBottom: 10 }}
+                  >
+                    Verified Quality Standards
+                  </p>
+                  <div className="hx-proof-matrix">
+                    {XL_COMPLIANCE_ITEMS.map((item) => (
+                      <div key={`xl-proof-${item.code}`} className="hx-proof-cell">
+                        <span
+                          className="w-9 h-9 rounded-lg border border-slate-200 bg-slate-50 inline-flex items-center justify-center font-mono text-[11px] font-bold text-slate-800"
+                          aria-hidden="true"
+                        >
+                          {item.code}
+                        </span>
+                        <div>
+                          <h3
+                            className="text-slate-900 font-semibold"
+                            style={{ fontSize: 15, lineHeight: 1.25, margin: 0 }}
+                          >
+                            {item.title}
+                          </h3>
+                          <p
+                            className="text-slate-500"
+                            style={{ fontSize: 12.5, lineHeight: 1.4, marginTop: 2 }}
+                          >
+                            {item.meta}
+                          </p>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              {/* Right Column: Unified 2x3 Neutral Hairline Bento */}
+              <div className="hx-adv-bento">
+                {features.map((feature, idx) => {
+                  const Icon = feature.icon;
+                  return (
+                    <div key={`xl-feat-${feature.title}`} className="hx-adv-cell">
+                      <div className="flex items-center justify-between">
+                        <span
+                          className="w-10 h-10 rounded-xl border border-slate-200 bg-slate-50 text-slate-800 inline-flex items-center justify-center"
+                          aria-hidden="true"
+                        >
+                          <Icon size={19} strokeWidth={1.65} />
+                        </span>
+                        <span className="font-mono text-[11.5px] font-medium text-slate-400">
+                          0{idx + 1}
+                        </span>
+                      </div>
+                      <div>
+                        <h3
+                          className="text-slate-900 font-bold"
+                          style={{
+                            fontSize: 17.5,
+                            lineHeight: 1.25,
+                            letterSpacing: "-0.015em",
+                            marginBottom: 6,
+                          }}
+                        >
+                          {feature.title}
+                        </h3>
+                        <p
+                          className="text-slate-600"
+                          style={{ fontSize: 14, lineHeight: 1.55, margin: 0 }}
+                        >
+                          {feature.description}
+                        </p>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

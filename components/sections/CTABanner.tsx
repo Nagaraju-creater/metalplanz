@@ -71,8 +71,8 @@ export default function CTABanner() {
         </Card>
       </div>
 
-      {/* Desktop View (>=1024px pixel-identical) */}
-      <div className="hidden lg:block" style={{ paddingTop: 0, paddingBottom: 96 }}>
+      {/* Tablet/Small-Desktop View (1024px..1279px pixel-identical) */}
+      <div className="hidden lg:block xl:hidden" style={{ paddingTop: 0, paddingBottom: 96 }}>
       <div
         style={{
           width: "90%",
@@ -144,6 +144,62 @@ export default function CTABanner() {
           </div>
         </motion.div>
       </div>
+      </div>
+
+      {/* Desktop Architectural Supply Chain Strip (>=1280px) */}
+      <div className="hidden xl:block">
+        <div className="hx-mid-cta-wrap">
+          <div className="hx-wrap">
+            <div className="hx-mid-cta-bar">
+              <div>
+                <p className="hx-eyebrow" style={{ marginBottom: 6 }}>
+                  Technical Supply Chain
+                </p>
+                <h2
+                  className="text-slate-900 font-bold"
+                  style={{
+                    fontSize: 26,
+                    lineHeight: 1.2,
+                    letterSpacing: "-0.02em",
+                    marginBottom: 6,
+                  }}
+                >
+                  Ready to optimize your{" "}
+                  <span className="text-accent">supply chain?</span>
+                </h2>
+                <p
+                  className="text-slate-600"
+                  style={{ fontSize: 15, lineHeight: 1.5, margin: 0 }}
+                >
+                  Partner with Metalplanz for uncompromising quality and precise industrial
+                  components.
+                </p>
+              </div>
+
+              <div className="flex items-center shrink-0" style={{ gap: 12 }}>
+                <Link
+                  href="/contact"
+                  className="group inline-flex items-center min-h-12 rounded-xl bg-[#e8720a] text-white font-semibold text-[15px] hover:bg-[#d46506] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  style={{ padding: "12px 22px", gap: 8, textDecoration: "none" }}
+                >
+                  <span>Contact Sales</span>
+                  <ArrowRight
+                    size={16}
+                    className="group-hover:translate-x-0.5 transition-transform"
+                    aria-hidden="true"
+                  />
+                </Link>
+                <Link
+                  href="/process"
+                  className="inline-flex items-center min-h-12 rounded-xl border border-slate-200 bg-white text-slate-900 font-semibold text-[15px] hover:border-slate-300 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  style={{ padding: "12px 20px", textDecoration: "none" }}
+                >
+                  Our Process
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );

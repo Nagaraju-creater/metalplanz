@@ -938,9 +938,9 @@ export default function ProductGallery() {
             </div>
           )}
 
-          {/* Balanced 2-Column Grid for Remaining Capabilities */}
+          {/* Balanced Grid for Remaining Capabilities (2-col at 1024px, 3-col under home-xl-root >=1280px) */}
           {restDesktop.length > 0 && (
-            <div className="grid grid-cols-2" style={{ gap: 24 }}>
+            <div className="grid grid-cols-2 hx-works-rest-grid" style={{ gap: 24 }}>
               {restDesktop.map((work) => (
                 <article
                   key={`desk-card-${work.id}`}

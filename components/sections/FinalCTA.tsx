@@ -5,9 +5,14 @@ import { ArrowRight, Shield, CircleCheck, Phone } from "lucide-react";
 import Link from "next/link";
 import { Button, MP_EASE, SectionHeader } from "@/components/ui/MobileSystem";
 
-export default function FinalCTA() {
+export default function FinalCTA({
+  variant = "default",
+}: {
+  variant?: "default" | "homeDesktop";
+}) {
   const pathname = usePathname();
   const isRdRoute = pathname === "/rd";
+  const isHomeDesktop = variant === "homeDesktop";
   const shouldReduceMotion = useReducedMotion();
 
   return (
@@ -126,8 +131,11 @@ export default function FinalCTA() {
         </div>
       </div>
 
-      {/* Desktop View (>=1024px pixel-identical) */}
-      <div className="hidden lg:block" style={{ paddingTop: 80, paddingBottom: 80 }}>
+      {/* Desktop View (>=1024px pixel-identical on /rd; scoped xl:hidden on Homepage) */}
+      <div
+        className={isHomeDesktop ? "hidden lg:block xl:hidden" : "hidden lg:block"}
+        style={{ paddingTop: 80, paddingBottom: 80 }}
+      >
       <div style={{ maxWidth: 1280, margin: "0 auto", paddingLeft: 24, paddingRight: 24 }}>
         <motion.div
           initial={{ opacity: 0, y: 40 }}
@@ -270,6 +278,105 @@ export default function FinalCTA() {
         </motion.div>
       </div>
       </div>
+
+      {/* Homepage-Isolated Conversion Architecture (>=1280px ONLY) */}
+      {isHomeDesktop && (
+        <div className="hidden xl:block">
+          <div className="hx-final-band">
+            <div className="hx-wrap">
+              <div className="hx-final-card">
+                <div>
+                  <p
+                    className="font-mono uppercase text-slate-400 font-semibold"
+                    style={{
+                      fontSize: 12,
+                      letterSpacing: "0.14em",
+                      marginBottom: 12,
+                    }}
+                  >
+                    Start Your Project Brief
+                  </p>
+                  <h2
+                    className="text-white font-extrabold"
+                    style={{
+                      fontSize: "clamp(32px, 3vw, 40px)",
+                      lineHeight: 1.12,
+                      letterSpacing: "-0.025em",
+                      marginBottom: 14,
+                    }}
+                  >
+                    Ready to redefine your{" "}
+                    <span className="text-accent">Industrial Strategy?</span>
+                  </h2>
+                  <p
+                    className="text-slate-300"
+                    style={{
+                      fontSize: 16,
+                      lineHeight: 1.6,
+                      maxWidth: "48ch",
+                      marginBottom: 24,
+                    }}
+                  >
+                    Join global enterprises relying on Metalplanz for critical castings,
+                    forgings, and CNC-machined infrastructure components.
+                  </p>
+
+                  <div
+                    className="flex items-center border-t border-white/10"
+                    style={{ paddingTop: 18, gap: 24 }}
+                  >
+                    <div
+                      className="flex items-center text-slate-300 text-[13px] font-medium"
+                      style={{ gap: 8 }}
+                    >
+                      <Shield size={16} className="text-accent" aria-hidden="true" />
+                      <span>Secured Partner</span>
+                    </div>
+                    <div
+                      className="flex items-center text-slate-300 text-[13px] font-medium"
+                      style={{ gap: 8 }}
+                    >
+                      <CircleCheck size={16} className="text-accent" aria-hidden="true" />
+                      <span>Verified Quality</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  className="bg-white/[0.04] border border-white/10 rounded-2xl flex flex-col"
+                  style={{ padding: 24, gap: 12 }}
+                >
+                  <p
+                    className="font-mono text-[11.5px] uppercase tracking-[0.1em] text-slate-400"
+                    style={{ marginBottom: 4 }}
+                  >
+                    Direct Engineering Desk · 24h Turnaround
+                  </p>
+                  <Link
+                    href="/contact"
+                    className="group min-h-12 w-full inline-flex items-center justify-center rounded-xl bg-[#e8720a] text-white font-semibold text-[15.5px] hover:bg-[#d46506] transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    style={{ padding: "12px 20px", gap: 10, textDecoration: "none" }}
+                  >
+                    <span>Get a Custom Quote</span>
+                    <ArrowRight
+                      size={17}
+                      className="group-hover:translate-x-0.5 transition-transform"
+                      aria-hidden="true"
+                    />
+                  </Link>
+                  <Link
+                    href="/solutions"
+                    className="min-h-12 w-full inline-flex items-center justify-center rounded-xl border border-white/15 bg-white/[0.04] text-white font-semibold text-[15px] hover:bg-white/10 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    style={{ padding: "12px 20px", textDecoration: "none" }}
+                  >
+                    Explore Solutions
+                  </Link>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </section>
   );
 }

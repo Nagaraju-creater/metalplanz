@@ -587,7 +587,7 @@ export default function HeroVideoCarousel() {
         )}
 
         {/* Single Responsive Scrim Overlay */}
-        <div aria-hidden="true" className="hero-scrim absolute inset-0 z-10" />
+        <div aria-hidden="true" className="hero-scrim hx-hero-scrim-hide-wm absolute inset-0 z-10" />
       </div>
 
       {/* Desktop Left Vertical Accent Line */}
@@ -607,7 +607,7 @@ export default function HeroVideoCarousel() {
 
       {/* Foreground Copy, Actions & Slide Indicator */}
       <div
-        className="relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24 lg:!pr-12"
+        className="relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24 lg:!pr-12 xl:!pb-28"
         style={{
           paddingTop: "80px",
           paddingBottom: "max(32px, env(safe-area-inset-bottom))",
@@ -890,12 +890,12 @@ export default function HeroVideoCarousel() {
             </div>
           )}
 
-          {/* Slide Indicator Pills derived from activeIdx */}
+          {/* Slide Indicator Pills derived from activeIdx (<1280px) */}
           {!staticPosterOnly && (
             <div
               role="tablist"
               aria-label="Hero slides"
-              className="flex items-center"
+              className="flex xl:hidden items-center"
               style={{ gap: "8px", marginTop: "18px" }}
             >
               {heroSlides.map((slide, idx) => {
@@ -927,6 +927,60 @@ export default function HeroVideoCarousel() {
           )}
         </div>
       </div>
+
+      {/* Desktop 4-Chapter Bottom Switcher (>=1280px) */}
+      {!staticPosterOnly && (
+        <div className="hidden xl:block">
+          <div className="hx-hero-chapter-bar">
+            <div
+              role="tablist"
+              aria-label="Hero capability chapters"
+              className="hx-hero-chapter-grid"
+            >
+              {heroSlides.map((slide, idx) => {
+                const isSelected = idx === activeIdx;
+                const chapterNum = String(idx + 1).padStart(2, "0");
+                return (
+                  <button
+                    key={`xl-ch-${slide.id}`}
+                    type="button"
+                    role="tab"
+                    aria-selected={isSelected}
+                    onClick={() => goToSlide(idx)}
+                    className="hx-hero-chapter-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  >
+                    <div
+                      className="flex items-center justify-between w-full"
+                      style={{ gap: 8 }}
+                    >
+                      <span
+                        className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase"
+                        style={{ color: isSelected ? "#e8720a" : "#94a3b8" }}
+                      >
+                        {chapterNum}
+                      </span>
+                      <span
+                        className="block h-[2px] flex-1 rounded-full transition-colors duration-200"
+                        style={{
+                          backgroundColor: isSelected
+                            ? "#e8720a"
+                            : "rgba(255, 255, 255, 0.14)",
+                        }}
+                      />
+                    </div>
+                    <span
+                      className="text-[13.5px] font-semibold truncate w-full"
+                      style={{ color: isSelected ? "#ffffff" : "#cbd5e1" }}
+                    >
+                      {slide.eyebrow}
+                    </span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Visually hidden accessibility Pause/Play toggle revealed only on :focus-visible */}
       {!staticPosterOnly && (
