@@ -2,7 +2,7 @@
 import { useState, useRef, useEffect } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
-import { CheckCircle2, ChevronDown, ArrowRight } from "lucide-react";
+import { CheckCircle2, ArrowRight } from "lucide-react";
 import Image from "next/image";
 import {
   Button,
@@ -12,29 +12,39 @@ import {
   SectionHeader,
 } from "@/components/ui/MobileSystem";
 
-const MOBILE_WORK_DESCS: Record<string, string> = {
-  "cast-1": "Lost-wax components built to ±0.1mm aerospace tolerances.",
-  "cast-2": "Heavy-duty industrial castings built for high load strength.",
-  "cast-3": "Thin-wall aluminum housings for rapid thermal dissipation.",
-  "mach-1": "5-axis simultaneous milling to micron-level tolerances.",
-  "mach-2": "Turnkey sub-assemblies with surface finish and DFM.",
-  "forge-1": "Refined grain-flow forgings engineered for high-stress duty.",
-  "hard-1": "Custom-threaded structural fasteners for energy systems.",
-};
+type MediaMode = "process" | "sample";
+
+interface WorkItem {
+  id: string;
+  title: string;
+  category: string;
+  specTag: string;
+  processImage: string;
+  processAlt: string;
+  sampleImage: string;
+  sampleAlt: string;
+  desc: string;
+  mobileDesc: string;
+  features: string[];
+}
 
 const BLUR_DATA_URL =
-  "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjMwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZjFmNWY5Ii8+PC9zdmc+";
-const EASE_CURVE: [number, number, number, number] = [0.22, 1, 0.36, 1];
+  "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAwIiBoZWlnaHQ9IjI1MCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZjFmNWY5Ii8+PC9zdmc+";
 
 const categories = ["All Works", "Casting", "Machining", "Forging", "Hardware"];
 
-const works = [
+const works: WorkItem[] = [
   {
     id: "cast-1",
     title: "Investment Casting",
     category: "Casting",
-    image: "/portfolio/casting-investment-auth.jpg",
-    desc: "High-precision investment casting components for aerospace and medical applications. Achieved through advanced lost-wax techniques.",
+    specTag: "ISO 8062 · ±0.1mm",
+    processImage: "/portfolio/process-investment-casting.jpg",
+    processAlt: "Molten metal poured into heated ceramic shell trees during investment casting",
+    sampleImage: "/product-gallery/gear-box-03-DItJdoAF.jpg",
+    sampleAlt: "Precision aluminum investment-cast gearbox housing component",
+    desc: "High-precision lost-wax investment castings for aerospace, valve, and industrial fluid systems where thin walls and tight dimensional repeatability matter.",
+    mobileDesc: "Lost-wax ceramic shell castings built to ±0.1mm tolerances.",
     features: [
       "Tight tolerances (±0.1mm)",
       "Superior surface finish",
@@ -46,8 +56,13 @@ const works = [
     id: "cast-2",
     title: "Sand Casting",
     category: "Casting",
-    image: "/portfolio/casting-sand-auth.jpg",
-    desc: "Robust sand casting solutions for large-scale industrial components. Optimized for durability and cost-effectiveness in heavy machinery.",
+    specTag: "Heavy Iron & Steel",
+    processImage: "/portfolio/process-sand-casting.jpg",
+    processAlt: "Foundry pouring molten cast iron into green sand molds with in-stream inoculation",
+    sampleImage: "/product-gallery/engineering-component-01-DFJtKEcz.jpg",
+    sampleAlt: "Heavy structural sand-cast iron engineering bracket",
+    desc: "Heavy-duty green sand and resin-bonded castings engineered for structural housings, manifolds, and high-load industrial machinery.",
+    mobileDesc: "Heavy-duty industrial castings built for high load strength.",
     features: [
       "Large component capacity",
       "Rapid prototyping",
@@ -59,8 +74,13 @@ const works = [
     id: "cast-3",
     title: "Aluminum Die Casting",
     category: "Casting",
-    image: "/portfolio/casting-die-auth.jpg",
-    desc: "High-volume aluminum die casting for automotive and electronic housings. Precision-engineered for thermal conductivity and light weight.",
+    specTag: "HPDC Thin-Wall",
+    processImage: "/portfolio/process-die-casting.jpg",
+    processAlt: "High-pressure cold-chamber die casting press and hydraulic platen assembly",
+    sampleImage: "/product-gallery/electric-motor-05-DFrctmTq.jpg",
+    sampleAlt: "Die-cast ribbed aluminum electric motor end shield housing",
+    desc: "High-pressure aluminum die castings engineered for ribbed motor housings, automotive brackets, and thermally conductive enclosures.",
+    mobileDesc: "Thin-wall aluminum housings for rapid thermal dissipation.",
     features: [
       "High production speed",
       "Excellent repeatability",
@@ -72,12 +92,17 @@ const works = [
     id: "mach-1",
     title: "Precision CNC Machining",
     category: "Machining",
-    image: "/portfolio/machining-cnc-auth.jpg",
-    desc: "Multi-axis CNC machining for mission-critical parts. Combining 5-axis technology with micron-level precision for diverse industries.",
+    specTag: "5-Axis · Sub-Micron",
+    processImage: "/portfolio/process-cnc-machining.jpg",
+    processAlt: "5-axis CNC milling centers on a precision production shop floor",
+    sampleImage: "/product-gallery/gear-box-06-B2Ebi5nT.jpg",
+    sampleAlt: "Multi-face CNC machined aluminum gearbox casing",
+    desc: "Multi-axis 5-axis milling and precision boring for mission-critical castings and solid billets requiring tight GD&T alignment.",
+    mobileDesc: "5-axis simultaneous milling to micron-level tolerances.",
     features: [
       "5-axis simultaneous milling",
       "Sub-micron accuracy",
-      "Hard metal expertize",
+      "Hard metal expertise",
       "Automated inspection",
     ],
   },
@@ -85,8 +110,13 @@ const works = [
     id: "mach-2",
     title: "Machined Components",
     category: "Machining",
-    image: "/portfolio/machining-components-auth.jpg",
-    desc: "Custom machined assemblies and individual components. Fully integrated manufacturing from raw stock to finished surface assembly.",
+    specTag: "Turnkey DFM Supply",
+    processImage: "/portfolio/process-machined-components.jpg",
+    processAlt: "CNC machined stainless steel flanged collar inspected beside technical engineering drawings and calipers",
+    sampleImage: "/product-gallery/automobile-08-DlaTbnn-.jpg",
+    sampleAlt: "Finished CNC-machined structural link bracket assembly",
+    desc: "Custom turned and milled assemblies supplied finish-machined from raw stock or near-net castings with full dimensional inspection reports.",
+    mobileDesc: "Turnkey sub-assemblies with surface finish and DFM support.",
     features: [
       "Complete assembly supply",
       "Surface treatment options",
@@ -98,8 +128,13 @@ const works = [
     id: "forge-1",
     title: "Hot Forged Components",
     category: "Forging",
-    image: "/portfolio/forging-hot-auth.jpg",
-    desc: "Structural hot forged parts with superior grain flow and mechanical properties. Engineered for high-stress industrial environments.",
+    specTag: "Closed & Open Die",
+    processImage: "/portfolio/process-hot-forging.jpg",
+    processAlt: "Heavy hydraulic forging press and manipulator operating inside a steel forging plant",
+    sampleImage: "/product-gallery/automobile-11-NYxBzKAs.jpg",
+    sampleAlt: "Precision forged steel hub component with dense grain flow",
+    desc: "Closed- and open-die hot forgings delivering continuous grain flow, high impact toughness, and fatigue resistance in safety-critical assemblies.",
+    mobileDesc: "Refined grain-flow forgings engineered for high-stress duty.",
     features: [
       "Refined grain structure",
       "Fatigue resistance",
@@ -111,8 +146,13 @@ const works = [
     id: "hard-1",
     title: "Precision Hardware",
     category: "Hardware",
-    image: "/portfolio/hardware-components-auth.jpg",
-    desc: "Specialized hardware components for infrastructure and energy sectors. Precision fastening and structural mounting solutions.",
+    specTag: "High-Tensile Alloys",
+    processImage: "/portfolio/process-precision-hardware.jpg",
+    processAlt: "Precision broached internal-spline alloy coupling flange with tapped bolt circle",
+    sampleImage: "/product-gallery/pump-component-02-CGdvFyz7.jpg",
+    sampleAlt: "Machined industrial coupling sleeve and slotted collar hardware",
+    desc: "Custom-threaded couplings, flanges, and high-tensile structural hardware manufactured for energy, pump, and heavy infrastructure installations.",
+    mobileDesc: "Custom-threaded hardware and couplings for energy systems.",
     features: [
       "Corrosion resistance",
       "High tensile strength",
@@ -122,10 +162,105 @@ const works = [
   },
 ];
 
+function WorkMediaStage({
+  work,
+  mode,
+  onChangeMode,
+  sizes,
+  compact = false,
+  shouldReduceMotion,
+}: {
+  work: WorkItem;
+  mode: MediaMode;
+  onChangeMode: (next: MediaMode) => void;
+  sizes: string;
+  compact?: boolean;
+  shouldReduceMotion: boolean | null;
+}) {
+  const isSample = mode === "sample";
+
+  return (
+    <div className="flex flex-col shrink-0">
+      <div
+        className={`relative w-full overflow-hidden transition-colors duration-200 ${
+          isSample ? "bg-white border-b border-slate-100" : "bg-[#0a0e1a]"
+        }`}
+        style={{ aspectRatio: "16 / 10" }}
+      >
+        <AnimatePresence mode="wait" initial={false}>
+          <motion.div
+            key={`${work.id}-${mode}`}
+            initial={shouldReduceMotion ? { opacity: 0 } : { opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{
+              duration: shouldReduceMotion ? 0.01 : 0.18,
+              ease: MP_EASE,
+            }}
+            className="absolute inset-0"
+          >
+            <Image
+              src={isSample ? work.sampleImage : work.processImage}
+              alt={isSample ? work.sampleAlt : work.processAlt}
+              fill
+              placeholder="blur"
+              blurDataURL={BLUR_DATA_URL}
+              sizes={sizes}
+              className="works-card-img-zoom"
+              style={{
+                objectFit: isSample ? "contain" : "cover",
+                padding: isSample ? (compact ? 12 : 18) : 0,
+              }}
+            />
+          </motion.div>
+        </AnimatePresence>
+      </div>
+
+      {/* Unobtrusive bar below image so photo remains 100% unobstructed */}
+      <div className="works-media-bar flex items-center justify-between gap-2">
+        <span className="text-[12px] font-medium text-slate-600 whitespace-nowrap">
+          {isSample ? "Company part" : "Process photo"}
+        </span>
+
+        <div
+          role="group"
+          aria-label={`Switch visual view for ${work.title}`}
+          className="works-media-toggle shrink-0"
+        >
+          <button
+            type="button"
+            aria-pressed={!isSample}
+            onClick={() => onChangeMode("process")}
+            className={`works-media-toggle-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent ${
+              !isSample
+                ? "bg-white text-slate-900 shadow-xs"
+                : "bg-transparent text-slate-600 hover:text-slate-900"
+            }`}
+          >
+            Process
+          </button>
+          <button
+            type="button"
+            aria-pressed={isSample}
+            onClick={() => onChangeMode("sample")}
+            className={`works-media-toggle-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent ${
+              isSample
+                ? "bg-white text-slate-900 shadow-xs"
+                : "bg-transparent text-slate-600 hover:text-slate-900"
+            }`}
+          >
+            Part sample
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export default function ProductGallery() {
   const [activeCategory, setActiveCategory] = useState("All Works");
-  const [expandedWorkId, setExpandedWorkId] = useState<string | null>(null);
   const [activeSlideIdx, setActiveSlideIdx] = useState(0);
+  const [mediaModes, setMediaModes] = useState<Record<string, MediaMode>>({});
   const shouldReduceMotion = useReducedMotion();
   const chipRowRef = useRef<HTMLDivElement>(null);
   const carouselRef = useRef<HTMLDivElement>(null);
@@ -134,6 +269,10 @@ export default function ProductGallery() {
   const filteredWorks = works.filter(
     (w) => activeCategory === "All Works" || w.category === activeCategory
   );
+
+  const getMode = (id: string): MediaMode => mediaModes[id] ?? "process";
+  const setMode = (id: string, next: MediaMode) =>
+    setMediaModes((prev) => ({ ...prev, [id]: next }));
 
   useEffect(() => {
     if (!didMountChipRef.current) {
@@ -189,10 +328,13 @@ export default function ProductGallery() {
     setActiveSlideIdx(idx);
   };
 
+  const featuredDesktop = filteredWorks[0];
+  const restDesktop = filteredWorks.slice(1);
+
   return (
     <section id="works" className="bg-white relative">
-      {/* Mobile-only Portfolio: Sticky Snap Filter Bar + 82%-Width Peeking Carousel (<1024px) */}
-      <div className="lg:hidden relative" style={{ paddingTop: 56, paddingBottom: 56 }}>
+      {/* 1. MOBILE VIEW (<768px): Sticky Snap Filter Bar + 86%-Width Peeking Carousel */}
+      <div className="md:hidden works-mobile-wrap relative">
         <div
           style={{
             maxWidth: 640,
@@ -204,13 +346,13 @@ export default function ProductGallery() {
           <SectionHeader
             eyebrow="Our Works"
             title="Manufacturing Excellence"
-            lead="Experience our diverse portfolio of precision-engineered components, delivered with uncompromising quality."
+            lead="Explore our casting, machining, forging, and structural hardware capabilities backed by genuine production parts."
           />
         </div>
 
         {/* Sticky Filter Chips Row with Right-Edge Fade Mask */}
         <div
-          className="sticky top-14 z-30 bg-white/85 backdrop-blur-xl border-y border-slate-200/80"
+          className="sticky top-14 z-30 bg-white/90 backdrop-blur-xl border-y border-slate-200/80"
           style={{ paddingTop: 10, paddingBottom: 10, marginBottom: 20 }}
         >
           <div className="relative">
@@ -238,7 +380,6 @@ export default function ProductGallery() {
                     className="snap-start"
                     onClick={() => {
                       setActiveCategory(cat);
-                      setExpandedWorkId(null);
                       setActiveSlideIdx(0);
                     }}
                   >
@@ -254,11 +395,10 @@ export default function ProductGallery() {
           </div>
         </div>
 
-        {/* Horizontal Peeking Carousel (~85% Card Width mobile, snap-start, dot indicators) */}
         <AnimatePresence mode="wait">
           <motion.div
             ref={carouselRef}
-            key={`carousel-${activeCategory}`}
+            key={`mob-carousel-${activeCategory}`}
             onScroll={handleCarouselScroll}
             initial={shouldReduceMotion ? { opacity: 0 } : { opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
@@ -272,174 +412,107 @@ export default function ProductGallery() {
               gap: 12,
             }}
           >
-            {filteredWorks.map((work) => {
-              const featuresOpen = expandedWorkId === work.id;
-              return (
-                <article
-                  key={`mob-${work.id}`}
-                  className="w-[85%] max-w-[336px] md:w-[82%] md:max-w-[320px] shrink-0 snap-start flex flex-col"
-                >
-                  <Card className="h-full overflow-hidden flex flex-col">
-                    <div className="relative w-full aspect-[4/3] bg-slate-100 border-b border-slate-200/80">
-                      <Image
-                        src={work.image}
-                        alt={work.title}
-                        fill
-                        loading="lazy"
-                        placeholder="blur"
-                        blurDataURL={BLUR_DATA_URL}
-                        sizes="85vw"
-                        style={{ objectFit: "cover" }}
-                      />
-                      <div
-                        aria-hidden="true"
-                        className="md:hidden pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-slate-900/20 to-transparent"
-                      />
+            {filteredWorks.map((work) => (
+              <article
+                key={`mob-${work.id}`}
+                className="w-[86%] max-w-[336px] shrink-0 snap-start flex flex-col"
+              >
+                <Card className="h-full overflow-hidden flex flex-col">
+                  <WorkMediaStage
+                    work={work}
+                    mode={getMode(work.id)}
+                    onChangeMode={(next) => setMode(work.id, next)}
+                    sizes="86vw"
+                    compact
+                    shouldReduceMotion={shouldReduceMotion}
+                  />
+
+                  <div
+                    className="flex-1 flex flex-col"
+                    style={{ padding: 16, gap: 10 }}
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span
+                        className="text-slate-600 font-semibold"
+                        style={{ fontSize: 12.5 }}
+                      >
+                        {work.category}
+                      </span>
+                      <span
+                        className="font-mono text-slate-500"
+                        style={{ fontSize: 11.5 }}
+                      >
+                        {work.specTag}
+                      </span>
                     </div>
 
-                    <div
-                      className="flex-1 flex flex-col"
-                      style={{ padding: 16, gap: 10 }}
+                    <h3
+                      className="text-slate-900 font-bold"
+                      style={{
+                        fontSize: 18,
+                        lineHeight: 1.25,
+                        letterSpacing: "-0.015em",
+                        margin: 0,
+                      }}
                     >
-                      <div>
-                        <Chip>{work.category}</Chip>
-                      </div>
+                      {work.title}
+                    </h3>
 
-                      <h3
-                        className="text-slate-900 font-semibold"
-                        style={{ fontSize: 18, lineHeight: 1.3, margin: 0 }}
-                      >
-                        {work.title}
-                      </h3>
+                    <p
+                      className="text-slate-600 font-normal"
+                      style={{
+                        fontSize: 15,
+                        lineHeight: 1.5,
+                        margin: 0,
+                        minHeight: 45,
+                      }}
+                    >
+                      {work.mobileDesc}
+                    </p>
 
-                      <p
-                        className="text-slate-600 font-normal"
-                        style={{
-                          fontSize: 16,
-                          lineHeight: 1.5,
-                          margin: 0,
-                          minHeight: 48,
-                        }}
-                      >
-                        {MOBILE_WORK_DESCS[work.id] || work.desc}
-                      </p>
-
-                      {/* Mobile (<768px): Stacked Key Features so nothing is truncated or cut off */}
-                      <div className="mob-work-features md:hidden border-t border-slate-200/80 flex flex-col gap-1.5">
-                        <span className="text-[13px] font-medium text-slate-500">
-                          Key features
-                        </span>
-                        <ul className="list-none m-0 p-0 flex flex-col gap-1.5">
-                          {work.features.map((feat) => (
-                            <li
-                              key={feat}
-                              className="flex items-start gap-2 text-[14px] leading-snug text-slate-700"
-                            >
-                              <CheckCircle2
-                                size={15}
-                                strokeWidth={1.5}
-                                className="text-blue-700 shrink-0 mt-0.5"
-                                aria-hidden="true"
-                              />
-                              <span>{feat}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-
-                      {/* Tablet (768px..1023px): preserved collapsible Key Features */}
-                      <div className="hidden md:block">
-                        <button
-                          type="button"
-                          onClick={() =>
-                            setExpandedWorkId((prev) =>
-                              prev === work.id ? null : work.id
-                            )
-                          }
-                          aria-expanded={featuresOpen}
-                          className="w-full min-h-11 flex items-center justify-between text-[14px] font-medium text-slate-800 border-y border-slate-200/80 active:scale-[0.99] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-                        >
-                          <span>Key features</span>
-                          <ChevronDown
-                            size={16}
-                            strokeWidth={1.5}
-                            aria-hidden="true"
-                            className={`text-slate-500 ${
-                              shouldReduceMotion
-                                ? ""
-                                : "transition-transform duration-200"
-                            } ${featuresOpen ? "rotate-180 text-accent" : ""}`}
-                          />
-                        </button>
-
-                        <AnimatePresence initial={false}>
-                          {featuresOpen && (
-                            <motion.div
-                              initial={
-                                shouldReduceMotion
-                                  ? { opacity: 0 }
-                                  : { height: 0, opacity: 0 }
-                              }
-                              animate={
-                                shouldReduceMotion
-                                  ? { opacity: 1 }
-                                  : { height: "auto", opacity: 1 }
-                              }
-                              exit={
-                                shouldReduceMotion
-                                  ? { opacity: 0 }
-                                  : { height: 0, opacity: 0 }
-                              }
-                              transition={{ duration: 0.22, ease: MP_EASE }}
-                              className="overflow-hidden"
-                            >
-                              <div
-                                className="flex flex-col"
-                                style={{ paddingTop: 10, paddingBottom: 4, gap: 8 }}
-                              >
-                                {work.features.map((feat) => (
-                                  <div
-                                    key={feat}
-                                    className="flex items-center gap-2 text-[14px] text-slate-600"
-                                  >
-                                    <CheckCircle2
-                                      size={16}
-                                      strokeWidth={1.5}
-                                      className="text-slate-700 shrink-0"
-                                      aria-hidden="true"
-                                    />
-                                    <span>{feat}</span>
-                                  </div>
-                                ))}
-                              </div>
-                            </motion.div>
-                          )}
-                        </AnimatePresence>
-                      </div>
-
-                      <div className="mt-auto" style={{ paddingTop: 2 }}>
-                        <Button
-                          variant="ghost"
-                          href={`/contact?work=${work.id}`}
-                          fullWidth
-                          className="max-md:border max-md:border-slate-200 max-md:bg-slate-50/70 max-md:justify-center max-md:!px-4 md:!px-0 md:justify-between text-slate-900"
-                        >
-                          Request a quote
-                        </Button>
-                      </div>
+                    <div className="mob-work-features border-t border-slate-200/80 flex flex-col gap-1.5">
+                      <span className="text-[12.5px] font-semibold text-slate-500">
+                        Key specifications
+                      </span>
+                      <ul className="list-none m-0 p-0 flex flex-col gap-1.5">
+                        {work.features.map((feat) => (
+                          <li
+                            key={feat}
+                            className="flex items-start gap-2 text-[14px] leading-snug text-slate-700"
+                          >
+                            <CheckCircle2
+                              size={15}
+                              strokeWidth={1.6}
+                              className="text-accent shrink-0 mt-0.5"
+                              aria-hidden="true"
+                            />
+                            <span>{feat}</span>
+                          </li>
+                        ))}
+                      </ul>
                     </div>
-                  </Card>
-                </article>
-              );
-            })}
+
+                    <div className="mt-auto" style={{ paddingTop: 4 }}>
+                      <Button
+                        variant="ghost"
+                        href={`/contact?work=${work.id}`}
+                        fullWidth
+                        className="border border-slate-200 bg-slate-50/70 justify-center text-slate-900"
+                      >
+                        Request a quote
+                      </Button>
+                    </div>
+                  </div>
+                </Card>
+              </article>
+            ))}
             <div aria-hidden="true" className="shrink-0 w-2" />
           </motion.div>
         </AnimatePresence>
 
-        {/* Mobile (<768px): Pagination Dot Indicators */}
         {filteredWorks.length > 1 && (
           <div
-            className="mob-carousel-dots flex md:hidden items-center justify-center"
+            className="mob-carousel-dots flex items-center justify-center"
             role="tablist"
             aria-label="Carousel slide indicators"
           >
@@ -465,262 +538,517 @@ export default function ProductGallery() {
             })}
           </div>
         )}
+
+        <div className="works-mob-cta-footer">
+          <Button href="/product-gallery" variant="secondary" fullWidth>
+            Browse Component Gallery
+          </Button>
+        </div>
       </div>
 
-      {/* Desktop View (>=1024px pixel-identical) */}
-      <div
-        className="hidden lg:block"
-        style={{
-          backgroundColor: "#ffffff",
-          position: "relative",
-          overflow: "hidden",
-          padding: "120px 24px",
-        }}
-      >
-      <div
-        style={{
-          position: "absolute",
-          inset: 0,
-          backgroundImage: "radial-gradient(#e8720a10 1px, transparent 1px)",
-          backgroundSize: "32px 32px",
-          opacity: 0.5,
-        }}
-      />
-
-      <div
-        style={{
-          maxWidth: "1280px",
-          margin: "0 auto",
-          position: "relative",
-          zIndex: 10,
-        }}
-      >
-        {/* Header */}
-        <div style={{ textAlign: "center", marginBottom: "80px" }}>
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
+      {/* 2. TABLET VIEW (768px..1023px): Balanced 2-Column Engineering Grid */}
+      <div className="hidden md:block lg:hidden works-tablet-wrap">
+        <div style={{ maxWidth: 960, margin: "0 auto" }}>
+          <div
+            className="flex items-end justify-between gap-6"
+            style={{ marginBottom: 24 }}
           >
-            <div
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                justifyContent: "center",
-                gap: "8px",
-                padding: "8px 20px",
-                backgroundColor: "rgba(232, 114, 10, 0.08)",
-                border: "1.5px solid rgba(232, 114, 10, 0.35)",
-                borderRadius: "100px",
-                fontSize: "11px",
-                fontWeight: 700,
-                color: "#e8720a",
-                textTransform: "uppercase",
-                letterSpacing: "0.15em",
-                fontFamily: "JetBrains Mono, monospace",
-                marginBottom: "24px",
-                paddingRight: "calc(20px - 0.15em)",
-              }}
-            >
-              Our Works
+            <div>
+              <p
+                className="font-mono uppercase text-slate-500 font-semibold"
+                style={{ fontSize: 12, letterSpacing: "0.1em", marginBottom: 8 }}
+              >
+                Our Works
+              </p>
+              <h2
+                className="text-slate-900 font-extrabold"
+                style={{
+                  fontSize: 32,
+                  lineHeight: 1.15,
+                  letterSpacing: "-0.025em",
+                  marginBottom: 8,
+                }}
+              >
+                Manufacturing Excellence
+              </h2>
+              <p
+                className="text-slate-600"
+                style={{ fontSize: 15.5, lineHeight: 1.55, maxWidth: "48ch" }}
+              >
+                Explore industrial process operations paired directly with verified Metalplanz
+                production parts.
+              </p>
             </div>
-            <h2
-              style={{
-                fontSize: "clamp(34px, 5vw, 48px)",
-                lineHeight: 1.15,
-                fontWeight: 800,
-                color: "#0f172a",
-                marginBottom: "24px",
-                letterSpacing: "-0.02em",
-              }}
-            >
-              Manufacturing Excellence
-            </h2>
-            <p
-              style={{
-                fontSize: "18px",
-                lineHeight: 1.6,
-                color: "#64748b",
-                maxWidth: "640px",
-                margin: "0 auto",
-              }}
-            >
-              Experience our diverse portfolio of precision-engineered components,
-              delivered with uncompromising quality.
-            </p>
-          </motion.div>
-        </div>
 
-        {/* Filter Buttons */}
-        <div
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            justifyContent: "center",
-            gap: "12px",
-            marginBottom: "64px",
-          }}
-        >
-          {categories.map((cat) => {
-            const isActive = activeCategory === cat;
-            return (
-              <button
-                key={cat}
-                onClick={() => setActiveCategory(cat)}
-                style={{
-                  padding: "12px 28px",
-                  fontSize: "11px",
-                  fontWeight: 700,
-                  textTransform: "uppercase",
-                  letterSpacing: "0.1em",
-                  borderRadius: "100px",
-                  transition: "all 0.3s ease",
-                  border: isActive ? "1.5px solid #e8720a" : "1.5px solid #e2e8f0",
-                  cursor: "pointer",
-                  backgroundColor: isActive ? "#ffffff" : "#f8fafc",
-                  color: isActive ? "#e8720a" : "#64748b",
-                  fontFamily: "JetBrains Mono, monospace",
-                }}
-              >
-                {cat}
-              </button>
-            );
-          })}
-        </div>
+            <Link
+              href="/product-gallery"
+              className="shrink-0 inline-flex items-center min-h-11 rounded-xl border border-slate-200 bg-white text-slate-900 font-semibold text-[14px] hover:border-slate-300 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              style={{ padding: "10px 16px", gap: 8, textDecoration: "none" }}
+            >
+              <span>Part Gallery</span>
+              <ArrowRight size={15} className="text-accent" aria-hidden="true" />
+            </Link>
+          </div>
 
-        {/* Portfolio Items */}
-        <div style={{ display: "flex", flexDirection: "column", gap: "32px" }}>
-          <AnimatePresence mode="popLayout">
-            {filteredWorks.map((work) => (
-              <motion.div
-                key={work.id}
-                layout
-                initial={{ opacity: 0, y: 30 }}
-                animate={{ opacity: 1, y: 0 }}
-                exit={{ opacity: 0, scale: 0.95 }}
-                transition={{ duration: 0.4 }}
-                style={{
-                  display: "grid",
-                  gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
-                  gap: "40px",
-                  alignItems: "start",
-                  backgroundColor: "#ffffff",
-                  borderRadius: "24px",
-                  padding: "32px",
-                  border: "1px solid #e2e8f0",
-                  boxShadow: "0 4px 6px -1px rgba(0, 0, 0, 0.05)",
-                }}
-              >
-                {/* Image */}
-                <div
-                  style={{
-                    position: "relative",
-                    width: "100%",
-                    aspectRatio: "16/10",
-                    borderRadius: "16px",
-                    overflow: "hidden",
-                    backgroundColor: "#f1f5f9",
-                  }}
+          <div
+            role="tablist"
+            aria-label="Filter tablet portfolio by category"
+            className="flex flex-wrap items-center"
+            style={{ gap: 8, marginBottom: 24 }}
+          >
+            {categories.map((cat) => {
+              const isActive = activeCategory === cat;
+              return (
+                <Chip
+                  key={`tab-${cat}`}
+                  role="tab"
+                  ariaSelected={isActive}
+                  active={isActive}
+                  layoutId="tab-works-filter"
+                  onClick={() => setActiveCategory(cat)}
                 >
-                  <Image
-                    src={work.image}
-                    alt={work.title}
-                    fill
-                    sizes="(max-width: 768px) 100vw, 400px"
-                    style={{ objectFit: "cover" }}
-                  />
-                  <div style={{ position: "absolute", top: "16px", left: "16px" }}>
-                    <div
-                      style={{
-                        padding: "6px 14px",
-                        backgroundColor: "rgba(15, 23, 42, 0.8)",
-                        backdropFilter: "blur(8px)",
-                        borderRadius: "100px",
-                        fontSize: "10px",
-                        fontWeight: 700,
-                        color: "#ffffff",
-                        textTransform: "uppercase",
-                        letterSpacing: "0.1em",
-                        fontFamily: "JetBrains Mono, monospace",
-                      }}
+                  {cat}
+                </Chip>
+              );
+            })}
+          </div>
+
+          <div className="grid grid-cols-2" style={{ gap: 20 }}>
+            {filteredWorks.map((work, idx) => {
+              const isLeadTablet = idx === 0 && filteredWorks.length % 2 === 1;
+              return (
+              <article
+                key={`tab-${work.id}`}
+                className={`works-card-surface flex flex-col ${
+                  isLeadTablet ? "col-span-2" : ""
+                }`}
+              >
+                <div
+                  className={
+                    isLeadTablet
+                      ? "grid grid-cols-[1.08fr_1fr] items-stretch"
+                      : "flex flex-col flex-1"
+                  }
+                >
+                <WorkMediaStage
+                  work={work}
+                  mode={getMode(work.id)}
+                  onChangeMode={(next) => setMode(work.id, next)}
+                  sizes={
+                    isLeadTablet
+                      ? "(max-width: 1023px) 52vw, 480px"
+                      : "(max-width: 1023px) 46vw, 400px"
+                  }
+                  shouldReduceMotion={shouldReduceMotion}
+                />
+
+                <div
+                  className="works-card-body flex-1 flex flex-col"
+                  style={{ gap: 12 }}
+                >
+                  <div className="flex items-center justify-between gap-2">
+                    <span
+                      className="text-slate-600 font-semibold"
+                      style={{ fontSize: 12.5 }}
                     >
                       {work.category}
-                    </div>
+                    </span>
+                    <span
+                      className="font-mono text-slate-500"
+                      style={{ fontSize: 12 }}
+                    >
+                      {work.specTag}
+                    </span>
                   </div>
-                </div>
 
-                {/* Description */}
-                <div>
                   <h3
+                    className="text-slate-900 font-bold"
                     style={{
-                      fontSize: "24px",
-                      fontWeight: 800,
-                      color: "#0f172a",
-                      marginBottom: "16px",
+                      fontSize: isLeadTablet ? 22 : 19,
+                      lineHeight: 1.25,
+                      letterSpacing: "-0.015em",
+                      margin: 0,
                     }}
                   >
                     {work.title}
                   </h3>
+
                   <p
-                    style={{
-                      fontSize: "15px",
-                      color: "#64748b",
-                      lineHeight: 1.6,
-                      marginBottom: "24px",
-                    }}
+                    className="text-slate-600"
+                    style={{ fontSize: 14.5, lineHeight: 1.55, margin: 0 }}
                   >
                     {work.desc}
                   </p>
-                  <p
-                    style={{
-                      fontFamily: "JetBrains Mono, monospace",
-                      fontSize: "11px",
-                      color: "#e8720a",
-                      fontWeight: 700,
-                      textTransform: "uppercase",
-                      letterSpacing: "0.15em",
-                    }}
-                  >
-                    Verified Quality
-                  </p>
-                </div>
 
-                {/* Features Box */}
-                <div
-                  style={{
-                    padding: "24px",
-                    backgroundColor: "#f8fafc",
-                    borderRadius: "16px",
-                    border: "1px solid #f1f5f9",
-                  }}
-                >
-                  <div style={{ display: "flex", flexDirection: "column", gap: "12px" }}>
-                    {work.features.map((feat) => (
-                      <div
-                        key={feat}
-                        style={{
-                          display: "flex",
-                          alignItems: "center",
-                          gap: "12px",
-                          fontSize: "13px",
-                          color: "#475569",
-                        }}
-                      >
-                        <CheckCircle2
-                          size={14}
-                          style={{ color: "#e8720a", flexShrink: 0 }}
-                        />
-                        {feat}
-                      </div>
-                    ))}
+                  <div className="works-specs-box" style={{ marginTop: "auto" }}>
+                    <ul
+                      className={`list-none m-0 p-0 grid ${
+                        isLeadTablet ? "grid-cols-2" : "grid-cols-1"
+                      }`}
+                      style={{ gap: 6, columnGap: 12 }}
+                    >
+                      {work.features.map((feat) => (
+                        <li
+                          key={feat}
+                          className="flex items-center gap-2 text-[13.5px] text-slate-700"
+                        >
+                          <CheckCircle2
+                            size={14}
+                            strokeWidth={1.75}
+                            className="text-accent shrink-0"
+                            aria-hidden="true"
+                          />
+                          <span>{feat}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+
+                  <div
+                    className="border-t border-slate-100"
+                    style={{ paddingTop: 12 }}
+                  >
+                    <Link
+                      href={`/contact?work=${work.id}`}
+                      className="min-h-11 w-full inline-flex items-center justify-between rounded-xl bg-slate-50 border border-slate-200 text-slate-900 font-semibold text-[14px] hover:border-slate-300 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                      style={{ padding: "8px 14px", textDecoration: "none" }}
+                    >
+                      <span>Request a quote</span>
+                      <ArrowRight size={15} className="text-accent" aria-hidden="true" />
+                    </Link>
                   </div>
                 </div>
-              </motion.div>
-            ))}
-          </AnimatePresence>
+                </div>
+              </article>
+              );
+            })}
+          </div>
         </div>
       </div>
+
+      {/* 3. DESKTOP VIEW (>=1024px): Editorial Featured Lead + 2-Column Technical Grid */}
+      <div className="hidden lg:block works-desktop-wrap">
+        <div style={{ maxWidth: 1280, margin: "0 auto", position: "relative" }}>
+          {/* Editorial Header */}
+          <div
+            className="flex items-end justify-between gap-8"
+            style={{ marginBottom: 32 }}
+          >
+            <div>
+              <p
+                className="font-mono uppercase text-slate-500 font-semibold"
+                style={{
+                  fontSize: 12,
+                  letterSpacing: "0.14em",
+                  marginBottom: 10,
+                }}
+              >
+                Our Works · Manufacturing Capabilities
+              </p>
+              <h2
+                className="text-slate-900 font-extrabold"
+                style={{
+                  fontSize: "clamp(32px, 3.6vw, 42px)",
+                  lineHeight: 1.12,
+                  letterSpacing: "-0.025em",
+                  marginBottom: 12,
+                }}
+              >
+                Manufacturing Excellence
+              </h2>
+              <p
+                className="text-slate-600"
+                style={{ fontSize: 16, lineHeight: 1.6, maxWidth: "56ch" }}
+              >
+                Authentic foundry, forging, and multi-axis machining operations backed by
+                precision-engineered production components.
+              </p>
+            </div>
+
+            <Link
+              href="/product-gallery"
+              className="group shrink-0 inline-flex items-center min-h-11 rounded-xl border border-slate-200 bg-white text-slate-900 font-semibold text-[14.5px] hover:border-slate-300 hover:bg-slate-50 transition-all focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              style={{ padding: "10px 18px", gap: 10, textDecoration: "none" }}
+            >
+              <span>Explore Full Part Gallery</span>
+              <ArrowRight
+                size={16}
+                className="text-accent group-hover:translate-x-0.5 transition-transform"
+                aria-hidden="true"
+              />
+            </Link>
+          </div>
+
+          {/* Filter & Capability Count Bar */}
+          <div
+            className="flex items-center justify-between gap-4 border-y border-slate-200/80"
+            style={{ paddingTop: 14, paddingBottom: 14, marginBottom: 32 }}
+          >
+            <div
+              role="tablist"
+              aria-label="Filter desktop portfolio by category"
+              className="flex flex-wrap items-center"
+              style={{ gap: 8 }}
+            >
+              {categories.map((cat) => {
+                const isActive = activeCategory === cat;
+                return (
+                  <button
+                    key={`desk-${cat}`}
+                    type="button"
+                    role="tab"
+                    aria-selected={isActive}
+                    onClick={() => setActiveCategory(cat)}
+                    className={`relative min-h-10 rounded-full text-[13.5px] font-semibold transition-colors cursor-pointer focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
+                      isActive
+                        ? "bg-slate-900 text-white"
+                        : "bg-slate-100 text-slate-600 hover:text-slate-900 hover:bg-slate-200/70"
+                    }`}
+                    style={{ padding: "8px 18px" }}
+                  >
+                    {cat}
+                  </button>
+                );
+              })}
+            </div>
+
+            <span
+              className="font-mono text-slate-500"
+              style={{ fontSize: 12.5 }}
+            >
+              Showing {filteredWorks.length} of {works.length} capabilities
+            </span>
+          </div>
+
+          {/* Featured Lead Card */}
+          {featuredDesktop && (
+            <div
+              key={`featured-${featuredDesktop.id}`}
+              className="works-card-surface grid grid-cols-[1.15fr_1fr]"
+              style={{ marginBottom: restDesktop.length > 0 ? 24 : 0 }}
+            >
+              <WorkMediaStage
+                work={featuredDesktop}
+                mode={getMode(featuredDesktop.id)}
+                onChangeMode={(next) => setMode(featuredDesktop.id, next)}
+                sizes="(min-width: 1024px) 680px, 100vw"
+                shouldReduceMotion={shouldReduceMotion}
+              />
+
+              <div
+                className="works-featured-body flex flex-col justify-between"
+                style={{ gap: 20 }}
+              >
+                <div>
+                  <div
+                    className="flex items-center justify-between gap-3"
+                    style={{ marginBottom: 12 }}
+                  >
+                    <span
+                      className="inline-flex items-center font-mono text-[11.5px] font-bold uppercase tracking-wider text-slate-700 bg-slate-100 border border-slate-200 rounded-full"
+                      style={{ padding: "4px 12px" }}
+                    >
+                      {featuredDesktop.category}
+                    </span>
+                    <span
+                      className="font-mono text-slate-500"
+                      style={{ fontSize: 12.5 }}
+                    >
+                      {featuredDesktop.specTag}
+                    </span>
+                  </div>
+
+                  <h3
+                    className="text-slate-900 font-extrabold"
+                    style={{
+                      fontSize: 26,
+                      lineHeight: 1.2,
+                      letterSpacing: "-0.02em",
+                      marginBottom: 12,
+                    }}
+                  >
+                    {featuredDesktop.title}
+                  </h3>
+
+                  <p
+                    className="text-slate-600"
+                    style={{ fontSize: 15.5, lineHeight: 1.6, marginBottom: 20 }}
+                  >
+                    {featuredDesktop.desc}
+                  </p>
+
+                  <div className="works-specs-box">
+                    <div
+                      className="grid grid-cols-2"
+                      style={{ columnGap: 16, rowGap: 10 }}
+                    >
+                      {featuredDesktop.features.map((feat) => (
+                        <div
+                          key={feat}
+                          className="flex items-center gap-2 text-[13.5px] font-medium text-slate-700"
+                        >
+                          <CheckCircle2
+                            size={15}
+                            strokeWidth={1.75}
+                            className="text-accent shrink-0"
+                            aria-hidden="true"
+                          />
+                          <span>{feat}</span>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+
+                <div
+                  className="flex items-center justify-between gap-4 border-t border-slate-100"
+                  style={{ paddingTop: 16 }}
+                >
+                  <Link
+                    href={`/contact?work=${featuredDesktop.id}`}
+                    className="group inline-flex items-center min-h-11 rounded-xl bg-slate-900 text-white font-semibold text-[14.5px] hover:bg-slate-800 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    style={{ padding: "10px 20px", gap: 10, textDecoration: "none" }}
+                  >
+                    <span>Request Technical Quote</span>
+                    <ArrowRight
+                      size={16}
+                      className="text-accent group-hover:translate-x-0.5 transition-transform"
+                      aria-hidden="true"
+                    />
+                  </Link>
+
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setMode(
+                        featuredDesktop.id,
+                        getMode(featuredDesktop.id) === "process"
+                          ? "sample"
+                          : "process"
+                      )
+                    }
+                    className="text-[13.5px] font-semibold text-slate-600 hover:text-slate-900 underline underline-offset-4 cursor-pointer"
+                  >
+                    {getMode(featuredDesktop.id) === "process"
+                      ? "Inspect production part"
+                      : "View process operation"}
+                  </button>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* Balanced 2-Column Grid for Remaining Capabilities */}
+          {restDesktop.length > 0 && (
+            <div className="grid grid-cols-2" style={{ gap: 24 }}>
+              {restDesktop.map((work) => (
+                <article
+                  key={`desk-card-${work.id}`}
+                  className="works-card-surface flex flex-col"
+                >
+                  <WorkMediaStage
+                    work={work}
+                    mode={getMode(work.id)}
+                    onChangeMode={(next) => setMode(work.id, next)}
+                    sizes="(min-width: 1024px) 600px, 100vw"
+                    shouldReduceMotion={shouldReduceMotion}
+                  />
+
+                  <div
+                    className="flex-1 flex flex-col justify-between"
+                    style={{ padding: 24, gap: 16 }}
+                  >
+                    <div>
+                      <div
+                        className="flex items-center justify-between gap-2"
+                        style={{ marginBottom: 10 }}
+                      >
+                        <span
+                          className="font-mono text-[11.5px] font-bold uppercase tracking-wider text-slate-600"
+                        >
+                          {work.category}
+                        </span>
+                        <span
+                          className="font-mono text-slate-500"
+                          style={{ fontSize: 12 }}
+                        >
+                          {work.specTag}
+                        </span>
+                      </div>
+
+                      <h3
+                        className="text-slate-900 font-bold"
+                        style={{
+                          fontSize: 21,
+                          lineHeight: 1.25,
+                          letterSpacing: "-0.015em",
+                          marginBottom: 10,
+                        }}
+                      >
+                        {work.title}
+                      </h3>
+
+                      <p
+                        className="text-slate-600"
+                        style={{
+                          fontSize: 15,
+                          lineHeight: 1.55,
+                          marginBottom: 16,
+                        }}
+                      >
+                        {work.desc}
+                      </p>
+
+                      <div className="works-specs-box">
+                        <div
+                          className="grid grid-cols-2"
+                          style={{ columnGap: 12, rowGap: 8 }}
+                        >
+                          {work.features.map((feat) => (
+                            <div
+                              key={feat}
+                              className="flex items-center gap-2 text-[13.5px] text-slate-700"
+                            >
+                              <CheckCircle2
+                                size={14}
+                                strokeWidth={1.75}
+                                className="text-accent shrink-0"
+                                aria-hidden="true"
+                              />
+                              <span>{feat}</span>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    </div>
+
+                    <div
+                      className="flex items-center justify-between border-t border-slate-100"
+                      style={{ paddingTop: 14 }}
+                    >
+                      <Link
+                        href={`/contact?work=${work.id}`}
+                        className="group inline-flex items-center text-[14px] font-semibold text-slate-900 hover:text-accent transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                        style={{ gap: 8, textDecoration: "none" }}
+                      >
+                        <span>Request a quote</span>
+                        <ArrowRight
+                          size={15}
+                          className="text-accent group-hover:translate-x-0.5 transition-transform"
+                          aria-hidden="true"
+                        />
+                      </Link>
+
+                      <span className="font-mono text-[11.5px] text-slate-400">
+                        Verified specs
+                      </span>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          )}
+        </div>
       </div>
     </section>
   );
