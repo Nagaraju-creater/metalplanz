@@ -441,9 +441,10 @@ export default function HeroVideoCarousel() {
             priority
             fetchPriority="high"
             sizes="100vw"
-            className="w-full h-full object-cover"
+            className="hero-media-object w-full h-full object-cover"
             style={{
-              objectPosition: heroSlides[0].objectPosition,
+              ["--hero-obj-pos-desk" as string]: heroSlides[0].objectPosition,
+              ["--hero-obj-pos-mob" as string]: heroSlides[0].mobileObjectPosition,
               filter: "brightness(1.1) contrast(1.05) saturate(1.05)",
             }}
           />
@@ -538,10 +539,11 @@ export default function HeroVideoCarousel() {
                       setStalledMap((prev) => ({ ...prev, [idx]: true }));
                     }
                   }}
-                  className="hero-video absolute inset-0 w-full h-full object-cover"
+                  className="hero-video hero-media-object absolute inset-0 w-full h-full object-cover"
                   style={{
                     zIndex: 1,
-                    objectPosition: slide.objectPosition,
+                    ["--hero-obj-pos-desk" as string]: slide.objectPosition,
+                    ["--hero-obj-pos-mob" as string]: slide.mobileObjectPosition,
                     filter: "brightness(1.1) contrast(1.05) saturate(1.05)",
                     opacity: 1,
                   }}
@@ -570,9 +572,10 @@ export default function HeroVideoCarousel() {
                       priority={idx === 0}
                       fetchPriority={idx === 0 ? "high" : undefined}
                       sizes="100vw"
-                      className="w-full h-full object-cover"
+                      className="hero-media-object w-full h-full object-cover"
                       style={{
-                        objectPosition: slide.objectPosition,
+                        ["--hero-obj-pos-desk" as string]: slide.objectPosition,
+                        ["--hero-obj-pos-mob" as string]: slide.mobileObjectPosition,
                         filter: "brightness(1.1) contrast(1.05) saturate(1.05)",
                       }}
                     />

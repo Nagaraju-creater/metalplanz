@@ -16,6 +16,7 @@ export interface HeroSlide {
   primaryCta: HeroSlideCta;
   secondaryCta: HeroSlideCta;
   objectPosition: string;
+  mobileObjectPosition: string;
 }
 
 export const heroSlides: readonly HeroSlide[] = [
@@ -32,6 +33,7 @@ export const heroSlides: readonly HeroSlide[] = [
     primaryCta: { label: "Explore Our Solutions", href: "/solutions" },
     secondaryCta: { label: "Watch the process", href: "/process" },
     objectPosition: "center center",
+    mobileObjectPosition: "84% 40%",
   },
   {
     id: "forging",
@@ -46,6 +48,7 @@ export const heroSlides: readonly HeroSlide[] = [
     primaryCta: { label: "Explore Our Solutions", href: "/solutions" },
     secondaryCta: { label: "Watch the process", href: "/process" },
     objectPosition: "center center",
+    mobileObjectPosition: "84% 44%",
   },
   {
     id: "machining",
@@ -60,6 +63,7 @@ export const heroSlides: readonly HeroSlide[] = [
     primaryCta: { label: "Explore Our Solutions", href: "/solutions" },
     secondaryCta: { label: "Watch the process", href: "/process" },
     objectPosition: "center center",
+    mobileObjectPosition: "84% 46%",
   },
   {
     id: "analysis",
@@ -74,5 +78,6 @@ export const heroSlides: readonly HeroSlide[] = [
     primaryCta: { label: "Explore Our Solutions", href: "/solutions" },
     secondaryCta: { label: "Watch the process", href: "/process" },
     objectPosition: "center center",
+    mobileObjectPosition: "82% 45%",
   },
 ];
