@@ -313,9 +313,8 @@ export default function IndustriesGrid() {
             </div>
 
             <div className="hx-sectors-matrix">
-              {INDUSTRIES.map((item, i) => {
+              {INDUSTRIES.map((item) => {
                 const Icon = INDUSTRY_ICONS[item.icon];
-                const num = String(i + 1).padStart(2, "0");
                 return (
                   <Link
                     key={`xl-${item.slug}`}
@@ -330,16 +329,11 @@ export default function IndustriesGrid() {
                       <span className="hx-sector-icon" aria-hidden="true">
                         <Icon size={19} strokeWidth={1.65} />
                       </span>
-                      <div className="flex items-center" style={{ gap: 8 }}>
-                        <span className="font-mono text-[11.5px] font-medium text-slate-400">
-                          {num}
-                        </span>
-                        <ArrowRight
-                          size={15}
-                          aria-hidden="true"
-                          className="text-slate-400 group-hover:text-accent group-hover:translate-x-0.5 transition-all"
-                        />
-                      </div>
+                      <ArrowRight
+                        size={15}
+                        aria-hidden="true"
+                        className="text-slate-400 group-hover:text-accent group-hover:translate-x-0.5 transition-all"
+                      />
                     </div>
 
                     <div>

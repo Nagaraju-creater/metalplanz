@@ -43,6 +43,31 @@ function getReducedMotionSnapshot(): boolean {
   return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 }
 
+const HERO_DESKTOP_NAV_LABELS: Record<string, string> = {
+  process: "Manufacturing",
+  forging: "Forging",
+  machining: "CNC Machining",
+  analysis: "Engineering & Analysis",
+};
+
+function splitLineWords(line: string, accentPhrase: string | undefined) {
+  if (!accentPhrase || !line.includes(accentPhrase)) {
+    return {
+      beforeWords: line.split(" ").filter(Boolean),
+      accentWords: [] as string[],
+      afterWords: [] as string[],
+    };
+  }
+  const idx = line.indexOf(accentPhrase);
+  const before = line.slice(0, idx).trim();
+  const after = line.slice(idx + accentPhrase.length).trim();
+  return {
+    beforeWords: before ? before.split(" ").filter(Boolean) : [],
+    accentWords: accentPhrase.split(" ").filter(Boolean),
+    afterWords: after ? after.split(" ").filter(Boolean) : [],
+  };
+}
+
 function getSlowConnectionSnapshot(): boolean {
   if (typeof navigator === "undefined") return false;
   const nav = navigator as Navigator & { connection?: NetworkInformationLike };
@@ -461,6 +486,7 @@ export default function HeroVideoCarousel() {
             return (
               <div
                 key={slide.id}
+                className="hx-hero-slide-layer"
                 style={{
                   position: "absolute",
                   inset: 0,
@@ -590,10 +616,10 @@ export default function HeroVideoCarousel() {
         <div aria-hidden="true" className="hero-scrim hx-hero-scrim-hide-wm absolute inset-0 z-10" />
       </div>
 
-      {/* Desktop Left Vertical Accent Line */}
+      {/* Tablet Left Vertical Accent Line (hidden xl: keeps clean 1280px+ editorial grid) */}
       <div
         aria-hidden="true"
-        className="hidden lg:block absolute z-10"
+        className="hidden lg:block xl:hidden absolute z-10"
         style={{
           left: "64px",
           top: "50%",
@@ -607,14 +633,15 @@ export default function HeroVideoCarousel() {
 
       {/* Foreground Copy, Actions & Slide Indicator */}
       <div
-        className="relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24 lg:!pr-12 xl:!pb-28"
+        className="hx-hero-stage relative z-20 h-full flex flex-col justify-end lg:justify-center !px-5 lg:!pl-24 lg:!pr-12 xl:!px-8"
         style={{
           paddingTop: "80px",
           paddingBottom: "max(32px, env(safe-area-inset-bottom))",
         }}
       >
+        {/* 1. MOBILE & TABLET HERO CONTENT (<1280px untouched) */}
         <div
-          className="hero-content-shell w-full max-w-[780px] lg:pt-8"
+          className="xl:hidden hero-content-shell w-full max-w-[780px] lg:pt-8"
           style={{
             transform: isExitingText ? "translate3d(0, -6px, 0)" : "translate3d(0, 0, 0)",
             transition: `transform ${EXIT_TRANSITION_MS}ms cubic-bezier(0.22, 1, 0.36, 1)`,
@@ -926,61 +953,253 @@ export default function HeroVideoCarousel() {
             </div>
           )}
         </div>
-      </div>
 
-      {/* Desktop 4-Chapter Bottom Switcher (>=1280px) */}
-      {!staticPosterOnly && (
-        <div className="hidden xl:block">
-          <div className="hx-hero-chapter-bar">
+        {/* 2. DESKTOP MULTI-VIDEO STORYTELLING HERO (>=1280px ONLY, Synchronized Word-by-Word Reveal) */}
+        <div
+          className="hidden xl:block w-full"
+          style={{ maxWidth: "1280px", margin: "0 auto" }}
+        >
+          <div style={{ maxWidth: "720px" }}>
             <div
-              role="tablist"
-              aria-label="Hero capability chapters"
-              className="hx-hero-chapter-grid"
+              key={`xl-copy-${activeSlide.id}-${transitionCount}`}
+              style={{
+                opacity: isExitingText ? 0 : 1,
+                transform: isExitingText
+                  ? "translate3d(0, -8px, 0)"
+                  : "translate3d(0, 0, 0)",
+                transition: `opacity ${EXIT_TRANSITION_MS}ms cubic-bezier(0.22, 1, 0.36, 1), transform ${EXIT_TRANSITION_MS}ms cubic-bezier(0.22, 1, 0.36, 1)`,
+              }}
             >
-              {heroSlides.map((slide, idx) => {
-                const isSelected = idx === activeIdx;
-                const chapterNum = String(idx + 1).padStart(2, "0");
-                return (
-                  <button
-                    key={`xl-ch-${slide.id}`}
-                    type="button"
-                    role="tab"
-                    aria-selected={isSelected}
-                    onClick={() => goToSlide(idx)}
-                    className="hx-hero-chapter-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-                  >
-                    <div
-                      className="flex items-center justify-between w-full"
-                      style={{ gap: 8 }}
-                    >
+              {/* Slide Eyebrow */}
+              <div
+                className="flex items-center"
+                style={{ gap: "12px", marginBottom: "18px" }}
+              >
+                <span
+                  aria-hidden="true"
+                  className="hx-hero-rule"
+                  style={{
+                    width: "30px",
+                    height: "2px",
+                    backgroundColor: "#e8720a",
+                    display: "inline-block",
+                    flexShrink: 0,
+                  }}
+                />
+                <span
+                  className="hx-hero-subword font-mono uppercase font-semibold"
+                  style={{
+                    ["--hx-delay" as string]: "60ms",
+                    fontSize: "13px",
+                    lineHeight: 1.2,
+                    letterSpacing: "0.16em",
+                    color: "#ffb36b",
+                  }}
+                >
+                  {activeSlide.eyebrow}
+                </span>
+              </div>
+
+              {/* Word-by-word Masked Headline with Accent Bar */}
+              <h1
+                className="text-white font-extrabold"
+                style={{
+                  fontSize: "clamp(3.15rem, 4.2vw, 4.25rem)",
+                  lineHeight: 1.08,
+                  minHeight: "2.24em",
+                  letterSpacing: "-0.03em",
+                  margin: "0 0 18px 0",
+                  textShadow: "0 2px 16px rgba(10, 14, 26, 0.42)",
+                }}
+              >
+                {(() => {
+                  let wordCounter = 0;
+                  return activeSlide.headlineLines.map((line, lineIdx) => {
+                    const { beforeWords, accentWords, afterWords } =
+                      splitLineWords(line, activeSlide.accentPhrase);
+                    return (
                       <span
-                        className="font-mono text-[11px] font-semibold tracking-[0.12em] uppercase"
-                        style={{ color: isSelected ? "#e8720a" : "#94a3b8" }}
+                        key={`${activeSlide.id}-l${lineIdx}`}
+                        className="flex flex-wrap items-baseline"
+                        style={{ columnGap: "0.26em" }}
                       >
-                        {chapterNum}
+                        {beforeWords.map((word) => {
+                          const delay = 100 + wordCounter++ * 75;
+                          return (
+                            <span key={`b-${wordCounter}`} className="hx-hero-word-mask">
+                              <span
+                                className="hx-hero-word"
+                                style={{ ["--hx-delay" as string]: `${delay}ms` }}
+                              >
+                                {word}
+                              </span>
+                            </span>
+                          );
+                        })}
+
+                        {accentWords.length > 0 && (
+                          <span
+                            className="relative inline-flex flex-wrap items-baseline"
+                            style={{ columnGap: "0.26em" }}
+                          >
+                            {accentWords.map((word) => {
+                              const delay = 100 + wordCounter++ * 75;
+                              return (
+                                <span
+                                  key={`a-${wordCounter}`}
+                                  className="hx-hero-word-mask"
+                                >
+                                  <span
+                                    className="hx-hero-word"
+                                    style={{ ["--hx-delay" as string]: `${delay}ms` }}
+                                  >
+                                    {word}
+                                  </span>
+                                </span>
+                              );
+                            })}
+                            <span
+                              aria-hidden="true"
+                              className="hx-hero-accent-bar absolute left-0 right-0 -bottom-1 block rounded-full"
+                              style={{ height: "3px", backgroundColor: "#e8720a" }}
+                            />
+                          </span>
+                        )}
+
+                        {afterWords.map((word) => {
+                          const delay = 100 + wordCounter++ * 75;
+                          return (
+                            <span key={`f-${wordCounter}`} className="hx-hero-word-mask">
+                              <span
+                                className="hx-hero-word"
+                                style={{ ["--hx-delay" as string]: `${delay}ms` }}
+                              >
+                                {word}
+                              </span>
+                            </span>
+                          );
+                        })}
+                      </span>
+                    );
+                  });
+                })()}
+              </h1>
+
+              {/* Synchronized Word-by-Word Description */}
+              <p
+                className="text-slate-100/95 font-normal"
+                style={{
+                  fontSize: "17px",
+                  lineHeight: 1.62,
+                  minHeight: "3.3em",
+                  maxWidth: "560px",
+                  margin: "0 0 28px 0",
+                  textShadow: "0 1px 10px rgba(10, 14, 26, 0.38)",
+                }}
+              >
+                <span className="inline-flex flex-wrap" style={{ columnGap: "0.28em" }}>
+                  {activeSlide.support.split(" ").map((word, idx) => (
+                    <span
+                      key={`${activeSlide.id}-d-${idx}`}
+                      className="hx-hero-subword"
+                      style={{
+                        ["--hx-delay" as string]: `${340 + idx * 20}ms`,
+                      }}
+                    >
+                      {word}
+                    </span>
+                  ))}
+                </span>
+              </p>
+            </div>
+
+            {/* Consistent CTA Row */}
+            <div className="flex items-center" style={{ gap: "14px" }}>
+              <div
+                className="hx-hero-cta-reveal"
+                style={{ ["--hx-delay" as string]: "620ms" }}
+              >
+                <Link
+                  href={activeSlide.primaryCta.href}
+                  className="group inline-flex items-center justify-center rounded-full font-bold text-white transition-transform duration-200 active:scale-[0.98] hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
+                  style={{
+                    minHeight: "50px",
+                    padding: "13px 30px",
+                    gap: "10px",
+                    fontSize: "15px",
+                    letterSpacing: "0.01em",
+                    background: "linear-gradient(135deg, #e8720a, #f59332)",
+                    boxShadow: "0 10px 30px rgba(232, 114, 10, 0.32)",
+                    textDecoration: "none",
+                  }}
+                >
+                  <span>{activeSlide.primaryCta.label}</span>
+                  <ArrowRight
+                    size={16}
+                    className="group-hover:translate-x-0.5 transition-transform"
+                    aria-hidden="true"
+                  />
+                </Link>
+              </div>
+
+              <div
+                className="hx-hero-cta-reveal"
+                style={{ ["--hx-delay" as string]: "700ms" }}
+              >
+                <Link
+                  href={activeSlide.secondaryCta.href}
+                  className="inline-flex items-center justify-center rounded-full font-semibold text-white/95 border border-white/30 bg-[#0a0e1a]/45 backdrop-blur-md transition-colors duration-200 hover:bg-white/15 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent whitespace-nowrap"
+                  style={{
+                    minHeight: "50px",
+                    padding: "13px 26px",
+                    fontSize: "15px",
+                    textDecoration: "none",
+                  }}
+                >
+                  Watch the Process
+                </Link>
+              </div>
+            </div>
+
+            {/* Unnumbered Subtle Discipline Slide Indicators */}
+            {!staticPosterOnly && (
+              <div
+                role="tablist"
+                aria-label="Hero manufacturing showcase slides"
+                className="hx-hero-nav-rail"
+              >
+                {heroSlides.map((slide, idx) => {
+                  const isSelected = idx === activeIdx;
+                  const label = HERO_DESKTOP_NAV_LABELS[slide.id] ?? slide.eyebrow;
+                  return (
+                    <button
+                      key={`xl-nav-${slide.id}`}
+                      type="button"
+                      role="tab"
+                      aria-selected={isSelected}
+                      aria-label={`Slide ${idx + 1} of ${heroSlides.length}: ${slide.eyebrow}`}
+                      onClick={() => goToSlide(idx)}
+                      className="hx-hero-nav-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+                    >
+                      <span className="hx-hero-nav-track" aria-hidden="true">
+                        <span className="hx-hero-nav-fill" />
                       </span>
                       <span
-                        className="block h-[2px] flex-1 rounded-full transition-colors duration-200"
+                        className="hx-hero-nav-label text-[13px] font-medium whitespace-nowrap transition-colors duration-200"
                         style={{
-                          backgroundColor: isSelected
-                            ? "#e8720a"
-                            : "rgba(255, 255, 255, 0.14)",
+                          color: isSelected ? "#ffffff" : "rgba(226, 232, 240, 0.62)",
                         }}
-                      />
-                    </div>
-                    <span
-                      className="text-[13.5px] font-semibold truncate w-full"
-                      style={{ color: isSelected ? "#ffffff" : "#cbd5e1" }}
-                    >
-                      {slide.eyebrow}
-                    </span>
-                  </button>
-                );
-              })}
-            </div>
+                      >
+                        {label}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            )}
           </div>
         </div>
-      )}
+      </div>
 
       {/* Visually hidden accessibility Pause/Play toggle revealed only on :focus-visible */}
       {!staticPosterOnly && (

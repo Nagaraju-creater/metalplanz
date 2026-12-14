@@ -398,7 +398,7 @@ export default function FeaturesGrid() {
 
               {/* Right Column: Unified 2x3 Neutral Hairline Bento */}
               <div className="hx-adv-bento">
-                {features.map((feature, idx) => {
+                {features.map((feature) => {
                   const Icon = feature.icon;
                   return (
                     <div key={`xl-feat-${feature.title}`} className="hx-adv-cell">
@@ -408,9 +408,6 @@ export default function FeaturesGrid() {
                           aria-hidden="true"
                         >
                           <Icon size={19} strokeWidth={1.65} />
-                        </span>
-                        <span className="font-mono text-[11.5px] font-medium text-slate-400">
-                          0{idx + 1}
                         </span>
                       </div>
                       <div>

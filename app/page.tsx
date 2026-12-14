@@ -8,6 +8,7 @@ import ProductGallery from "@/components/sections/ProductGallery";
 import CTABanner from "@/components/sections/CTABanner";
 import FeaturesGrid from "@/components/sections/FeaturesGrid";
 import ProofStrip from "@/components/sections/ProofStrip";
+import HomeCapabilitiesBand from "@/components/sections/HomeCapabilitiesBand";
 import FinalCTA from "@/components/sections/FinalCTA";
 
 export default function HomePage() {
@@ -31,6 +32,7 @@ export default function HomePage() {
       <CTABanner />
       <FeaturesGrid />
       <ProofStrip />
+      <HomeCapabilitiesBand />
       <div id="contact" className="scroll-mt-24">
         <FinalCTA variant="homeDesktop" />
       </div>

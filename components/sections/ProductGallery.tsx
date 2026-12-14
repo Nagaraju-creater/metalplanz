@@ -257,6 +257,96 @@ function WorkMediaStage({
   );
 }
 
+function EditorialMediaStage({
+  work,
+  mode,
+  onChangeMode,
+  sizes,
+  featured = false,
+  shouldReduceMotion,
+}: {
+  work: WorkItem;
+  mode: MediaMode;
+  onChangeMode: (next: MediaMode) => void;
+  sizes: string;
+  featured?: boolean;
+  shouldReduceMotion: boolean | null;
+}) {
+  const isSample = mode === "sample";
+
+  return (
+    <div className={featured ? "hx-works-media-group flex flex-col" : "flex flex-col"}>
+      <div className={`hx-works-media-frame ${isSample ? "is-sample" : ""}`}>
+        <AnimatePresence mode="wait" initial={false}>
+          <motion.div
+            key={`xl-media-${work.id}-${mode}`}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{
+              duration: shouldReduceMotion ? 0.01 : 0.18,
+              ease: MP_EASE,
+            }}
+            className="absolute inset-0"
+          >
+            <Image
+              src={isSample ? work.sampleImage : work.processImage}
+              alt={isSample ? work.sampleAlt : work.processAlt}
+              fill
+              placeholder="blur"
+              blurDataURL={BLUR_DATA_URL}
+              sizes={sizes}
+              className="hx-works-media-img"
+              style={{
+                objectFit: isSample ? "contain" : "cover",
+                padding: isSample ? (featured ? 28 : 20) : 0,
+                mixBlendMode: isSample ? "multiply" : undefined,
+              }}
+            />
+          </motion.div>
+        </AnimatePresence>
+      </div>
+
+      <div
+        className="flex items-center justify-between gap-3"
+        style={{ paddingTop: 12, paddingBottom: featured ? 0 : 14 }}
+      >
+        <span className="font-mono text-[12px] text-slate-500">
+          {featured
+            ? isSample
+              ? "Finished production sample"
+              : "Production process view"
+            : `${work.category} · ${work.specTag}`}
+        </span>
+
+        <div
+          role="group"
+          aria-label={`Switch visual view for ${work.title}`}
+          className="inline-flex items-center"
+          style={{ gap: 14 }}
+        >
+          <button
+            type="button"
+            aria-pressed={!isSample}
+            onClick={() => onChangeMode("process")}
+            className="hx-works-switch-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
+            {featured ? "Process Operation" : "Process"}
+          </button>
+          <button
+            type="button"
+            aria-pressed={isSample}
+            onClick={() => onChangeMode("sample")}
+            className="hx-works-switch-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+          >
+            {featured ? "Finished Part" : "Sample"}
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+}
+
 export default function ProductGallery() {
   const [activeCategory, setActiveCategory] = useState("All Works");
   const [activeSlideIdx, setActiveSlideIdx] = useState(0);
@@ -726,8 +816,8 @@ export default function ProductGallery() {
         </div>
       </div>
 
-      {/* 3. DESKTOP VIEW (>=1024px): Editorial Featured Lead + 2-Column Technical Grid */}
-      <div className="hidden lg:block works-desktop-wrap">
+      {/* 3. SMALL-DESKTOP VIEW (1024px..1279px preserved): Editorial Featured Lead + 2-Column Technical Grid */}
+      <div className="hidden lg:block xl:hidden works-desktop-wrap">
         <div style={{ maxWidth: 1280, margin: "0 auto", position: "relative" }}>
           {/* Editorial Header */}
           <div
@@ -938,9 +1028,9 @@ export default function ProductGallery() {
             </div>
           )}
 
-          {/* Balanced Grid for Remaining Capabilities (2-col at 1024px, 3-col under home-xl-root >=1280px) */}
+          {/* Balanced Grid for Remaining Capabilities (2-col at 1024px) */}
           {restDesktop.length > 0 && (
-            <div className="grid grid-cols-2 hx-works-rest-grid" style={{ gap: 24 }}>
+            <div className="grid grid-cols-2" style={{ gap: 24 }}>
               {restDesktop.map((work) => (
                 <article
                   key={`desk-card-${work.id}`}
@@ -1044,6 +1134,284 @@ export default function ProductGallery() {
                       </span>
                     </div>
                   </div>
+                </article>
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+
+      {/* 4. DESKTOP EDITORIAL VIEW (>=1280px ONLY): Clean Editorial Featured + Consistent 3-Col Gallery */}
+      <div className="hidden xl:block hx-works-section">
+        <div className="hx-wrap">
+          {/* Editorial Asymmetric Header */}
+          <div
+            className="flex items-end justify-between gap-12"
+            style={{ marginBottom: 36 }}
+          >
+            <div style={{ maxWidth: 660 }}>
+              <p className="hx-eyebrow">Our Works · Manufacturing Capabilities</p>
+              <h2
+                className="text-slate-900 font-extrabold"
+                style={{
+                  fontSize: "clamp(34px, 3vw, 42px)",
+                  lineHeight: 1.08,
+                  letterSpacing: "-0.03em",
+                  margin: "0 0 12px 0",
+                }}
+              >
+                Manufacturing Excellence
+              </h2>
+              <p
+                className="text-slate-600"
+                style={{ fontSize: 16, lineHeight: 1.6, maxWidth: "54ch", margin: 0 }}
+              >
+                Authentic foundry, forging, and multi-axis machining operations paired with
+                finished precision-engineered production parts.
+              </p>
+            </div>
+
+            <Link
+              href="/product-gallery"
+              className="group shrink-0 inline-flex items-center text-[14.5px] font-semibold text-slate-900 border-b border-slate-300 hover:border-slate-900 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+              style={{ gap: 8, paddingBottom: 6, textDecoration: "none" }}
+            >
+              <span>Explore Full Part Gallery</span>
+              <ArrowRight
+                size={15}
+                className="text-accent group-hover:translate-x-1 transition-transform"
+                aria-hidden="true"
+              />
+            </Link>
+          </div>
+
+          {/* Editorial Underline Filter Bar */}
+          <div className="hx-works-filter-bar">
+            <div
+              role="tablist"
+              aria-label="Filter portfolio by manufacturing discipline"
+              className="flex items-center"
+              style={{ gap: 28 }}
+            >
+              {categories.map((cat) => {
+                const isActive = activeCategory === cat;
+                return (
+                  <button
+                    key={`xl-tab-${cat}`}
+                    type="button"
+                    role="tab"
+                    aria-selected={isActive}
+                    onClick={() => setActiveCategory(cat)}
+                    className="hx-works-tab focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+                  >
+                    {cat}
+                  </button>
+                );
+              })}
+            </div>
+
+            <span
+              className="font-mono text-slate-500"
+              style={{ fontSize: 12.5, paddingBottom: 2 }}
+            >
+              {filteredWorks.length}{" "}
+              {filteredWorks.length === 1 ? "capability" : "capabilities"}
+            </span>
+          </div>
+
+          {/* Featured Lead Showcase */}
+          {featuredDesktop && (
+            <div
+              key={`xl-featured-${featuredDesktop.id}`}
+              className={`hx-works-featured ${
+                restDesktop.length === 0 ? "is-solo" : ""
+              }`}
+            >
+              <EditorialMediaStage
+                work={featuredDesktop}
+                mode={getMode(featuredDesktop.id)}
+                onChangeMode={(next) => setMode(featuredDesktop.id, next)}
+                sizes="(min-width: 1280px) 660px, 100vw"
+                featured
+                shouldReduceMotion={shouldReduceMotion}
+              />
+
+              <div>
+                <div
+                  className="flex items-center justify-between gap-4"
+                  style={{ marginBottom: 14 }}
+                >
+                  <span className="font-mono text-[12px] font-semibold uppercase tracking-[0.12em] text-accent">
+                    Featured · {featuredDesktop.category}
+                  </span>
+                  <span className="font-mono text-[12px] text-slate-500">
+                    {featuredDesktop.specTag}
+                  </span>
+                </div>
+
+                <h3
+                  className="text-slate-900 font-extrabold"
+                  style={{
+                    fontSize: 32,
+                    lineHeight: 1.14,
+                    letterSpacing: "-0.025em",
+                    margin: "0 0 14px 0",
+                  }}
+                >
+                  {featuredDesktop.title}
+                </h3>
+
+                <p
+                  className="text-slate-600"
+                  style={{
+                    fontSize: 15.5,
+                    lineHeight: 1.65,
+                    margin: "0 0 24px 0",
+                    maxWidth: "46ch",
+                  }}
+                >
+                  {featuredDesktop.desc}
+                </p>
+
+                <ul
+                  className="list-none m-0 p-0 grid grid-cols-2 border-t border-slate-200"
+                  style={{
+                    paddingTop: 20,
+                    marginBottom: 28,
+                    columnGap: 20,
+                    rowGap: 10,
+                  }}
+                >
+                  {featuredDesktop.features.map((feat) => (
+                    <li
+                      key={feat}
+                      className="flex items-center text-[13.5px] font-medium text-slate-800"
+                      style={{ gap: 10 }}
+                    >
+                      <span
+                        aria-hidden="true"
+                        className="w-2.5 h-[1.5px] bg-accent shrink-0"
+                      />
+                      <span>{feat}</span>
+                    </li>
+                  ))}
+                </ul>
+
+                <div className="flex items-center" style={{ gap: 22 }}>
+                  <Link
+                    href={`/contact?work=${featuredDesktop.id}`}
+                    className="group inline-flex items-center rounded-full bg-slate-900 text-white font-semibold text-[14.5px] hover:bg-slate-800 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                    style={{
+                      minHeight: 46,
+                      padding: "11px 24px",
+                      gap: 10,
+                      textDecoration: "none",
+                    }}
+                  >
+                    <span>Request Technical Quote</span>
+                    <ArrowRight
+                      size={15}
+                      className="text-accent group-hover:translate-x-0.5 transition-transform"
+                      aria-hidden="true"
+                    />
+                  </Link>
+
+                  <button
+                    type="button"
+                    onClick={() =>
+                      setMode(
+                        featuredDesktop.id,
+                        getMode(featuredDesktop.id) === "process"
+                          ? "sample"
+                          : "process"
+                      )
+                    }
+                    className="text-[13.5px] font-semibold text-slate-600 hover:text-slate-900 underline underline-offset-4 cursor-pointer bg-transparent border-0"
+                  >
+                    {getMode(featuredDesktop.id) === "process"
+                      ? "Inspect finished part"
+                      : "View process operation"}
+                  </button>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* Consistent 3-Column Editorial Gallery */}
+          {restDesktop.length > 0 && (
+            <div className="hx-works-grid-3">
+              {restDesktop.map((work) => (
+                <article
+                  key={`xl-card-${work.id}`}
+                  className="hx-works-item hx-works-media-group"
+                >
+                  <EditorialMediaStage
+                    work={work}
+                    mode={getMode(work.id)}
+                    onChangeMode={(next) => setMode(work.id, next)}
+                    sizes="(min-width: 1280px) 400px, 100vw"
+                    shouldReduceMotion={shouldReduceMotion}
+                  />
+
+                  <h3
+                    className="text-slate-900 font-bold"
+                    style={{
+                      fontSize: 21,
+                      lineHeight: 1.24,
+                      letterSpacing: "-0.02em",
+                      margin: "0 0 8px 0",
+                    }}
+                  >
+                    {work.title}
+                  </h3>
+
+                  <p
+                    className="text-slate-600"
+                    style={{
+                      fontSize: 14.5,
+                      lineHeight: 1.6,
+                      margin: "0 0 20px 0",
+                    }}
+                  >
+                    {work.desc}
+                  </p>
+
+                  <ul
+                    className="list-none m-0 p-0 grid grid-cols-2 border-t border-slate-200/80 mt-auto"
+                    style={{
+                      paddingTop: 14,
+                      paddingBottom: 16,
+                      columnGap: 14,
+                      rowGap: 8,
+                    }}
+                  >
+                    {work.features.map((feat) => (
+                      <li
+                        key={feat}
+                        className="flex items-start text-[13px] font-medium text-slate-700 leading-snug"
+                        style={{ gap: 8 }}
+                      >
+                        <span
+                          aria-hidden="true"
+                          className="w-2 h-[1.5px] bg-accent/80 shrink-0"
+                          style={{ marginTop: 8 }}
+                        />
+                        <span>{feat}</span>
+                      </li>
+                    ))}
+                  </ul>
+
+                  <Link
+                    href={`/contact?work=${work.id}`}
+                    className="group hx-works-enquiry-link focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+                  >
+                    <span>Request a quote</span>
+                    <ArrowRight
+                      size={15}
+                      className="text-slate-400 group-hover:text-accent group-hover:translate-x-1 transition-all"
+                      aria-hidden="true"
+                    />
+                  </Link>
                 </article>
               ))}
             </div>

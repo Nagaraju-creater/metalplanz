@@ -68,50 +68,163 @@
     background-color: #f8fafc;
   }
 
-  /* 0. Hero Watermark Suppression & Bottom 4-Chapter Bar */
+  /* 0. Hero Editorial Scrim, Lower-Third Positioning & Synchronized Word Reveals (>=1280px) */
   .home-xl-root .hx-hero-scrim-hide-wm {
     background-image:
-      linear-gradient(180deg, rgba(10, 14, 26, 0.52) 0px, rgba(10, 14, 26, 0) 96px),
-      linear-gradient(90deg, rgba(10, 14, 26, 0.92) 0%, rgba(10, 14, 26, 0.84) 40%, rgba(10, 14, 26, 0.56) 60%, rgba(10, 14, 26, 0.14) 76%, rgba(10, 14, 26, 0.35) 100%),
-      radial-gradient(ellipse 32% 38% at 96% 92%, rgba(10, 14, 26, 0.99) 0%, rgba(10, 14, 26, 0.92) 48%, transparent 100%),
-      linear-gradient(0deg, rgba(10, 14, 26, 0.94) 0px, rgba(10, 14, 26, 0.72) 104px, transparent 190px);
+      linear-gradient(180deg, rgba(10, 14, 26, 0.56) 0px, rgba(10, 14, 26, 0) 120px),
+      linear-gradient(90deg, rgba(10, 14, 26, 0.94) 0%, rgba(10, 14, 26, 0.86) 38%, rgba(10, 14, 26, 0.56) 58%, rgba(10, 14, 26, 0.16) 76%, rgba(10, 14, 26, 0.34) 100%),
+      radial-gradient(ellipse 30% 34% at 96% 93%, rgba(10, 14, 26, 0.99) 0%, rgba(10, 14, 26, 0.92) 45%, transparent 100%),
+      linear-gradient(0deg, rgba(10, 14, 26, 0.86) 0px, rgba(10, 14, 26, 0.42) 120px, transparent 240px);
   }
-  .home-xl-root .hx-hero-chapter-bar {
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 30;
-    padding: 0 48px 20px;
+  .home-xl-root section[data-hero-slide="analysis"] .hx-hero-scrim-hide-wm {
+    background-image:
+      linear-gradient(180deg, rgba(10, 14, 26, 0.62) 0px, rgba(10, 14, 26, 0.1) 120px),
+      linear-gradient(90deg, rgba(10, 14, 26, 0.96) 0%, rgba(10, 14, 26, 0.90) 44%, rgba(10, 14, 26, 0.68) 64%, rgba(10, 14, 26, 0.28) 82%, rgba(10, 14, 26, 0.42) 100%),
+      radial-gradient(ellipse 30% 34% at 96% 93%, rgba(10, 14, 26, 0.99) 0%, rgba(10, 14, 26, 0.94) 48%, transparent 100%),
+      linear-gradient(0deg, rgba(10, 14, 26, 0.90) 0px, rgba(10, 14, 26, 0.48) 130px, transparent 260px);
   }
-  .home-xl-root .hx-hero-chapter-grid {
-    max-width: 1280px;
-    margin: 0 auto;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 12px;
+  .home-xl-root .hx-hero-stage {
+    justify-content: flex-end !important;
+    padding-top: 120px !important;
+    padding-bottom: 52px !important;
   }
-  .home-xl-root .hx-hero-chapter-btn {
+  .home-xl-root .hx-hero-slide-layer {
+    transition: opacity 550ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @keyframes hxHeroRuleIn {
+    from {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+    to {
+      opacity: 1;
+      transform: scaleX(1);
+    }
+  }
+  @keyframes hxHeroWordIn {
+    from {
+      opacity: 0;
+      transform: translate3d(0, 108%, 0);
+    }
+    to {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+  }
+  @keyframes hxHeroSubWordIn {
+    from {
+      opacity: 0;
+      transform: translate3d(0, 10px, 0);
+    }
+    to {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+  }
+  @keyframes hxHeroUnderlineIn {
+    from {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+    to {
+      opacity: 1;
+      transform: scaleX(1);
+    }
+  }
+  @keyframes hxHeroFadeUp {
+    from {
+      opacity: 0;
+      transform: translate3d(0, 12px, 0);
+    }
+    to {
+      opacity: 1;
+      transform: translate3d(0, 0, 0);
+    }
+  }
+  .home-xl-root .hx-hero-rule {
+    transform-origin: left center;
+    animation: hxHeroRuleIn 480ms cubic-bezier(0.22, 1, 0.36, 1) 40ms both;
+  }
+  .home-xl-root .hx-hero-word-mask {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: bottom;
+    padding-bottom: 0.1em;
+    margin-bottom: -0.1em;
+  }
+  .home-xl-root .hx-hero-word {
+    display: inline-block;
+    animation: hxHeroWordIn 620ms cubic-bezier(0.22, 1, 0.36, 1) var(--hx-delay, 0ms) both;
+  }
+  .home-xl-root .hx-hero-subword {
+    display: inline-block;
+    animation: hxHeroSubWordIn 440ms cubic-bezier(0.22, 1, 0.36, 1) var(--hx-delay, 0ms) both;
+  }
+  .home-xl-root .hx-hero-accent-bar {
+    transform-origin: left center;
+    animation: hxHeroUnderlineIn 480ms cubic-bezier(0.22, 1, 0.36, 1) 520ms both;
+  }
+  .home-xl-root .hx-hero-cta-reveal {
+    animation: hxHeroFadeUp 520ms cubic-bezier(0.22, 1, 0.36, 1) var(--hx-delay, 0ms) both;
+  }
+  .home-xl-root .hx-hero-nav-rail {
     display: flex;
+    align-items: flex-end;
+    gap: 28px;
+    margin-top: 32px;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+    padding-top: 16px;
+  }
+  .home-xl-root .hx-hero-nav-btn {
+    position: relative;
+    display: inline-flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 4px;
-    padding: 12px 14px;
-    border-radius: 12px;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    background-color: rgba(10, 14, 26, 0.72);
-    backdrop-filter: blur(12px);
-    text-align: left;
+    gap: 8px;
+    min-height: 44px;
+    padding: 4px 0;
+    background: transparent;
+    border: 0;
     cursor: pointer;
-    transition: border-color 180ms ease, background-color 180ms ease;
+    text-align: left;
   }
-  .home-xl-root .hx-hero-chapter-btn:hover {
-    border-color: rgba(255, 255, 255, 0.28);
-    background-color: rgba(15, 23, 42, 0.88);
+  .home-xl-root .hx-hero-nav-track {
+    display: block;
+    width: 100%;
+    min-width: 72px;
+    height: 2px;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.22);
+    overflow: hidden;
+    position: relative;
   }
-  .home-xl-root .hx-hero-chapter-btn[aria-selected="true"] {
-    border-color: rgba(232, 114, 10, 0.65);
-    background-color: rgba(15, 23, 42, 0.92);
+  .home-xl-root .hx-hero-nav-fill {
+    display: block;
+    height: 100%;
+    width: 100%;
+    background-color: #e8720a;
+    transform-origin: left center;
+    transform: scaleX(0);
+    transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .home-xl-root .hx-hero-nav-btn[aria-selected="true"] .hx-hero-nav-fill {
+    transform: scaleX(1);
+  }
+  .home-xl-root .hx-hero-nav-btn:hover .hx-hero-nav-label {
+    color: #ffffff;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .home-xl-root .hx-hero-slide-layer,
+    .home-xl-root .hx-hero-rule,
+    .home-xl-root .hx-hero-word,
+    .home-xl-root .hx-hero-subword,
+    .home-xl-root .hx-hero-accent-bar,
+    .home-xl-root .hx-hero-cta-reveal {
+      animation: none !important;
+      transition: none !important;
+      opacity: 1 !important;
+      transform: none !important;
+    }
   }
 
   /* 1. Industries 4x2 Hairline Matrix */
@@ -268,14 +381,136 @@
     gap: 28px;
   }
 
-  /* 4. Works 3-Col Grid Refinement */
-  .home-xl-root .works-desktop-wrap {
-    padding: 80px 32px;
+  /* 4. Works / Manufacturing Capabilities Editorial Showcase (>=1280px) */
+  .home-xl-root .hx-works-section {
+    background-color: #ffffff;
+    border-top: 1px solid #f1f5f9;
+    padding: 96px 0 88px;
   }
-  .home-xl-root .hx-works-rest-grid {
+  .home-xl-root .hx-works-filter-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 48px;
+  }
+  .home-xl-root .hx-works-tab {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 2px 14px;
+    background: transparent;
+    border: 0;
+    font-size: 14.5px;
+    font-weight: 500;
+    color: #64748b;
+    cursor: pointer;
+    transition: color 160ms ease;
+  }
+  .home-xl-root .hx-works-tab:hover {
+    color: #0f172a;
+  }
+  .home-xl-root .hx-works-tab[aria-selected="true"] {
+    color: #0f172a;
+    font-weight: 600;
+  }
+  .home-xl-root .hx-works-tab[aria-selected="true"]::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 2px;
+    background-color: #0f172a;
+  }
+  .home-xl-root .hx-works-featured {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    grid-template-columns: 1.24fr 1fr;
+    gap: 52px;
+    align-items: center;
+    padding-bottom: 56px;
+    margin-bottom: 56px;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  .home-xl-root .hx-works-featured.is-solo {
+    padding-bottom: 0;
+    margin-bottom: 0;
+    border-bottom: 0;
+  }
+  .home-xl-root .hx-works-media-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    background-color: #0a0e1a;
+    transition: border-color 220ms ease;
+  }
+  .home-xl-root .hx-works-media-frame.is-sample {
+    background-color: #f8fafc;
+  }
+  .home-xl-root .hx-works-media-img {
+    transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .home-xl-root .hx-works-media-group:hover .hx-works-media-frame {
+    border-color: rgba(15, 23, 42, 0.16);
+  }
+  .home-xl-root .hx-works-media-group:hover .hx-works-media-img {
+    transform: scale(1.03);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .home-xl-root .hx-works-media-group:hover .hx-works-media-img {
+      transform: none;
+    }
+  }
+  .home-xl-root .hx-works-switch-btn {
+    padding: 4px 0;
+    background: transparent;
+    border: 0;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: #64748b;
+    cursor: pointer;
+    border-bottom: 1.5px solid transparent;
+    transition: color 150ms ease, border-color 150ms ease;
+  }
+  .home-xl-root .hx-works-switch-btn:hover {
+    color: #0f172a;
+  }
+  .home-xl-root .hx-works-switch-btn[aria-pressed="true"] {
+    color: #0f172a;
+    font-weight: 600;
+    border-bottom-color: #e8720a;
+  }
+  .home-xl-root .hx-works-grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 32px;
+    row-gap: 52px;
+  }
+  .home-xl-root .hx-works-item {
+    display: flex;
+    flex-direction: column;
+  }
+  .home-xl-root .hx-works-enquiry-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding-top: 14px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #0f172a;
+    text-decoration: none;
+    transition: color 160ms ease, border-color 160ms ease;
+  }
+  .home-xl-root .hx-works-enquiry-link:hover {
+    color: #e8720a;
+    border-top-color: #cbd5e1;
   }
 
   /* 5. Mid CTA Horizontal Strip */
@@ -338,10 +573,51 @@
     background-color: #f8fafc;
   }
 
-  /* 8. Final Conversion Band (Homepage Desktop Only) */
+  /* 8. Relocated Core Manufacturing Capabilities Band (Homepage Bottom, >=1280px Only) */
+  .home-xl-root .hx-pillars-band {
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    padding: 80px 0 12px;
+  }
+  .home-xl-root .hx-pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+  }
+  .home-xl-root .hx-pillar-cell {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 32px 28px 32px 0;
+    border-right: 1px solid #e2e8f0;
+    text-decoration: none;
+    transition: border-color 180ms ease;
+  }
+  .home-xl-root .hx-pillar-cell:not(:first-child) {
+    padding-left: 28px;
+  }
+  .home-xl-root .hx-pillar-cell:last-child {
+    padding-right: 0;
+    border-right: 0;
+  }
+  .home-xl-root .hx-pillar-rule {
+    width: 28px;
+    height: 2px;
+    border-radius: 999px;
+    background-color: #cbd5e1;
+    transition: width 220ms cubic-bezier(0.22, 1, 0.36, 1), background-color 180ms ease;
+  }
+  .home-xl-root .hx-pillar-cell:hover .hx-pillar-rule {
+    width: 44px;
+    background-color: #e8720a;
+  }
+
+  /* 9. Final Conversion Band (Homepage Desktop Only) */
   .home-xl-root .hx-final-band {
     background-color: #ffffff;
-    padding: 72px 0 84px;
+    padding: 64px 0 88px;
   }
   .home-xl-root .hx-final-card {
     background-color: #0a0e1a;

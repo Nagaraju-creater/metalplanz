@@ -619,12 +619,14 @@ export default function AboutPreview() {
                               {cap.name}
                             </span>
                           </div>
-                          <span
-                            className="font-mono text-[11.5px]"
-                            style={{ color: isSel ? "#ff9b42" : "#64748b" }}
-                          >
-                            0{idx + 1}
-                          </span>
+                          <ArrowRight
+                            size={14}
+                            aria-hidden="true"
+                            style={{
+                              color: isSel ? "#ff9b42" : "#64748b",
+                              opacity: isSel ? 1 : 0.45,
+                            }}
+                          />
                         </button>
                       );
                     })}
